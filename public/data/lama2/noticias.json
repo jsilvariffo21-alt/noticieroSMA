@@ -321,5 +321,45 @@
       "inflamación",
       "modelo murino"
     ]
+  },
+  {
+    "condicion": "lama2",
+    "semana": "2026-W48",
+    "destacado": true,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-11-bci-realidad-virtual-silla-lama2",
+    "fecha_publicacion": "2026-11-05",
+    "categoria": "rehabilitacion",
+    "titulo": "Controlar una silla de ruedas virtual con el pensamiento y los parpadeos: estudio piloto que incluyó distrofia LAMA2",
+    "titulo_original": "Hybrid EEG-EOG Brain-Computer Interface for Virtual-Reality Powered Mobility Training in Children with Severe Neuromotor Disabilities: A Multiple-Case Feasibility Study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Children (Basel)",
+      "autores": "Marcaccini K, Pulvirenti F, Pierotti F, … Orlandi S",
+      "url": "https://doi.org/10.3390/children13111531",
+      "doi": "10.3390/children13111531",
+      "pmid": "43089661"
+    },
+    "resumen_tecnico": "Estudio de factibilidad de casos múltiples (Italia) con 6 participantes (edad media: 13 años) con discapacidad neuromotora grave, entre ellos con distrofia muscular congénita LAMA2, miopatía central core, AME tipo 2 y parálisis cerebral. Usaron una interfaz cerebro-computador híbrida (imaginería motora por EEG para girar y parpadeos por EOG para comandos) conectada a un simulador de silla de ruedas eléctrica en realidad virtual. La precisión media fue del 67 % (77 % en las evaluaciones exitosas). Cuatro de seis completaron el protocolo y dos abandonaron por no lograr un control estable. La realidad virtual fue bien tolerada.",
+    "puntos_clave": [
+      "Ofrece una vía de movilidad para quienes no pueden usar un joystick.",
+      "Cuatro de seis participantes lograron navegar en el simulador.",
+      "Tecnología experimental; el resumen no desglosa los resultados del participante con LAMA2."
+    ],
+    "limitaciones": "Solo 6 participantes con diagnósticos distintos, sin resultados por diagnóstico; en simulador y no en silla real.",
+    "resumen_familias": "En la distrofia LAMA2 la debilidad puede impedir manejar una silla de ruedas eléctrica con la mano. Investigadores en Italia probaron un sistema que lee la actividad del cerebro y los parpadeos para manejar una silla en realidad virtual, con jóvenes de varias condiciones, incluida la distrofia LAMA2. Cuatro de seis lo lograron. Aún es experimental, pero busca dar más autonomía.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43089661). También publicado en AME con un id distinto, porque incluye a ambas condiciones."
+    },
+    "etiquetas": [
+      "interfaz cerebro-computador",
+      "realidad virtual",
+      "movilidad motorizada",
+      "tecnología"
+    ]
   }
 ]

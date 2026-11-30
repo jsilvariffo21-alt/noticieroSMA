@@ -884,5 +884,326 @@
       "minerales",
       "hueso"
     ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W48",
+    "destacado": true,
+    "pregunta_equipo": "¿Cuándo podría estar disponible apitegromab en nuestro país y quién podría ser candidato?",
+    "conflictos": "La autora es empleada de Adis/Springer Nature. Durante la revisión, el fabricante tuvo la oportunidad de comentar el artículo.",
+    "id": "2026-11-apitegromab-primera-aprobacion-revision",
+    "fecha_publicacion": "2026-11-28",
+    "categoria": "medicamentos",
+    "titulo": "Apitegromab: perfil de su primera aprobación; está en revisión regulatoria en la Unión Europea",
+    "titulo_original": "Apitegromab: First Approval",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Drugs",
+      "autores": "Blair HA",
+      "url": "https://doi.org/10.1007/s40265-026-02426-7",
+      "doi": "10.1007/s40265-026-02426-7",
+      "pmid": "43104179"
+    },
+    "resumen_tecnico": "Perfil de fármaco de la serie «First Approval» de Drugs (Adis) sobre apitegromab (apitegromab-mstn, Isembyld), un anticuerpo monoclonal recombinante dirigido contra las proformas de la miostatina, desarrollado por Scholar Rock. Recuerda que recibió su primera aprobación el 11 de septiembre de 2026 en Estados Unidos para la AME en adultos y niños de 2 años o más que ya reciben una terapia dirigida a SMN2, e informa que está en revisión regulatoria en la Unión Europea para la AME. Además, se estudia en otras enfermedades neuromusculares, como la distrofia facioescapulohumeral. El artículo resume los hitos del desarrollo hasta la aprobación.",
+    "puntos_clave": [
+      "Confirma la aprobación de la FDA del 11 de septiembre de 2026.",
+      "Apitegromab está en revisión regulatoria en la Unión Europea para la AME.",
+      "También se investiga en la distrofia facioescapulohumeral."
+    ],
+    "limitaciones": "Es un perfil descriptivo, no una evaluación crítica de la evidencia. El resumen no indica la fecha esperada de la decisión europea. El fabricante tuvo la oportunidad de comentar el artículo durante la revisión.",
+    "resumen_familias": "Una revista especializada publicó un resumen de la historia de apitegromab (Isembyld), el medicamento para la AME que actúa sobre el músculo y que se aprobó en Estados Unidos en septiembre. La novedad es que confirma que la Agencia Europea de Medicamentos ya lo está evaluando. Todavía no hay fecha para esa decisión, y su llegada a Latinoamérica dependerá de las agencias de cada país.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43104179)."
+    },
+    "etiquetas": [
+      "apitegromab",
+      "Isembyld",
+      "EMA",
+      "miostatina"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W48",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué apoyo psicológico o de otras familias podemos recibir durante el tratamiento?",
+    "conflictos": null,
+    "id": "2026-11-padres-tratamiento-presintomatico-china",
+    "fecha_publicacion": "2026-11-24",
+    "categoria": "estudios",
+    "titulo": "Qué viven los padres cuando su bebé con AME recibe tratamiento antes de tener síntomas",
+    "titulo_original": "Lived Experiences of Parents Throughout Presymptomatic Treatment for Spinal Muscular Atrophy: A Qualitative Study in China",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Health Expectations",
+      "autores": "Sheng G, Feng Y, Dong D, … Mao S",
+      "url": "https://doi.org/10.1111/hex.70984",
+      "doi": "10.1111/hex.70984",
+      "pmid": "43074741"
+    },
+    "resumen_tecnico": "Estudio cualitativo fenomenológico (análisis fenomenológico interpretativo) con entrevistas en profundidad a 10 padres o madres de niños con AME tratados en etapa presintomática en China. Se identificaron cuatro temas: un niño de apariencia sana que se convierte en paciente; actuar antes de que la enfermedad sea visible; recuperar la normalidad mientras el tratamiento continúa; y criar frente a un horizonte terapéutico indefinido. Los padres tuvieron dificultad para conciliar un diagnóstico genético grave con la salud aparente de sus hijos, y sus decisiones variaron según su experiencia y comprensión del riesgo. Los buenos resultados permitieron recuperar la normalidad, pero la carga del tratamiento y la incertidumbre a largo plazo persistieron. Los autores recomiendan un apoyo centrado en la familia que continúe más allá del inicio del tratamiento.",
+    "puntos_clave": [
+      "El diagnóstico por cribado neonatal enfrenta a los padres a una enfermedad que aún no se ve.",
+      "El buen desarrollo devuelve normalidad, pero la incertidumbre de largo plazo continúa.",
+      "El apoyo informativo y psicosocial debe mantenerse durante todo el desarrollo."
+    ],
+    "limitaciones": "Muestra pequeña (10 familias) de un solo país; los hallazgos cualitativos no se pueden generalizar, aunque ayudan a entender experiencias.",
+    "resumen_familias": "Gracias a la prueba del talón, algunos bebés con AME empiezan su tratamiento antes de tener síntomas. Este estudio en China conversó con 10 padres y madres que vivieron esa situación. Contaron lo difícil que es aceptar un diagnóstico grave cuando el bebé se ve sano, el alivio de verlo crecer bien y la incertidumbre que sigue presente. Si usted vive algo parecido, no está solo: es normal sentir todo eso, y pedir apoyo también es parte del cuidado.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43074741)."
+    },
+    "etiquetas": [
+      "familias",
+      "tratamiento presintomático",
+      "cribado neonatal",
+      "experiencia de padres"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W48",
+    "destacado": false,
+    "pregunta_equipo": "¿Qué pruebas usamos para seguir la evolución de mi hijo o hija y cuánto cambio se considera real?",
+    "conflictos": null,
+    "id": "2026-11-fiabilidad-medidas-adultos-ame",
+    "fecha_publicacion": "2026-09-03",
+    "categoria": "estudios",
+    "titulo": "Las pruebas de fuerza y función más usadas en adultos con AME son muy fiables de una semana a otra",
+    "titulo_original": "Test-retest reliability and associations of strength and functional outcome measures in adults with spinal muscular atrophy",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Orphanet Journal of Rare Diseases",
+      "autores": "García-Alcántara G, Decostre V, Banos M, … Hogrel JY",
+      "url": "https://doi.org/10.1186/s13023-026-04579-w",
+      "doi": "10.1186/s13023-026-04579-w",
+      "pmid": "43086911"
+    },
+    "resumen_tecnico": "Estudio del registro nacional francés de AME en 44 adultos con AME tipo 2 o 3, evaluados dos veces con un intervalo de dos semanas en función motora, fuerza y destreza de miembros superiores, marcha y función respiratoria. No hubo cambios significativos entre las dos visitas. La mayoría de las medidas mostró una reproducibilidad excelente (CCI > 0,95), con errores estándar de medición relativos menores al 10 %, y fuertes correlaciones entre sí (p < 0,001). La fuerza de prensión, la MFM, el RULM y la CVF fueron de las medidas más fiables, aunque el RULM tiene efectos techo y suelo conocidos.",
+    "puntos_clave": [
+      "Excelente reproducibilidad a corto plazo (CCI > 0,95).",
+      "La prensión, la MFM, el RULM y la CVF destacan como las medidas más fiables.",
+      "Ayuda a distinguir un cambio real de la variabilidad de la medición."
+    ],
+    "limitaciones": "Solo adultos con AME tipos 2 y 3 de un registro; la fiabilidad a corto plazo no informa sobre la sensibilidad al cambio en el tiempo.",
+    "resumen_familias": "Cuando se evalúa si un tratamiento funciona, hay que estar seguros de que las pruebas miden bien y no varían por azar. Este estudio en Francia evaluó dos veces, con dos semanas de diferencia, a 44 adultos con AME, y encontró que las pruebas de fuerza, movimiento y respiración dan resultados muy parecidos. Eso da confianza para interpretar los cambios en los controles.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43086911). Publicado en línea en septiembre e indexado en PubMed en noviembre de 2026."
+    },
+    "etiquetas": [
+      "medidas de resultado",
+      "adultos",
+      "fiabilidad",
+      "registro francés"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W48",
+    "destacado": false,
+    "pregunta_equipo": "¿Nuestro país incluye la AME en la prueba del talón? ¿Cómo podemos apoyar que se incluya?",
+    "conflictos": null,
+    "id": "2026-11-cribado-neonatal-grecia",
+    "fecha_publicacion": "2026-11-12",
+    "categoria": "estudios",
+    "titulo": "Grecia inicia un piloto nacional de cribado neonatal combinado de AME e inmunodeficiencias",
+    "titulo_original": "Nationwide Pilot Newborn Screening for Spinal Muscular Atrophy and Inborn Errors of Immunity in Greece",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "International Journal of Neonatal Screening",
+      "autores": "Skopa I, Dikoglou-Tzanetatou E, Petropoulou T, … Kolialexi A",
+      "url": "https://doi.org/10.3390/ijns12040099",
+      "doi": "10.3390/ijns12040099",
+      "pmid": "43081531"
+    },
+    "resumen_tecnico": "Primera experiencia griega de cribado neonatal combinado para AME (detección cualitativa del exón 7 de SMN1) y linfopenias T y B graves (TREC/KREC), con una sola muestra de sangre seca. En 2026 se cribaron 29.460 recién nacidos. El 7,36 % requirió repetir el análisis y en 481 se pidió una segunda muestra. La confirmación identificó cuatro casos clínicamente significativos: dos con AME, uno con linfopenia T grave por deleción 22q11.2 y uno con síndrome CHARGE.",
+    "puntos_clave": [
+      "Se identificaron 2 bebés con AME entre 29.460 cribados.",
+      "Es factible combinar el cribado de AME y de inmunodeficiencias en una sola muestra.",
+      "La tasa de repetición fue alta, lo que exige un buen sistema de seguimiento."
+    ],
+    "limitaciones": "Programa piloto descriptivo; no informa el número de copias de SMN2 ni los resultados clínicos de los niños detectados.",
+    "resumen_familias": "Grecia empezó a probar la detección de la AME en todos los recién nacidos con la prueba del talón, junto con otras enfermedades del sistema inmune. En casi 30.000 bebés encontraron 2 con AME, que así pudieron ser tratados a tiempo. Es un ejemplo más de que el cribado neonatal es posible y cambia la historia de la AME.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43081531)."
+    },
+    "etiquetas": [
+      "cribado neonatal",
+      "prueba del talón",
+      "Grecia",
+      "salud pública"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W48",
+    "destacado": false,
+    "pregunta_equipo": "¿Podría mi hijo o hija beneficiarse de bloques de rehabilitación intensiva, y cuál sería la mejor modalidad para su caso?",
+    "conflictos": null,
+    "id": "2026-11-equinoterapia-ame2-caso",
+    "fecha_publicacion": "2026-11-05",
+    "categoria": "rehabilitacion",
+    "titulo": "Fisioterapia asistida con caballo y terapia génica: evolución de una niña de 4 años con AME tipo 2",
+    "titulo_original": "Equine-Assisted Physiotherapy Based on Neuroproprioceptive \"Facilitation and Inhibition\" Principles Combined with Gene Therapy in a 4-Year-Old Girl with Spinal Muscular Atrophy Type II: A Case Report",
+    "tipo_fuente": "reporte_caso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Children (Basel)",
+      "autores": "Maříková K, Pokorná M, Černá M, … Řasová K",
+      "url": "https://doi.org/10.3390/children13111529",
+      "doi": "10.3390/children13111529",
+      "pmid": "43089663"
+    },
+    "resumen_tecnico": "Reporte de caso (República Checa) de una niña de 4 años con AME tipo 2 en tratamiento modificador, incluida terapia génica, que completó tres programas intensivos de rehabilitación basados en principios neuropropioceptivos de «facilitación e inhibición», alternando fisioterapia asistida con caballo y fisioterapia ambulatoria individual. Tras la rehabilitación mejoraron la resistencia cervical, la función motora gruesa, la calidad del movimiento de los miembros superiores y la independencia funcional. La HFMSE pasó de 48 a 54 puntos. El CHOP INTEND se mantuvo en el máximo (64/64), lo que impidió detectar cambios con esa escala. El análisis 3D del movimiento documentó cambios coherentes con las metas, y el análisis exploratorio de ARN no codificante en sangre no permite conclusiones.",
+    "puntos_clave": [
+      "La HFMSE subió de 48 a 54 con rehabilitación intensiva junto al tratamiento farmacológico.",
+      "El CHOP INTEND tuvo efecto techo: no sirve para seguir a esta niña.",
+      "No se puede separar el efecto de la rehabilitación del de la terapia génica ni del desarrollo propio."
+    ],
+    "limitaciones": "Caso único, sin control; la mejoría puede deberse al desarrollo esperado con la terapia génica. Faltan valores basales de espirometría.",
+    "resumen_familias": "Este artículo describe a una niña de 4 años con AME tipo 2 que, además de su tratamiento con terapia génica, hizo programas intensivos de fisioterapia, algunos sobre un caballo. Con el tiempo mejoró su fuerza, su movimiento y su independencia. Como es una sola niña y también recibía terapia génica, no se puede saber cuánto ayudó cada cosa, pero muestra que la rehabilitación activa sigue siendo parte importante del cuidado.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43089663)."
+    },
+    "etiquetas": [
+      "equinoterapia",
+      "fisioterapia intensiva",
+      "terapia génica",
+      "AME tipo 2"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W48",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-11-bci-realidad-virtual-silla-ame",
+    "fecha_publicacion": "2026-11-05",
+    "categoria": "rehabilitacion",
+    "titulo": "Controlar una silla de ruedas virtual con el pensamiento y los parpadeos: estudio piloto en niños con discapacidad motora grave",
+    "titulo_original": "Hybrid EEG-EOG Brain-Computer Interface for Virtual-Reality Powered Mobility Training in Children with Severe Neuromotor Disabilities: A Multiple-Case Feasibility Study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Children (Basel)",
+      "autores": "Marcaccini K, Pulvirenti F, Pierotti F, … Orlandi S",
+      "url": "https://doi.org/10.3390/children13111531",
+      "doi": "10.3390/children13111531",
+      "pmid": "43089661"
+    },
+    "resumen_tecnico": "Estudio de factibilidad de casos múltiples (Italia) con 6 participantes (edad media: 13 años) con discapacidad neuromotora grave (miopatía central core, distrofia muscular congénita LAMA2, AME tipo 2 y parálisis cerebral). Usaron una interfaz cerebro-computador híbrida: imaginería motora por EEG para girar y parpadeos detectados por EOG para comandos, conectada a un simulador de silla de ruedas eléctrica en realidad virtual. La precisión media fue del 67 % (77 % considerando solo las evaluaciones exitosas). Cuatro de los seis completaron el protocolo; dos abandonaron por no lograr un control estable. La realidad virtual fue bien tolerada, sin abandonos por malestar.",
+    "puntos_clave": [
+      "Abre una vía de movilidad para quienes no pueden usar un joystick.",
+      "Cuatro de seis participantes lograron navegar en el simulador.",
+      "Tecnología todavía experimental, con gran variabilidad entre usuarios."
+    ],
+    "limitaciones": "Solo 6 participantes con diagnósticos distintos; el resumen no desglosa los resultados por diagnóstico. Fue en un simulador, no en una silla real.",
+    "resumen_familias": "Algunos niños con AME muy debilitados no pueden manejar una silla de ruedas eléctrica con la mano. Investigadores en Italia probaron un sistema que lee la actividad del cerebro y los parpadeos para manejar una silla en realidad virtual. Cuatro de seis jóvenes lo lograron. Es una tecnología en desarrollo y aún no está disponible, pero apunta a dar más autonomía a quienes hoy tienen menos opciones.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43089661)."
+    },
+    "etiquetas": [
+      "interfaz cerebro-computador",
+      "realidad virtual",
+      "movilidad motorizada",
+      "tecnología"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W48",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": "Todos los autores son empleados de Novartis y tienen acciones de la empresa.",
+    "id": "2026-11-oav101-seguridad-reproductiva-ratones",
+    "fecha_publicacion": "2026-10-28",
+    "categoria": "descubrimientos",
+    "titulo": "En ratones, la terapia génica de la AME no pasó a las células reproductivas ni afectó la fertilidad",
+    "titulo_original": "Reproductive safety and germline transmission risk of onasemnogene abeparvovec following i.v. or i.c.v. administration in mice",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "no_aplica",
+    "fuente": {
+      "nombre": "Molecular Therapy Advances",
+      "autores": "Tukov FF, Libertini S, Del Rio T, … DeLise AM",
+      "url": "https://doi.org/10.1016/j.omta.2026.201881",
+      "doi": "10.1016/j.omta.2026.201881",
+      "pmid": "43105839"
+    },
+    "resumen_tecnico": "Evaluación no clínica de onasemnogén abeparvovec (OAV101) administrado por vía intravenosa o intracerebroventricular a ratones recién nacidos. Hasta 24 semanas después se detectaron niveles bajos de ADN del vector en tejido ovárico y testicular, pero no en espermatozoides, y la hibridación in situ lo localizó en escasas células no germinales, sin señal en ovocitos. OAV101 no afectó la función gonadal, el apareamiento, la implantación ni la fertilidad. No se detectó vector ni efectos adversos en las parejas ni en las crías, ni en los fetos de hembras tratadas durante la gestación. Los autores concluyen que el riesgo de transmisión germinal, infertilidad o toxicidad embriofetal es despreciable a dosis clínicamente relevantes.",
+    "puntos_clave": [
+      "No se detectó el vector en espermatozoides ni en ovocitos.",
+      "Sin efectos sobre la fertilidad ni sobre las crías en ratones.",
+      "Estudio realizado íntegramente por empleados de Novartis."
+    ],
+    "limitaciones": "Datos en ratones, que pueden no reflejar a los humanos. No aborda el riesgo de tumores por inserción comunicado por la FDA en noviembre. Todos los autores son empleados del fabricante.",
+    "resumen_familias": "Muchas familias se preguntan si la terapia génica de la AME podría afectar la fertilidad futura o transmitirse a los hijos. Este estudio en ratones, hecho por la empresa que fabrica el tratamiento, no encontró que el material genético llegara a los espermatozoides ni a los óvulos, ni que afectara la fertilidad o a las crías. Es tranquilizador, pero son datos en animales y no responden a la alerta de la FDA sobre tumores.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43105839)."
+    },
+    "etiquetas": [
+      "Zolgensma",
+      "Itvisma",
+      "seguridad",
+      "fertilidad",
+      "modelo murino"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W48",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-11-musculo-ame-ela-transcriptomica",
+    "fecha_publicacion": "2026-11-28",
+    "categoria": "descubrimientos",
+    "titulo": "El músculo de personas con AME y ELA activa programas comunes de remodelación según la gravedad",
+    "titulo_original": "Transcriptomic and Epigenomic Profiling Uncovers Shared Muscle-Intrinsic Remodelling Pathways in Spinal Muscular Atrophy and Amyotrophic Lateral Sclerosis",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "no_aplica",
+    "fuente": {
+      "nombre": "Journal of Cachexia, Sarcopenia and Muscle",
+      "autores": "Gokul-Nath R, Matias-Valiente L, Collins C, … Díaz-Manera J",
+      "url": "https://doi.org/10.1002/jcsm.70433",
+      "doi": "10.1002/jcsm.70433",
+      "pmid": "43104589"
+    },
+    "resumen_tecnico": "Secuenciación de ARN de núcleo único (79.496 núcleos) en biopsias musculares de 7 personas con AME, 4 con ELA esporádica y 6 controles, con ATAC-seq en un subgrupo. Se identificaron 982 genes aumentados y 1.355 disminuidos en la AME, con 449 genes aumentados compartidos con la ELA. Ambas enfermedades activaron vías de remodelación de la unión neuromuscular, guía axonal, calcio y estrés, con menor expresión de genes de respiración mitocondrial. El primer componente principal se correlacionó con la gravedad histológica (R = 0,8). Las etapas tempranas mostraron respuestas de estrés y las tardías, expansión de la matriz extracelular y señales adipogénicas. Netrina-1 y BDNF mejoraron la supervivencia de motoneuronas in vitro.",
+    "puntos_clave": [
+      "El propio músculo participa activamente en la enfermedad, no solo las motoneuronas.",
+      "Hay programas comunes entre AME y ELA ligados a la gravedad.",
+      "Señala posibles blancos que actúan sobre el músculo (por ejemplo, netrina-1)."
+    ],
+    "limitaciones": "Muestras pequeñas de biopsias humanas; la validación funcional fue in vitro. Su aplicación clínica es lejana.",
+    "resumen_familias": "Investigadores estudiaron muestras de músculo de personas con AME y con otra enfermedad de las neuronas motoras (ELA). Vieron que el músculo no es solo una víctima pasiva: activa respuestas propias que cambian según la gravedad. Entender esto podría ayudar a diseñar tratamientos que protejan el músculo, como complemento de los actuales. Es investigación básica.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43104589)."
+    },
+    "etiquetas": [
+      "músculo",
+      "transcriptómica",
+      "ELA",
+      "unión neuromuscular"
+    ]
   }
 ]

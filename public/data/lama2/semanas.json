@@ -1,5 +1,16 @@
 [
   {
+    "semana": "2026-W48",
+    "desde": "2026-11-23",
+    "hasta": "2026-11-29",
+    "titular": "Tecnología para la movilidad en debilidad grave",
+    "resumen_tecnico": "Un estudio de factibilidad italiano (n = 6, incluyó distrofia muscular congénita LAMA2) probó una interfaz cerebro-computador EEG-EOG para controlar una silla de ruedas en realidad virtual: 4 de 6 completaron el protocolo, con una precisión media del 67 %.",
+    "resumen_familias": "Jóvenes con debilidad muy grave, entre ellos con distrofia LAMA2, probaron manejar una silla en realidad virtual con la mente y los parpadeos. Es tecnología en desarrollo.",
+    "destacados": [
+      "2026-11-bci-realidad-virtual-silla-lama2"
+    ]
+  },
+  {
     "semana": "2026-W47",
     "desde": "2026-11-16",
     "hasta": "2026-11-22",

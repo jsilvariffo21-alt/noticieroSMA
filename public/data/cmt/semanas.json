@@ -1,5 +1,17 @@
 [
   {
+    "semana": "2026-W48",
+    "desde": "2026-11-23",
+    "hasta": "2026-11-29",
+    "titular": "Primer ensayo en humanos con células mesenquimales en CMT1A",
+    "resumen_tecnico": "Un ensayo de fase 1 abierto (n = 9) con células mesenquimales intravenosas de gelatina de Wharton en CMT1A no mostró eventos adversos graves a 16 semanas; la eficacia no es evaluable. Un panel de expansiones de repeticiones diagnosticó una familia con CMT axonal por NOTCH2NLC en pacientes con exoma negativo.",
+    "resumen_familias": "Se probó por primera vez en personas con CMT1A un tratamiento con células, y fue seguro a corto plazo; falta saber si funciona. También se mostró que buscar «repeticiones» en los genes ayuda a diagnosticar a quienes no tenían respuesta genética.",
+    "destacados": [
+      "2026-11-celulas-mesenquimales-cmt1a-fase1",
+      "2026-11-panel-expansiones-notch2nlc"
+    ]
+  },
+  {
     "semana": "2026-W47",
     "desde": "2026-11-16",
     "hasta": "2026-11-22",

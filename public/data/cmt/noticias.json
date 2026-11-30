@@ -650,5 +650,86 @@
       "implante coclear",
       "Waardenburg"
     ]
+  },
+  {
+    "condicion": "cmt",
+    "semana": "2026-W48",
+    "destacado": true,
+    "pregunta_equipo": "¿Existen ensayos clínicos regulados para CMT1A en los que mi hijo o hija pueda participar en el futuro?",
+    "conflictos": null,
+    "id": "2026-11-celulas-mesenquimales-cmt1a-fase1",
+    "fecha_publicacion": "2026-11-26",
+    "categoria": "medicamentos",
+    "titulo": "Primer ensayo en personas con células mesenquimales para la CMT1A: seguro a corto plazo",
+    "titulo_original": "Human mesenchymal stromal cells for Charcot-Marie-Tooth disease 1A treatment: a Phase 1 clinical trial",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Orphanet Journal of Rare Diseases",
+      "autores": "Kim H, Kim M, Kwon HM, … Choi BO",
+      "url": "https://doi.org/10.1186/s13023-026-04697-5",
+      "doi": "10.1186/s13023-026-04697-5",
+      "pmid": "43099608",
+      "nct": "NCT05333406"
+    },
+    "resumen_tecnico": "Ensayo de fase 1 abierto (Corea) con células estromales mesenquimales alogénicas derivadas de gelatina de Wharton, administradas en una sola infusión intravenosa a 9 pacientes con CMT1A: dosis baja (5 × 10⁵ células/kg; n = 3) o alta (2,5 × 10⁶ células/kg; n = 6). En las 16 semanas de seguimiento no hubo toxicidades limitantes de dosis ni eventos adversos graves. Se registraron cuatro eventos adversos leves y transitorios (eritema en el sitio de inyección y cefalea), considerados no relacionados o poco probablemente relacionados. Las medidas exploratorias mostraron una reducción numérica del CMTNSv2 en el grupo de dosis alta, pero el estudio no tenía poder para evaluar eficacia.",
+    "puntos_clave": [
+      "Primera evaluación en humanos de células mesenquimales intravenosas en CMT1A.",
+      "Sin eventos adversos graves en 16 semanas.",
+      "No permite concluir eficacia: es un estudio de seguridad pequeño y sin grupo control."
+    ],
+    "limitaciones": "Ensayo abierto, no aleatorizado ni controlado, de solo 9 pacientes y 16 semanas de seguimiento.",
+    "resumen_familias": "En Corea se probó por primera vez en 9 personas con CMT1A un tratamiento con células obtenidas del cordón umbilical, administradas por la vena. En los 4 meses de seguimiento no hubo efectos graves, solo molestias leves. Este tipo de estudio sirve para ver si un tratamiento es seguro, no si funciona; para eso se necesitan estudios más grandes y con grupo de comparación. Desconfíe de ofertas comerciales de «células madre» fuera de ensayos clínicos.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43099608); registro NCT05333406. Es un ensayo de fase 1 abierto, sin aleatorización."
+    },
+    "etiquetas": [
+      "células mesenquimales",
+      "CMT1A",
+      "ensayo de fase 1",
+      "terapia celular"
+    ]
+  },
+  {
+    "condicion": "cmt",
+    "semana": "2026-W48",
+    "destacado": false,
+    "pregunta_equipo": "Si el estudio genético de mi hijo o hija salió negativo, ¿se buscaron expansiones de repeticiones?",
+    "conflictos": null,
+    "id": "2026-11-panel-expansiones-notch2nlc",
+    "fecha_publicacion": "2026-11-13",
+    "categoria": "evidencia",
+    "titulo": "Buscar expansiones de repeticiones ayuda a diagnosticar neuropatías hereditarias que quedan sin causa genética",
+    "titulo_original": "Repeat expansion panel analysis for undiagnosed inherited peripheral neuropathies: methodological validation and clinical characterization of a NOTCH2NLC-related axonal CMT family",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Frontiers in Neurology",
+      "autores": "Wang B, Peng T, Ji T, … Sun G",
+      "url": "https://doi.org/10.3389/fneur.2026.1880278",
+      "doi": "10.3389/fneur.2026.1880278",
+      "pmid": "43105657"
+    },
+    "resumen_tecnico": "Entre el 35 % y el 70 % de los pacientes con CMT quedan sin diagnóstico genético. Se estudiaron 22 casos índice chinos con neuropatía hereditaria, negativos para variantes en el número de copias de PMP22 y para secuenciación de exoma, con un panel de expansiones de repeticiones de 51 genes (secuenciación de lectura larga y validación por PCR). Se identificó una expansión GGC patogénica en NOTCH2NLC (90 a 119 repeticiones) que segregaba en 4 afectados de una familia con CMT axonal (rendimiento: 1 de 22, 4,5 %). Presentaban neuropatía motora-sensitiva lentamente progresiva con compromiso oculofaringofacial y marcada heterogeneidad dentro de la familia, que no se explicó por el tamaño de la expansión ni por la metilación del promotor.",
+    "puntos_clave": [
+      "Cuando el exoma es negativo, conviene buscar expansiones de repeticiones (NOTCH2NLC, RFC1, etc.).",
+      "El rendimiento diagnóstico en esta cohorte fue de 1 en 22.",
+      "Puede haber gran variabilidad clínica dentro de una misma familia."
+    ],
+    "limitaciones": "Cohorte pequeña y de un solo país; el rendimiento puede variar en otras poblaciones.",
+    "resumen_familias": "Muchas personas con CMT no logran saber qué gen la causa, incluso después de estudios genéticos amplios. Este estudio muestra que algunas formas se deben a un tipo especial de cambio genético, las «repeticiones», que los exámenes habituales no detectan. Si su familia no tiene un diagnóstico genético, vale la pena preguntar si se buscaron estas repeticiones.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-11-30",
+      "nota": "Resumen verificado en PubMed (PMID 43105657)."
+    },
+    "etiquetas": [
+      "diagnóstico genético",
+      "expansiones de repeticiones",
+      "NOTCH2NLC",
+      "CMT axonal"
+    ]
   }
 ]
