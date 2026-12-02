@@ -89,9 +89,13 @@ def main() -> int:
 
         for s in semanas:
             ref = s.get("semana", "?")
-            for c in ("semana", "desde", "hasta", "titular", "resumen_tecnico", "resumen_familias", "destacados"):
+            for c in ("semana", "desde", "hasta", "titular", "resumen_tecnico", "resumen_familias"):
                 if not s.get(c):
                     err(f"[semana {ref}] falta '{c}'")
+            if not isinstance(s.get("destacados"), list):
+                err(f"[semana {ref}] 'destacados' debe ser una lista (puede estar vacía)")
+            if "en_curso" in s and not isinstance(s["en_curso"], bool):
+                err(f"[semana {ref}] 'en_curso' debe ser true o false")
             if s.get("desde") and semana_iso(s["desde"]) != ref:
                 err(f"[semana {ref}] 'desde' {s['desde']} no corresponde a esa semana ISO")
             for d in s.get("destacados", []):

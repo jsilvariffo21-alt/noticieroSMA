@@ -66,6 +66,12 @@ Repite los pasos 1 a 6 **para cada condición activa** y luego valida y publica 
    - Espera unos minutos y comprueba que `https://noticierosma.neurorehab-academy.workers.dev/data/<id>/semanas.json` incluya la semana nueva (agrega `?v=<algo>` a la URL para evitar la caché).
    - Si después de 10 minutos no aparece, la conexión entre Cloudflare y GitHub probablemente se cortó. Avisa al usuario que revise **Cloudflare → noticierosma → Settings → Build** (aviso "disconnected from your Git account") y que reconecte el repositorio. No reportes la edición como publicada hasta comprobarlo.
 
+## Ediciones a mitad de semana
+
+Si el usuario pide la actualización antes de que termine la semana, cubre desde el lunes hasta hoy y crea la semana actual en `semanas.json` con `"en_curso": true` (el sitio la muestra como «en curso»), en todas las condiciones activas.
+
+En la edición del lunes siguiente, si la semana anterior tiene `"en_curso": true`: agrega las noticias que falten de esa semana completa, reescribe su `titular`, sus resúmenes y sus `destacados` con la semana entera, y cambia `en_curso` a `false`. Luego continúa con el proceso normal.
+
 ## Agregar una condición nueva
 
 Para mantener el mismo rigor en todas las condiciones:

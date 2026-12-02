@@ -134,7 +134,7 @@
     const s = semanas[estado.semanaIdx];
     $('.semana').hidden = !s;
     if (!s) return;
-    $('#semana-rango').textContent = `${fmtFecha(s.desde)} – ${fmtFecha(s.hasta)}`;
+    $('#semana-rango').textContent = `${fmtFecha(s.desde)} – ${fmtFecha(s.hasta)}${s.en_curso ? ' · en curso' : ''}`;
     $('#semana-titulo').textContent = s.titular;
     $('#semana-texto').textContent = estado.vista === 'familias' ? s.resumen_familias : s.resumen_tecnico;
     const ul = $('#semana-destacados'); ul.replaceChildren();

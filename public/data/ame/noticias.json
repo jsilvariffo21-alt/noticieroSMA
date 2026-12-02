@@ -1205,5 +1205,166 @@
       "ELA",
       "unión neuromuscular"
     ]
+  },
+  {
+    "id": "2026-12-revision-nutricion-terapias-ame",
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "fecha_publicacion": "2026-09-09",
+    "categoria": "evidencia",
+    "titulo": "Revisión sistemática: las terapias modificadoras favorecen algunos aspectos nutricionales, pero la disfagia persiste",
+    "titulo_original": "The effect of pharmacological therapy on the nutritional status and body composition of children with spinal muscular Atrophy: a systematic review",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "destacado": true,
+    "fuente": {
+      "nombre": "Orphanet Journal of Rare Diseases",
+      "autores": "Gallosti S, Sevim M, Foppiani A, … De Amicis R",
+      "url": "https://doi.org/10.1186/s13023-026-04560-7",
+      "doi": "10.1186/s13023-026-04560-7",
+      "pmid": "43114561"
+    },
+    "resumen_tecnico": "Revisión sistemática (PRISMA 2020; PubMed, Scopus y Web of Science, de enero de 2021 a mayo de 2026) con 9 estudios y 354 pacientes pediátricos con AME tipos 1 a 3 tratados con nusinersen, risdiplam u onasemnogén abeparvovec, con calidad evaluada con herramientas JBI y certeza con GRADE. Nusinersen se asoció a mejoras en el crecimiento y la composición corporal, sobre todo en niños ambulantes. Onasemnogén abeparvovec administrado temprano pareció preservar la autonomía para alimentarse, aunque la disfunción bulbar ya establecida a menudo persistió. Evidencia limitada sugiere que risdiplam podría mejorar la deglución en algunos pacientes previamente tratados con terapia génica. La certeza fue de muy baja a moderada.",
+    "puntos_clave": [
+      "Las terapias pueden mejorar el crecimiento y la composición corporal.",
+      "El tratamiento temprano ayuda a preservar la alimentación por boca.",
+      "La disfagia y las dificultades de alimentación persisten, sobre todo en formas graves."
+    ],
+    "limitaciones": "Pocos estudios, mayoritariamente observacionales y con medidas heterogéneas; la certeza va de muy baja a moderada según el desenlace.",
+    "resumen_familias": "Esta revisión reunió 9 estudios con 354 niños con AME para ver si los tratamientos actuales (nusinersen, risdiplam y terapia génica) ayudan con la nutrición y el crecimiento. Encontró algunas mejoras, sobre todo cuando el tratamiento empieza temprano, pero muchos niños con formas graves siguen teniendo dificultad para tragar. Por eso el seguimiento con nutricionista y fonoaudiólogo sigue siendo importante, aunque el tratamiento esté funcionando.",
+    "pregunta_equipo": "¿Mi hijo o hija tiene controles periódicos de nutrición y de deglución, aunque esté en tratamiento?",
+    "conflictos": null,
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-02",
+      "nota": "Resumen verificado en PubMed (PMID 43114561). Publicado en línea en septiembre e indexado en PubMed en diciembre de 2026."
+    },
+    "etiquetas": [
+      "nutrición",
+      "composición corporal",
+      "disfagia",
+      "revisión sistemática",
+      "GRADE"
+    ]
+  },
+  {
+    "id": "2026-12-escala-sma-life-adultos",
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "fecha_publicacion": "2026-12-01",
+    "categoria": "estudios",
+    "titulo": "SMA Life: una nueva escala para evaluar a adolescentes y adultos con AME más allá de las pruebas motoras",
+    "titulo_original": "Validation of a Clinical Outcome Measure for Adolescents and Adult Spinal Muscular Atrophy (SMA) Patients: SMA Life Cross-Sectional Study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "destacado": true,
+    "fuente": {
+      "nombre": "Neurology and Therapy",
+      "autores": "Rebollo P, García-López S, Povedano M, … Vázquez-Costa JF",
+      "url": "https://doi.org/10.1007/s40120-026-01098-5",
+      "doi": "10.1007/s40120-026-01098-5",
+      "pmid": "43117655"
+    },
+    "resumen_tecnico": "Estudio transversal de validación en cinco centros españoles con 106 pacientes de 16 años o más con AME 5q. La herramienta SMA Life (53 ítems iniciales sobre signos y síntomas, más tres biomarcadores) quedó en 41 ítems tras un análisis de Rasch. Mostró una fiabilidad alta (alfa de Cronbach = 0,939; CCI de 0,786 a 0,987) y validez discriminante, pues sus puntajes difirieron según el tipo de AME y el estadio funcional, pero no según la edad ni el sexo. Se correlacionó fuertemente con la HFMSE, el RULM y la SMAIS, que mostraron efectos suelo y techo frente a SMA Life.",
+    "puntos_clave": [
+      "Instrumento diseñado para adolescentes y adultos, donde las escalas motoras tienen efectos techo y suelo.",
+      "Fiabilidad y validez sólidas en 106 pacientes.",
+      "Falta demostrar su sensibilidad al cambio en el tiempo."
+    ],
+    "limitaciones": "Diseño transversal y solo en España. Estudio financiado por Roche, con autores empleados de Roche y de IQVIA.",
+    "resumen_familias": "En adolescentes y adultos con AME, las escalas de movimiento habituales a veces no captan los cambios importantes del día a día. Un grupo español creó y validó SMA Life, un cuestionario clínico que incluye síntomas como la fatiga, la respiración o la deglución, y lo probó en 106 personas con buenos resultados. Podría ayudar a evaluar mejor los tratamientos en jóvenes y adultos.",
+    "pregunta_equipo": "Además de las escalas motoras, ¿cómo evaluamos los síntomas del día a día de mi hijo o hija adolescente?",
+    "conflictos": "Financiado por Roche; varios autores son empleados de Roche Farma España o de IQVIA (contratada por Roche).",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-02",
+      "nota": "Resumen verificado en PubMed (PMID 43117655)."
+    },
+    "etiquetas": [
+      "medidas de resultado",
+      "adolescentes",
+      "adultos",
+      "España"
+    ]
+  },
+  {
+    "id": "2026-12-risdiplam-microvasculatura-ratones",
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "fecha_publicacion": "2026-11-19",
+    "categoria": "descubrimientos",
+    "titulo": "En ratones, risdiplam revierte el daño de los vasos sanguíneos pequeños asociado a la AME",
+    "titulo_original": "Risdiplam rescues systemic microvasculopathy in a severe mouse model of spinal muscular atrophy",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "no_aplica",
+    "destacado": false,
+    "fuente": {
+      "nombre": "JCI Insight",
+      "autores": "Zhang Q, Kim J, Demetriou C, … Zhou H",
+      "url": "https://doi.org/10.1172/jci.insight.205392",
+      "doi": "10.1172/jci.insight.205392",
+      "pmid": "43112160"
+    },
+    "resumen_tecnico": "En células endoteliales humanas con salto inducido del exón 7 de SMN, la transcriptómica mostró alteraciones de vías de citocinas y de interacción receptor-ligando, con EDN1 y CCL2 como firmas consistentes. Risdiplam corrigió el splicing de SMN y restauró la migración endotelial y la formación de tubos. En ratones con AME grave (modelo taiwanés) hubo menor densidad capilar en piel, retina, músculo esquelético y médula espinal, y más células endoteliales circulantes. Risdiplam posnatal sistémico normalizó la densidad capilar en todos los tejidos y redujo las células endoteliales circulantes a niveles control.",
+    "puntos_clave": [
+      "La AME afecta también a los vasos sanguíneos pequeños de varios órganos.",
+      "Ese daño fue reversible con un tratamiento sistémico en ratones.",
+      "Propone incluir marcadores vasculares en futuros estudios clínicos."
+    ],
+    "limitaciones": "Estudio en células y ratones; no hay datos en pacientes.",
+    "resumen_familias": "Cada vez se sabe más que la AME no afecta solo a las neuronas del movimiento, sino también a otros tejidos. Este estudio en ratones mostró que la AME daña los vasos sanguíneos muy pequeños de varios órganos, y que risdiplam (Evrysdi), al llegar a todo el cuerpo, logró revertir ese daño. Todavía no se sabe qué ocurre en personas.",
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-02",
+      "nota": "Resumen verificado en PubMed (PMID 43112160)."
+    },
+    "etiquetas": [
+      "risdiplam",
+      "vasos sanguíneos",
+      "modelo murino",
+      "multisistémico"
+    ]
+  },
+  {
+    "id": "2026-12-financiamiento-zolgensma",
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "fecha_publicacion": "2026-12-01",
+    "categoria": "medicamentos",
+    "titulo": "Cuánto costó desarrollar Zolgensma: ensayos por menos de 10 millones de dólares y patentes por más de 200 millones",
+    "titulo_original": "Following the Money: Financing the Development of Zolgensma",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "no_aplica",
+    "destacado": false,
+    "fuente": {
+      "nombre": "Journal of Law, Medicine & Ethics",
+      "autores": "Love JP, Cassedy C, Schouten A",
+      "url": "https://doi.org/10.1017/jme.2026.10315",
+      "doi": "10.1017/jme.2026.10315",
+      "pmid": "43115025"
+    },
+    "resumen_tecnico": "Análisis de política sanitaria sobre el financiamiento del desarrollo de Zolgensma (onasemnogén abeparvovec), que recibió aportes de gobiernos, universidades, organizaciones de investigación y fundaciones. Los autores concluyen que la inversión privada en I+D llegó solo después de que la terapia entrara en un ensayo clínico financiado inicialmente por fundaciones, y que el costo de todos los ensayos necesarios para la aprobación de la FDA fue relativamente bajo (menos de 10 millones de dólares) por el pequeño número de pacientes. En cambio, la adquisición de los derechos de patente antes de la aprobación superó los 200 millones de dólares, más de 20 veces el costo de los ensayos. Discuten el impacto del alto precio en el acceso y proponen más transparencia y nuevas formas de financiar terapias para enfermedades raras.",
+    "puntos_clave": [
+      "Fundaciones y financiamiento público sostuvieron las etapas iniciales.",
+      "Los ensayos para la aprobación costaron menos de 10 millones de dólares.",
+      "Aporta argumentos al debate sobre precios y acceso a terapias para enfermedades raras."
+    ],
+    "limitaciones": "Análisis basado en información pública y con una postura de política sanitaria; no evalúa la eficacia ni la seguridad del tratamiento.",
+    "resumen_familias": "Zolgensma es uno de los medicamentos más caros del mundo. Este análisis reconstruyó cómo se financió su desarrollo y encontró que gran parte del trabajo inicial lo pagaron fundaciones y fondos públicos, y que los ensayos clínicos costaron menos de 10 millones de dólares. Los autores usan estos datos para pedir más transparencia y precios más justos. Es información útil para las organizaciones de pacientes que trabajan por el acceso a los tratamientos.",
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-02",
+      "nota": "Resumen verificado en PubMed (PMID 43115025)."
+    },
+    "etiquetas": [
+      "Zolgensma",
+      "precio",
+      "acceso",
+      "política sanitaria"
+    ]
   }
 ]
