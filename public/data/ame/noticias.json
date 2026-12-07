@@ -1366,5 +1366,288 @@
       "acceso",
       "política sanitaria"
     ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "destacado": true,
+    "pregunta_equipo": "¿Cuántas sesiones de rehabilitación a la semana serían ideales para mi hijo o hija, y qué podemos hacer en casa para mantener la constancia?",
+    "conflictos": null,
+    "id": "2026-12-rehabilitacion-constante-nusinersen",
+    "fecha_publicacion": "2026-10-27",
+    "categoria": "rehabilitacion",
+    "titulo": "Hacer rehabilitación de forma constante se asocia a más ganancias motoras en niños con AME tratados con nusinersen",
+    "titulo_original": "Consistent rehabilitation therapy is associated with motor function gains in nusinersen-treated children with later-onset spinal muscular atrophy: an 18-month retrospective cohort study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Translational Pediatrics",
+      "autores": "Zhao JL, Xu SH, Yu YC, … Mao SS",
+      "url": "https://doi.org/10.21037/tp-2026-0718",
+      "doi": "10.21037/tp-2026-0718",
+      "pmid": "43135480"
+    },
+    "resumen_tecnico": "Cohorte retrospectiva (China) de 52 niños con AME tipo 2 o 3 tratados con nusinersen, agrupados según su adherencia real a la rehabilitación: constante (3 o más sesiones por semana; n = 25) o no constante. En el grupo constante, la HFMSE aumentó 2,76 puntos a los 10 meses, 4,48 a los 14 y 5,72 a los 18 (p < 0,001), y el RULM 2,79, 3,36 y 4,21 puntos, respectivamente. A los 18 meses, el 80 % del grupo constante logró un cambio clínicamente significativo en la HFMSE, frente al 40,7 % del otro grupo (p = 0,005). Un modelo mixto confirmó mayores aumentos mensuales en la HFMSE y el RULM con rehabilitación constante.",
+    "puntos_clave": [
+      "Con 3 o más sesiones por semana, el 80 % logró una mejoría clínicamente significativa, frente al 40,7 %.",
+      "El beneficio crece de forma sostenida durante 18 meses.",
+      "Apoya combinar el tratamiento farmacológico con rehabilitación regular."
+    ],
+    "limitaciones": "Diseño retrospectivo y no aleatorizado: las familias con mayor adherencia pueden diferir en otros factores (gravedad, recursos, apoyo). Un solo centro.",
+    "resumen_familias": "Este estudio en China siguió durante 18 meses a 52 niños con AME tipos 2 y 3 tratados con nusinersen. Los que hicieron rehabilitación al menos 3 veces por semana mejoraron bastante más su movimiento: 8 de cada 10 lograron un avance importante, frente a 4 de cada 10 en los que la hicieron de forma irregular. No prueba por sí solo que la terapia sea la causa, pero refuerza que el medicamento y la kinesiología funcionan mejor juntos.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-07",
+      "nota": "Resumen verificado en PubMed (PMID 43135480). Publicado en línea en octubre e indexado en PubMed en diciembre de 2026."
+    },
+    "etiquetas": [
+      "rehabilitación",
+      "kinesiología",
+      "nusinersen",
+      "adherencia"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "destacado": true,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-12-prioridades-investigacion-sma-europe",
+    "fecha_publicacion": "2026-09-10",
+    "categoria": "evidencia",
+    "titulo": "Pacientes, familias y profesionales de 22 países definen las 10 preguntas de investigación prioritarias en AME",
+    "titulo_original": "From questions to impact in spinal muscular atrophy - identifying community-driven research priorities through a multi-stakeholder European initiative",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "no_aplica",
+    "fuente": {
+      "nombre": "Orphanet Journal of Rare Diseases",
+      "autores": "Gusset N, Christie-Brown V, Bruno C, … Erbas Y",
+      "url": "https://doi.org/10.1186/s13023-026-04588-9",
+      "doi": "10.1186/s13023-026-04588-9",
+      "pmid": "43120316"
+    },
+    "resumen_tecnico": "SMA Europe lideró una alianza multinacional para definir prioridades de investigación con el método de la James Lind Alliance. Más de 900 participantes de 22 países (pacientes, cuidadores y profesionales) propusieron preguntas, que se consolidaron y priorizaron mediante encuestas y un taller de consenso hasta llegar a un «Top 10». Las prioridades se agruparon en ocho áreas, por orden de importancia: regeneración del sistema neuromuscular; biomarcadores; metabolismo y dieta; fisioterapia personalizada; impacto de la AME en vías, células y tejidos; huesos y articulaciones; manejo de la fatiga; y tecnología innovadora. Un taller de expertos identificó las áreas de mayor impacto y se lanzó una campaña de difusión dirigida a investigadores y financiadores.",
+    "puntos_clave": [
+      "Más de 900 participantes de 22 países.",
+      "La fisioterapia personalizada, la dieta, los huesos y la fatiga están entre las prioridades.",
+      "Busca orientar el financiamiento según lo que importa a la comunidad."
+    ],
+    "limitaciones": "Ejercicio de priorización centrado en Europa; no aporta datos clínicos.",
+    "resumen_familias": "SMA Europe preguntó a más de 900 personas de 22 países (pacientes, familias y profesionales) qué preguntas sobre la AME deberían investigarse primero. Entre las prioridades están cómo regenerar el sistema neuromuscular, encontrar marcadores para seguir la enfermedad, la alimentación, la kinesiología personalizada, los huesos y articulaciones, y la fatiga. Es una buena noticia que la voz de las familias guíe la investigación.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-07",
+      "nota": "Resumen verificado en PubMed (PMID 43120316). Publicado en línea en septiembre e indexado en PubMed en diciembre de 2026."
+    },
+    "etiquetas": [
+      "prioridades de investigación",
+      "participación de pacientes",
+      "SMA Europe"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "destacado": true,
+    "pregunta_equipo": "Además de la fuerza, ¿cómo estamos siguiendo el desarrollo general (lenguaje, aprendizaje y conducta) de mi hijo o hija?",
+    "conflictos": null,
+    "id": "2026-12-ame-infantil-neurodesarrollo",
+    "fecha_publicacion": "2026-12-02",
+    "categoria": "evidencia",
+    "titulo": "Expertos proponen entender la AME infantil como una enfermedad del neurodesarrollo además de neurodegenerativa",
+    "titulo_original": "Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "no_aplica",
+    "fuente": {
+      "nombre": "Brain",
+      "autores": "Baranello G, Mynott J, Sumner CJ, … Gillingwater TH",
+      "url": "https://doi.org/10.1093/brain/awag422",
+      "doi": "10.1093/brain/awag422",
+      "pmid": "43121208"
+    },
+    "resumen_tecnico": "Artículo de revisión y opinión en Brain. Plantea que, aunque la AME se consideró una enfermedad degenerativa de las motoneuronas alfa, los nuevos tratamientos revelan fenotipos que sugieren alteraciones del neurodesarrollo. Las terapias son más eficaces en etapa presintomática, pero los déficits neurológicos suelen persistir en los casos graves pese al tratamiento temprano. La evidencia indica que el desarrollo del sistema neuromuscular se altera ya en el útero en bebés con 1 o 2 copias de SMN2, y que esto podría ser un requisito para la rápida degeneración neonatal. Preocupa que las alteraciones del desarrollo se extiendan a otras regiones del sistema nervioso central y a otros órganos. Los autores proponen caracterizar el neurodesarrollo de los pacientes tratados y seguir desarrollando protocolos seguros de tratamiento prenatal.",
+    "puntos_clave": [
+      "En los bebés con 1 o 2 copias de SMN2, la enfermedad podría comenzar antes de nacer.",
+      "Explica por qué algunos déficits persisten pese al tratamiento temprano.",
+      "Propone vigilar el neurodesarrollo y estudiar el tratamiento prenatal."
+    ],
+    "limitaciones": "Artículo de perspectiva basado en evidencia emergente; no presenta datos nuevos.",
+    "resumen_familias": "Un grupo de expertos internacionales propone mirar la AME de los bebés de una manera nueva: no solo como una enfermedad en la que las neuronas del movimiento se van dañando, sino también como una que puede alterar el desarrollo desde antes de nacer en las formas más graves. Esto ayuda a entender por qué algunos niños tratados muy temprano igual tienen dificultades, y por qué es importante seguir de cerca su desarrollo en general, no solo su fuerza.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-07",
+      "nota": "Resumen verificado en PubMed (PMID 43121208)."
+    },
+    "etiquetas": [
+      "neurodesarrollo",
+      "AME tipo 1",
+      "tratamiento prenatal",
+      "SMN2"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "destacado": false,
+    "pregunta_equipo": "¿Deberíamos evaluar con fonoaudiología la masticación, la deglución y la apertura de la boca?",
+    "conflictos": null,
+    "id": "2026-12-funcion-bulbar-adultos-ame",
+    "fecha_publicacion": "2026-12-02",
+    "categoria": "estudios",
+    "titulo": "Masticar, tragar y abrir la boca: un cuestionario sencillo ayuda a detectar problemas bulbares en adultos con AME",
+    "titulo_original": "Bulbar dysfunction in spinal muscular atrophy: comparison of oral function tests and patient-reported symptoms",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Orphanet Journal of Rare Diseases",
+      "autores": "Al Ali Alattar L, Portegys S, Leflerová D, … Kruse T",
+      "url": "https://doi.org/10.1186/s13023-026-04737-0",
+      "doi": "10.1186/s13023-026-04737-0",
+      "pmid": "43133384"
+    },
+    "resumen_tecnico": "Estudio prospectivo transversal (Alemania) con 57 adultos con AME 5q (edad media: 37,7 años). Se compararon pruebas objetivas de función oral (fuerza y resistencia de mordida y de lengua, apertura bucal máxima y Bogenhausener Dysphagia Score) con síntomas reportados mediante el cuestionario DDD(p)NMD. Quienes reportaban atragantamientos frecuentes o dificultad para masticar tenían valores significativamente menores (p < 0,05), y las pruebas discriminaron bien entre pacientes con y sin síntomas (AUC > 0,70). Hubo concordancia en 26 participantes; 24 reportaron más síntomas de los predichos y 7 menos. La concordancia fue mayor en la AME tipo 3 que en la tipo 2.",
+    "puntos_clave": [
+      "Un cuestionario breve sirve como tamizaje de los problemas bulbares.",
+      "La dificultad para masticar y la apertura bucal limitada fueron los ítems más informativos.",
+      "Muchos pacientes reportan síntomas que las pruebas orales no explican: hay que escucharlos."
+    ],
+    "limitaciones": "Estudio transversal en adultos de dos centros alemanes; no evalúa niños ni la evolución en el tiempo.",
+    "resumen_familias": "En la AME, los músculos de la boca y la garganta pueden debilitarse y dificultar masticar, tragar o abrir bien la boca. Este estudio con 57 adultos mostró que un cuestionario sencillo sobre estos síntomas ayuda a detectar quién necesita una evaluación más detallada. También encontró que muchas personas sienten más dificultades de las que muestran las pruebas, así que lo que la persona cuenta es importante.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-07",
+      "nota": "Resumen verificado en PubMed (PMID 43133384)."
+    },
+    "etiquetas": [
+      "función bulbar",
+      "deglución",
+      "masticación",
+      "adultos",
+      "fonoaudiología"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": "Algunos autores declaran honorarios o apoyo de investigación de la industria farmacéutica, incluidos fabricantes de terapias para la AME.",
+    "id": "2026-12-perfil-inmune-adultos-ame",
+    "fecha_publicacion": "2026-12-01",
+    "categoria": "estudios",
+    "titulo": "Adultos con AME reportan menos infecciones durante el tratamiento con nusinersen o risdiplam",
+    "titulo_original": "Blood and immune profiles in adults with 5q-associated spinal muscular atrophy receiving SMN2-splicing modifiers",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of Neuroimmunology",
+      "autores": "Schacht RR, Thimm A, Lipka J, … Hagenacker T",
+      "url": "https://doi.org/10.1016/j.jneuroim.2026.579141",
+      "doi": "10.1016/j.jneuroim.2026.579141",
+      "pmid": "43131836"
+    },
+    "resumen_tecnico": "Estudio exploratorio transversal de un solo centro (Alemania) con 80 adultos con AME tratados durante al menos 6 meses con nusinersen o risdiplam; 74 respondieron un cuestionario retrospectivo sobre infecciones. Las infecciones anuales disminuyeron de 2,8 a 1,8 con nusinersen (−35,7 %; p = 0,025) y de 1,94 a 1,44 con risdiplam (−25,8 %; p < 0,001). La IgG2 y la IgG4 fueron mayores con risdiplam que con nusinersen. Las plaquetas fueron mayores en la AME tipo 2 que en la tipo 3, y se observaron elevaciones de plaquetas, C3 y C4 en el 12,5 %, 11,5 % y 24,4 %, respectivamente.",
+    "puntos_clave": [
+      "Menos infecciones reportadas durante el tratamiento con ambos fármacos.",
+      "Diferencias inmunológicas entre nusinersen y risdiplam.",
+      "Apoya la idea de la AME como enfermedad multisistémica."
+    ],
+    "limitaciones": "Diseño transversal, infecciones reportadas de forma retrospectiva (sesgo de recuerdo), diferencias basales entre grupos y análisis sin ajuste; no permite inferir causalidad.",
+    "resumen_familias": "Este estudio en Alemania preguntó a 80 adultos con AME cuántas infecciones tenían al año antes y durante el tratamiento con nusinersen o risdiplam. En ambos casos reportaron menos infecciones con el tratamiento. También vio algunas diferencias en las defensas entre los dos medicamentos. Como se basa en recuerdos y en una sola muestra de sangre, es una señal interesante, pero no una conclusión firme.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-07",
+      "nota": "Resumen verificado en PubMed (PMID 43131836)."
+    },
+    "etiquetas": [
+      "sistema inmune",
+      "infecciones",
+      "nusinersen",
+      "risdiplam",
+      "adultos"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "destacado": false,
+    "pregunta_equipo": "Si mi hijo o hija tiene escoliosis o la columna operada, ¿cómo se hace la punción para el tratamiento y qué precauciones se toman?",
+    "conflictos": null,
+    "id": "2026-12-radiacion-fluoroscopia-nusinersen",
+    "fecha_publicacion": "2026-12-02",
+    "categoria": "medicamentos",
+    "titulo": "La punción lumbar guiada con rayos X para nusinersen expone a dosis de radiación muy por debajo de los umbrales de riesgo",
+    "titulo_original": "The Effects of Radiation Exposure on Patients With Spinal Muscular Atrophy Undergoing Fluoroscopy Guided Intrathecal Nusinersen Administration",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of UOEH",
+      "autores": "Shibahara J, Fukuda T, Terukina T, … Fukano R",
+      "url": "https://doi.org/10.7888/juoeh.48.225",
+      "doi": "10.7888/juoeh.48.225",
+      "pmid": "43127242"
+    },
+    "resumen_tecnico": "Estudio retrospectivo (Japón) de 39 punciones lumbares guiadas por fluoroscopia en 5 pacientes con AME (útil en escoliosis grave o tras artrodesis espinal). No hubo eventos adversos evidentes. La dosis mediana por procedimiento fue de 17,4 μGy. Con nusinersen de por vida (dos veces al año durante 87 años) se estimó una exposición acumulada de 3.027,62 μGy, muy por debajo del umbral de reacción tisular por procedimiento (2.000.000 μGy) y del umbral acumulado asociado a mayor riesgo de cáncer (100.000 μGy). Los autores concluyen que el beneficio supera claramente el riesgo de radiación.",
+    "puntos_clave": [
+      "Relevante para pacientes con escoliosis grave o artrodesis espinal.",
+      "La exposición estimada de por vida es unas 30 veces menor que el umbral de riesgo de cáncer.",
+      "Ayuda a tranquilizar sobre una preocupación frecuente."
+    ],
+    "limitaciones": "Solo 5 pacientes de un centro; la estimación de por vida es una proyección teórica.",
+    "resumen_familias": "En niños con escoliosis grave o con la columna operada, la punción lumbar para administrar nusinersen a veces se hace con ayuda de rayos X. Este estudio en Japón calculó la radiación recibida: incluso recibiendo el tratamiento toda la vida, la dosis estimada queda muy por debajo de los niveles que se asocian a riesgo. Es una buena noticia para las familias preocupadas por esto.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-07",
+      "nota": "Resumen verificado en PubMed (PMID 43127242)."
+    },
+    "etiquetas": [
+      "nusinersen",
+      "punción lumbar",
+      "fluoroscopia",
+      "radiación",
+      "escoliosis",
+      "artrodesis"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W49",
+    "destacado": false,
+    "pregunta_equipo": "¿Qué apoyos existen para el bienestar emocional de quienes cuidamos?",
+    "conflictos": null,
+    "id": "2026-12-espiritualidad-madres-ame",
+    "fecha_publicacion": "2026-12-04",
+    "categoria": "estudios",
+    "titulo": "La espiritualidad se asocia a mayor bienestar psicológico en madres de niños con AME",
+    "titulo_original": "The Effect of Spirituality on Psychological Well-being in Mothers of Children Diagnosed with Spinal Muscular Atrophy: A Sample from Southeast of Türkiye",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of Religion and Health",
+      "autores": "Baran Durmaz G, Yıldırım Üşenmez T",
+      "url": "https://doi.org/10.1007/s10943-026-02853-6",
+      "doi": "10.1007/s10943-026-02853-6",
+      "pmid": "43137887"
+    },
+    "resumen_tecnico": "Estudio transversal (sudeste de Turquía, 2024) con 70 madres de niños con AME reclutadas por bola de nieve. Se aplicaron la Escala de Espiritualidad y la Escala de Bienestar Psicológico. Hubo una correlación positiva débil entre espiritualidad y bienestar psicológico (r = 0,285; p < 0,05), y la espiritualidad explicó el 8 % de la variación del bienestar. Ambos variaron según el nivel educativo, el empleo, el lugar de residencia, el número de hijos, la consanguinidad y la edad y tiempo de enfermedad del hijo. Los autores recomiendan incluir el apoyo espiritual en el cuidado centrado en la familia.",
+    "puntos_clave": [
+      "Asociación débil, pero significativa, entre espiritualidad y bienestar materno.",
+      "Los factores sociales también influyen en el bienestar.",
+      "Destaca la importancia del apoyo integral a los cuidadores."
+    ],
+    "limitaciones": "Muestra pequeña, no aleatoria y de una sola región; diseño transversal. La espiritualidad explica solo una pequeña parte del bienestar.",
+    "resumen_familias": "Cuidar a un hijo o hija con AME puede ser muy exigente. Este estudio en Turquía con 70 madres encontró que quienes tenían una vida espiritual más fuerte tendían a sentirse algo mejor, aunque la relación era débil. Más allá de las creencias de cada familia, el mensaje es que el bienestar de quien cuida importa, y que buscar fuentes de apoyo, sean espirituales, de otras familias o profesionales, es parte del cuidado.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-07",
+      "nota": "Resumen verificado en PubMed (PMID 43137887)."
+    },
+    "etiquetas": [
+      "cuidadores",
+      "madres",
+      "bienestar psicológico",
+      "espiritualidad"
+    ]
   }
 ]

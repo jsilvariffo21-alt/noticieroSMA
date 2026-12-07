@@ -731,5 +731,46 @@
       "NOTCH2NLC",
       "CMT axonal"
     ]
+  },
+  {
+    "condicion": "cmt",
+    "semana": "2026-W49",
+    "destacado": true,
+    "pregunta_equipo": "¿Podemos incluir ejercicios de equilibrio con distintos estímulos sensoriales en la terapia de mi hijo o hija?",
+    "conflictos": null,
+    "id": "2026-12-control-postural-ninos-cmt",
+    "fecha_publicacion": "2026-12-03",
+    "categoria": "rehabilitacion",
+    "titulo": "Los niños con CMT tienen más inestabilidad de pie y dependen más de la vista para mantener el equilibrio",
+    "titulo_original": "Spectral analysis of sensory system contributions to postural control in children with Charcot-Marie-Tooth disease",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Gait & Posture",
+      "autores": "Varcin F, Martel M, Pouliot-Laforte A, … Ballaz L",
+      "url": "https://doi.org/10.1016/j.gaitpost.2026.110721",
+      "doi": "10.1016/j.gaitpost.2026.110721",
+      "pmid": "43138901"
+    },
+    "resumen_tecnico": "Estudio de estabilometría en 56 niños (con CMT y con desarrollo típico) en bipedestación quieta, con ojos abiertos y cerrados, con análisis espectral de la oscilación del centro de presión en bandas asociadas al control visual (menos de 0,3 Hz), vestibular (0,3 a 1 Hz) y somatosensorial (1 a 3 Hz). Los niños con CMT mostraron mayor inestabilidad (más área y velocidad de oscilación). Solo el grupo con CMT presentó un desplazamiento hacia frecuencias más altas en el eje anteroposterior, y solo el grupo control mostró diferencias mediolaterales sin visión. Los autores lo interpretan como una integración sensorial alterada y una menor eficiencia para redistribuir el peso de las fuentes sensoriales, sobre todo sin visión.",
+    "puntos_clave": [
+      "Mayor oscilación postural en niños con CMT.",
+      "Alteración en la integración sensorial, más evidente con los ojos cerrados.",
+      "Orienta la rehabilitación hacia un entrenamiento del equilibrio con manipulación sensorial."
+    ],
+    "limitaciones": "El resumen no detalla cuántos niños tenían CMT ni el tipo de CMT; diseño transversal.",
+    "resumen_familias": "Los niños con CMT suelen ser más inestables y caerse más. Este estudio midió cómo mantienen el equilibrio de pie y encontró que oscilan más que otros niños y que les cuesta más cuando cierran los ojos, porque la información de los pies les llega peor. Esto sugiere que la kinesiología puede incluir ejercicios de equilibrio que entrenen el uso de los distintos sentidos, por ejemplo, con los ojos cerrados o sobre superficies blandas, siempre de forma segura.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-07",
+      "nota": "Resumen verificado en PubMed (PMID 43138901)."
+    },
+    "etiquetas": [
+      "equilibrio",
+      "control postural",
+      "pediatría",
+      "caídas",
+      "integración sensorial"
+    ]
   }
 ]

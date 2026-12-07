@@ -3,15 +3,16 @@
     "semana": "2026-W49",
     "desde": "2026-11-30",
     "hasta": "2026-12-06",
-    "en_curso": true,
-    "titular": "Nutrición con las nuevas terapias y una escala para adultos (semana en curso)",
-    "resumen_tecnico": "Edición parcial al 2 de diciembre. Una revisión sistemática (9 estudios, 354 niños) sugiere beneficios de las terapias modificadoras sobre el crecimiento y la composición corporal, con disfagia persistente en las formas graves. Se validó SMA Life, un instrumento para adolescentes y adultos (n = 106; financiado por Roche). En ratones, risdiplam revirtió la microvasculopatía sistémica.",
-    "resumen_familias": "Resumen parcial de la semana. Los tratamientos parecen ayudar al crecimiento, aunque las dificultades para tragar siguen siendo frecuentes en las formas graves. También se creó un nuevo cuestionario para evaluar a jóvenes y adultos con AME. La semana se completará el lunes.",
+    "en_curso": false,
+    "titular": "Rehabilitación constante con nusinersen, la AME como enfermedad del neurodesarrollo y las prioridades de la comunidad",
+    "resumen_tecnico": "Semana completa. En 52 niños con AME 2 y 3 tratados con nusinersen, la rehabilitación de 3 o más sesiones por semana se asoció a mejoría significativa en la HFMSE en el 80 % frente al 40,7 % (cohorte retrospectiva). Un artículo en Brain propone entender la AME infantil como una enfermedad también del neurodesarrollo, con inicio posiblemente prenatal. SMA Europe publicó las 10 prioridades de investigación definidas con más de 900 participantes. También: una revisión sistemática sobre nutrición, la escala SMA Life y estudios sobre función bulbar, sistema inmune y radiación en punciones guiadas.",
+    "resumen_familias": "Esta semana hubo varias noticias útiles para el día a día: hacer kinesiología de forma constante se asoció a mejores avances en niños tratados con nusinersen; expertos explican por qué algunos bebés tratados temprano igual tienen dificultades, y familias de 22 países definieron qué debe investigarse primero. También hubo estudios sobre alimentación, deglución y la seguridad de las punciones con rayos X.",
     "destacados": [
+      "2026-12-rehabilitacion-constante-nusinersen",
+      "2026-12-ame-infantil-neurodesarrollo",
+      "2026-12-prioridades-investigacion-sma-europe",
       "2026-12-revision-nutricion-terapias-ame",
-      "2026-12-escala-sma-life-adultos",
-      "2026-12-risdiplam-microvasculatura-ratones",
-      "2026-12-financiamiento-zolgensma"
+      "2026-12-escala-sma-life-adultos"
     ]
   },
   {

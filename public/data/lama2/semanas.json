@@ -3,10 +3,10 @@
     "semana": "2026-W49",
     "desde": "2026-11-30",
     "hasta": "2026-12-06",
-    "en_curso": true,
-    "titular": "Semana en curso: sin novedades relevantes por ahora",
-    "resumen_tecnico": "Edición parcial al 2 de diciembre: no se encontraron publicaciones ni noticias regulatorias relevantes desde el inicio de la semana. Se completará el lunes.",
-    "resumen_familias": "Por ahora no hay novedades esta semana. El resumen se completará el lunes.",
+    "en_curso": false,
+    "titular": "Semana sin novedades relevantes",
+    "resumen_tecnico": "Semana completa: no se encontraron publicaciones, registros de ensayos ni noticias regulatorias relevantes para la distrofia muscular relacionada con LAMA2. Los resultados de búsqueda correspondían a otros temas (veterinaria, enfermedad de Pompe, válvulas cardíacas y retina).",
+    "resumen_familias": "Esta semana no hubo novedades sobre la distrofia LAMA2.",
     "destacados": []
   },
   {
