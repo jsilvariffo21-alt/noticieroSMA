@@ -772,5 +772,125 @@
       "caídas",
       "integración sensorial"
     ]
+  },
+  {
+    "condicion": "cmt",
+    "semana": "2026-W50",
+    "destacado": true,
+    "pregunta_equipo": "¿Hay algún registro de pacientes o estudio de CMT en el que podamos participar?",
+    "conflictos": "Algunos autores declaran honorarios de la industria farmacéutica no relacionados con este trabajo.",
+    "id": "2026-12-participacion-pacientes-investigacion-cmt",
+    "fecha_publicacion": "2026-12-11",
+    "categoria": "estudios",
+    "titulo": "Organizaciones de pacientes con CMT: mucho interés en la investigación, pero poca participación activa",
+    "titulo_original": "Patient Research Engagement in Inherited Neuromuscular Diseases-An International Survey Study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of the Peripheral Nervous System",
+      "autores": "Pernice HF, Pernice I, Genovese F, … Timmerman V",
+      "url": "https://doi.org/10.1111/jns.70196",
+      "doi": "10.1111/jns.70196",
+      "pmid": "43173142"
+    },
+    "resumen_tecnico": "Encuesta internacional diseñada por expertos en neuropatías CMT y representantes de pacientes, enviada a las organizaciones de la Federación Europea de CMT, a organizaciones de Estados Unidos y a otras de enfermedades relacionadas. Respondieron 21 de 47, en su mayoría nacionales y centradas en la CMT. Sus actividades se enfocan en financiar investigación y difundir resultados. El interés de los pacientes por la investigación fue alto (85,7 % puntuó más de 6 de 10), pero la participación activa fue baja (19 %). Los principales obstáculos fueron la falta de conocimiento y las dificultades logísticas. Los autores proponen nuevas infraestructuras e información accesible para los pacientes.",
+    "puntos_clave": [
+      "Gran interés, pero poca participación activa en la investigación.",
+      "Barreras: desconocimiento y logística.",
+      "Las organizaciones de pacientes cumplen un rol clave en el financiamiento."
+    ],
+    "limitaciones": "Baja tasa de respuesta (21 de 47), con predominio europeo y estadounidense; no representa a Latinoamérica.",
+    "resumen_familias": "Una encuesta a organizaciones de pacientes con CMT de Europa y Estados Unidos encontró que a muchas personas les interesa participar en investigación, pero pocas lo hacen, por falta de información o por dificultades prácticas. Si a su familia le interesa participar, contactar a una organización de pacientes o preguntar al equipo tratante por registros y estudios abiertos es un buen primer paso.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43173142)."
+    },
+    "etiquetas": [
+      "organizaciones de pacientes",
+      "participación",
+      "investigación"
+    ]
+  },
+  {
+    "condicion": "cmt",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": "Si tenemos CMTX1 en la familia, ¿qué miembros deberían hacerse el estudio genético?",
+    "conflictos": null,
+    "id": "2026-12-cmtx1-iran",
+    "fecha_publicacion": "2026-12-09",
+    "categoria": "estudios",
+    "titulo": "CMTX1 en Irán: inicio temprano, predominio en varones y gran variabilidad entre pacientes",
+    "titulo_original": "Clinical, electrophysiological, and molecular features of GJB1-related CMTX1 in Iranian patients",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Neurogenetics",
+      "autores": "Jabbarzadeh S, Ghasemi A, Okhovat AA, … Nafissi S",
+      "url": "https://doi.org/10.1007/s10048-026-00967-3",
+      "doi": "10.1007/s10048-026-00967-3",
+      "pmid": "43155332"
+    },
+    "resumen_tecnico": "Serie de 13 pacientes iraníes con CMTX1 (gen GJB1, conexina 32), con evaluación clínica, electrofisiológica y secuenciación de exoma, más análisis estructural de las variantes de significado incierto. Se identificaron 11 variantes, una nueva. Todos presentaron debilidad motora distal y compromiso sensitivo, con velocidades de conducción intermedias; cuatro tenían bloqueo de conducción. Se observaron hipoacusia (7,7 %) y compromiso del sistema nervioso central (15,3 %). No hubo una correlación clara entre el dominio de la mutación y la gravedad.",
+    "puntos_clave": [
+      "Velocidades de conducción intermedias, típicas de la CMTX1.",
+      "Puede haber compromiso del sistema nervioso central y bloqueo de conducción (posible confusión con neuropatías adquiridas).",
+      "Relevante ante la llegada de la terapia génica para la CMTX1."
+    ],
+    "limitaciones": "Serie pequeña de un solo país; no permite establecer correlaciones genotipo-fenotipo.",
+    "resumen_familias": "La CMTX1 es una forma de CMT ligada al cromosoma X, que suele afectar más a los varones. Este estudio en Irán describe a 13 pacientes: empieza temprano, afecta la fuerza y la sensibilidad de manos y pies, y es variable de una persona a otra. Algunos tuvieron síntomas del sistema nervioso central. Conocer bien esta forma es importante ahora que hay una terapia génica en desarrollo para ella.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43155332)."
+    },
+    "etiquetas": [
+      "CMTX1",
+      "GJB1",
+      "conexina 32",
+      "genética"
+    ]
+  },
+  {
+    "condicion": "cmt",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-12-metabolismo-neuropatias-axonales-revision",
+    "fecha_publicacion": "2026-12-08",
+    "categoria": "evidencia",
+    "titulo": "Revisión: alteraciones del metabolismo en las neuropatías hereditarias axonales y oportunidades terapéuticas",
+    "titulo_original": "Metabolic Dysregulation and Therapeutic Opportunities in Axonal Hereditary Peripheral Neuropathies",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "no_aplica",
+    "fuente": {
+      "nombre": "WIREs Mechanisms of Disease",
+      "autores": "Li Z, Li Y, Li P, … Meng L",
+      "url": "https://doi.org/10.1002/wsbm.70030",
+      "doi": "10.1002/wsbm.70030",
+      "pmid": "43150787"
+    },
+    "resumen_tecnico": "Revisión avanzada que organiza las alteraciones de las neuropatías hereditarias axonales (incluida la CMT2) según sus consecuencias sobre la energía del axón, el equilibrio redox, el transporte de organelos y las respuestas de estrés. Señala vías comunes candidatas: alteración del NAD+, degeneración axonal dependiente de SARM1, menor acetilación de α-tubulina, transporte mitocondrial alterado y activación de la respuesta integrada al estrés. Sobre los tratamientos, la L-serina cuenta con un ensayo aleatorizado en la neuropatía HSAN1 por SPTLC1, y govorestat redujo el sorbitol en la neuropatía por SORD; la mayoría de las demás intervenciones metabólicas tienen solo evidencia de casos, celular o animal.",
+    "puntos_clave": [
+      "Las terapias dirigidas a cada gen son las que tienen mayor sustento hoy.",
+      "Govorestat (SORD) y L-serina (SPTLC1) son los ejemplos más avanzados.",
+      "Las vías comunes, como SARM1 o NAD+, requieren validación."
+    ],
+    "limitaciones": "Revisión narrativa; la evidencia terapéutica es heterogénea y mayormente preclínica.",
+    "resumen_familias": "Esta revisión explica que en varias formas axonales de CMT los nervios largos se quedan sin la energía que necesitan, y repasa los tratamientos que se están estudiando. Por ahora, los avances más concretos son para formas específicas, como la neuropatía por el gen SORD (govorestat). La mayoría de las otras ideas todavía están en el laboratorio.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43150787)."
+    },
+    "etiquetas": [
+      "CMT axonal",
+      "metabolismo",
+      "SORD",
+      "govorestat",
+      "revisión"
+    ]
   }
 ]

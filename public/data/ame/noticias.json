@@ -1649,5 +1649,330 @@
       "bienestar psicológico",
       "espiritualidad"
     ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W50",
+    "destacado": true,
+    "pregunta_equipo": "Si el cribado salió positivo, ¿cuáles son los pasos y plazos hasta iniciar el tratamiento, y quién nos acompaña en el proceso?",
+    "conflictos": "Varios participantes declaran consultorías, honorarios o investigación patrocinada por Biogen, Novartis, Roche y Scholar Rock, entre otras.",
+    "id": "2026-12-enmc-buenas-practicas-cribado-positivo",
+    "fecha_publicacion": "2026-11-28",
+    "categoria": "evidencia",
+    "titulo": "Taller europeo ENMC define buenas prácticas tras un cribado neonatal positivo para AME",
+    "titulo_original": "292nd ENMC International Workshop: Best Practices following Positive Spinal Muscular Atrophy Newborn Screening, 23-25 January 2026, Hoofddorp, the Netherlands",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Neuromuscular Disorders",
+      "autores": "Carrera-García L, Dangouloff T, De Waele L, … Best Practices NBS Study Group",
+      "url": "https://doi.org/10.1016/j.nmd.2026.107485",
+      "doi": "10.1016/j.nmd.2026.107485",
+      "pmid": "43166455"
+    },
+    "resumen_tecnico": "Informe del 292.º taller internacional del ENMC (enero de 2026), con 26 clínicos, expertos de laboratorio y representantes de pacientes de 15 países, para definir buenas prácticas después de un resultado positivo en el cribado neonatal de AME. El cribado ya permite tratar en etapa presintomática a la mayoría de los recién nacidos en Europa, pero la práctica posterior varía mucho. Se abordaron los desafíos de la variabilidad en la determinación del número de copias de SMN2, la incertidumbre pronóstica (sobre todo con 4 o más copias), la carga emocional de un diagnóstico inesperado y la toma de decisiones compartida sobre el tratamiento. El taller trató la confirmación genética, la comunicación con las familias, la elección de la terapia, los plazos hasta el tratamiento y el seguimiento a largo plazo.",
+    "puntos_clave": [
+      "Busca estandarizar qué hacer desde el resultado positivo hasta el inicio del tratamiento.",
+      "Reconoce la incertidumbre en los bebés con 4 o más copias de SMN2.",
+      "Destaca la comunicación con las familias y la decisión compartida."
+    ],
+    "limitaciones": "Consenso de expertos; el resumen no detalla las recomendaciones específicas. Varios participantes declaran vínculos con la industria.",
+    "resumen_familias": "Expertos y representantes de pacientes de 15 países se reunieron para acordar qué debería pasar cuando la prueba del talón sale positiva para AME: cómo confirmar el diagnóstico, cómo comunicarlo a la familia, cómo elegir juntos el tratamiento y en qué plazos, y cómo hacer el seguimiento. También reconocen lo difícil que es recibir esta noticia cuando el bebé se ve sano. Es un paso para que todas las familias reciban una atención igual de buena.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43166455)."
+    },
+    "etiquetas": [
+      "cribado neonatal",
+      "consenso",
+      "ENMC",
+      "SMN2",
+      "comunicación con familias"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W50",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué podemos hacer como familias para que la AME se incluya en la prueba del talón de nuestro país?",
+    "conflictos": null,
+    "id": "2026-12-nusinersen-presintomatico-dos-copias",
+    "fecha_publicacion": "2026-11-19",
+    "categoria": "medicamentos",
+    "titulo": "Tratar antes de los síntomas marca la diferencia: 61,5 % camina frente a 3,6 % en bebés con 2 copias de SMN2",
+    "titulo_original": "How effective is presymptomatic treatment? Longitudinal real-world outcomes with nusinersen in spinal muscular atrophy patients with two SMN2 copies",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Neuromuscular Disorders",
+      "autores": "Akbeyaz İH, Öztürk G, Acar Arslan E, … Türkdoğan D",
+      "url": "https://doi.org/10.1016/j.nmd.2026.107479",
+      "doi": "10.1016/j.nmd.2026.107479",
+      "pmid": "43172124"
+    },
+    "resumen_tecnico": "Cohorte retrospectiva de un solo centro (Turquía) con bebés con AME y 2 copias de SMN2 que iniciaron nusinersen en el primer año de vida: 13 presintomáticos y 42 sintomáticos para el análisis de supervivencia, y 41 (13 y 28) para los resultados funcionales con al menos 18 meses de seguimiento. A los 18 meses, el 61,5 % de los presintomáticos caminaba de forma independiente, frente al 3,6 % de los sintomáticos (p < 0,001), y el estado nutricional fue mejor (p = 0,005). El CHOP INTEND fue mayor en los presintomáticos desde la cuarta dosis. La supervivencia libre de eventos (muerte o ventilación permanente) fue del 100 % en los presintomáticos y cayó a cerca de 0,58 a los 58 meses en los sintomáticos (13 muertes y 4 casos de dependencia del ventilador). La edad a la primera dosis discriminó ambos grupos (AUC = 0,955; corte de unos 38 días).",
+    "puntos_clave": [
+      "Ningún evento grave en el grupo tratado antes de los síntomas.",
+      "Caminar de forma independiente: 61,5 % frente a 3,6 %.",
+      "Iniciar el tratamiento en el primer mes de vida parece clave."
+    ],
+    "limitaciones": "Diseño retrospectivo de un solo centro, con un grupo presintomático pequeño (n = 13); los grupos difieren en la edad al tratamiento por definición.",
+    "resumen_familias": "Este estudio en Turquía comparó bebés con la forma más grave de AME (2 copias de SMN2) que empezaron nusinersen antes de tener síntomas con otros que lo empezaron después. La diferencia fue enorme: 6 de cada 10 de los tratados a tiempo caminaban solos a los 18 meses, frente a menos de 1 de cada 20 de los otros, y ninguno de los tratados antes de los síntomas falleció ni necesitó ventilación permanente. Es una prueba más de lo importante que es la prueba del talón.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43172124). Publicado en línea en noviembre e indexado en PubMed en diciembre de 2026."
+    },
+    "etiquetas": [
+      "tratamiento presintomático",
+      "nusinersen",
+      "cribado neonatal",
+      "SMN2",
+      "supervivencia"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W50",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué resultados realistas podemos esperar del tratamiento de mi hijo o hija según su edad y su tipo de AME?",
+    "conflictos": null,
+    "id": "2026-12-risdiplam-revision-metaanalisis",
+    "fecha_publicacion": "2026-12-09",
+    "categoria": "evidencia",
+    "titulo": "Revisión sistemática de risdiplam a lo largo de la vida: resultados de ensayos y vida real en 1.201 personas",
+    "titulo_original": "Risdiplam for spinal muscular atrophy across the lifespan: A systematic review and meta-analysis of clinical trials and real-world evidence",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "moderada",
+    "fuente": {
+      "nombre": "Neurological Sciences",
+      "autores": "Sanikommu S, Andreu M, Lu VM",
+      "url": "https://doi.org/10.1007/s10072-026-09602-3",
+      "doi": "10.1007/s10072-026-09602-3",
+      "pmid": "43158895"
+    },
+    "resumen_tecnico": "Revisión sistemática y metaanálisis de 23 reportes con 1.201 participantes tratados con risdiplam. En RAINBOWFISH (presintomáticos), 21 de 26 se sentaban sin apoyo, 14 se paraban y 11 caminaban solos a los 12 meses. En FIREFISH parte 2 (AME tipo 1), 12 de 41 se sentaban al menos 5 segundos y 35 de 41 (85,4 %) estaban vivos sin ventilación permanente a los 12 meses. En SUNFISH parte 2, el 38,3 % logró una mejoría de 3 o más puntos en la MFM32, frente al 23,7 % con placebo. En cuatro cohortes de adultos sin grupo control, la proporción combinada de respuesta motora fue del 48,6 % (IC 95 %: 22,6 % a 75,4 %). Los eventos adversos graves alcanzaron el 19,9 % en las cohortes no infantiles; las suspensiones por eventos adversos fueron del 2,9 % y las muertes del 4,5 %, la mayoría en bebés con AME tipo 1.",
+    "puntos_clave": [
+      "Beneficio en todas las edades, mayor cuanto antes se inicia.",
+      "En adultos, cerca de la mitad muestra respuesta motora, con evidencia no controlada.",
+      "Las infecciones respiratorias son los eventos adversos más comunes."
+    ],
+    "limitaciones": "Combina ensayos con estudios de vida real heterogéneos; las cohortes de adultos no tienen grupo control y usan definiciones de respuesta distintas.",
+    "resumen_familias": "Esta revisión reunió los estudios publicados sobre risdiplam (Evrysdi), el tratamiento oral para la AME, con más de 1.200 personas. Muestra que funciona en todas las edades, con los mejores resultados cuando se empieza antes de los síntomas: la mayoría de esos bebés logró sentarse y casi la mitad caminó al año. En adultos, alrededor de la mitad mejoró su función. Los efectos adversos más comunes fueron infecciones respiratorias.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43158895)."
+    },
+    "etiquetas": [
+      "risdiplam",
+      "Evrysdi",
+      "revisión sistemática",
+      "metaanálisis",
+      "adultos"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-12-nusinersen-ame1-metaanalisis",
+    "fecha_publicacion": "2026-12-08",
+    "categoria": "evidencia",
+    "titulo": "Metaanálisis: nusinersen mejora en promedio casi 12 puntos el CHOP INTEND en bebés con AME tipo 1",
+    "titulo_original": "Efficacy of nusinersen for spinal muscular atrophy type 1: A systematic review and meta-analysis",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Medicine (Baltimore)",
+      "autores": "Dağoğlu Hark B, Yılmaz Bozoğlan M, Akbaş KE",
+      "url": "https://doi.org/10.1097/MD.0000000000051828",
+      "doi": "10.1097/MD.0000000000051828",
+      "pmid": "43150478"
+    },
+    "resumen_tecnico": "Revisión sistemática y metaanálisis (MEDLINE, Scopus, Web of Science y ScienceDirect hasta noviembre de 2025; riesgo de sesgo con ROBINS-I) de 7 estudios con 336 pacientes con AME tipo 1 tratados con nusinersen y seguimiento de al menos 12 meses. El CHOP INTEND aumentó en promedio 11,95 puntos (IC 95 %: 8,17 a 15,73; p < 0,001). Los niños que iniciaron con un CHOP INTEND de 20 o más tuvieron mayores ganancias (p = 0,010). No hubo diferencias por edad al tratamiento, duración del seguimiento ni número de copias de SMN2. La HINE-2 (3 estudios) mostró un cambio no significativo (+3,52), con alta heterogeneidad.",
+    "puntos_clave": [
+      "Mejoría motora promedio de casi 12 puntos en el CHOP INTEND.",
+      "Quienes parten con mejor función ganan más.",
+      "Evidencia de estudios no aleatorizados y heterogéneos."
+    ],
+    "limitaciones": "Pocos estudios, no aleatorizados y heterogéneos; algunos datos se transformaron estadísticamente desde medianas.",
+    "resumen_familias": "Esta revisión juntó 7 estudios con 336 bebés con AME tipo 1 tratados con nusinersen (Spinraza). En promedio mejoraron casi 12 puntos en la escala de movimiento infantil, y los que empezaron con mejor función ganaron más. Esto refuerza la importancia de tratar lo antes posible, antes de perder más fuerza.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43150478)."
+    },
+    "etiquetas": [
+      "nusinersen",
+      "AME tipo 1",
+      "metaanálisis",
+      "CHOP INTEND"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": "Si mi hijo o hija tiene 4 copias de SMN2, ¿cómo vigilaremos la aparición de síntomas y cuándo convendría tratar?",
+    "conflictos": "Dos autores declaran honorarios de Biogen y participan como investigadores en ensayos patrocinados por Roche.",
+    "id": "2026-12-cuatro-copias-smn2-brasil",
+    "fecha_publicacion": "2026-11-18",
+    "categoria": "estudios",
+    "titulo": "AME con 4 o más copias de SMN2 en Brasil: diagnóstico tardío y una década hasta el tratamiento",
+    "titulo_original": "Clinical-epidemiological profile and motor function data of patients with spinal muscular atrophy and four or more copies of SMN2",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Neuromuscular Disorders",
+      "autores": "Braga VLL, Mendonça RH, Polido GJ, … Zanoteli E",
+      "url": "https://doi.org/10.1016/j.nmd.2026.107480",
+      "doi": "10.1016/j.nmd.2026.107480",
+      "pmid": "43172122"
+    },
+    "resumen_tecnico": "Estudio transversal y retrospectivo en un centro especializado de São Paulo: 37 de 313 pacientes con AME 5q (11,8 %) tenían 4 o más copias de SMN2 (35 con 4 copias y 2 con 5 o 6). Edad media: 31,8 años; 70 % varones. Siete tenían AME tipo 2, veinticuatro tipo 3, cinco tipo 4 y uno estaba en etapa presintomática. Los síntomas empezaron en promedio a los 6,7 años y el diagnóstico llegó a los 16,6 años (unos 10 años de retraso). De los 23 tratados (20 con nusinersen y 3 con risdiplam), el tiempo medio desde los síntomas hasta el tratamiento fue de 242 meses; 12 reportaron ganancias motoras o estabilización. Los autores destacan que también pueden darse fenotipos graves, como la AME tipo 2.",
+    "puntos_clave": [
+      "Tener 4 copias de SMN2 no garantiza una forma leve: hubo casos de AME tipo 2.",
+      "Unos 10 años de retraso en el diagnóstico y unos 20 hasta el tratamiento.",
+      "Pide revisar las políticas de acceso para este grupo."
+    ],
+    "limitaciones": "Estudio descriptivo de un solo centro; los resultados de función tras el tratamiento son autorreportados y sin grupo control.",
+    "resumen_familias": "Las personas con AME que tienen 4 o más copias del gen SMN2 suelen tener formas más leves, pero este estudio en Brasil muestra que no siempre es así, y que muchas esperan años para un diagnóstico y décadas para recibir tratamiento. Los autores piden que estas personas también se incluyan en los programas de tratamiento y en las políticas públicas.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43172122)."
+    },
+    "etiquetas": [
+      "SMN2",
+      "4 copias",
+      "Brasil",
+      "Latinoamérica",
+      "acceso"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": "Si notamos que a mi hijo o hija le cuesta cada vez más abrir la boca, ¿quién debería evaluarlo?",
+    "conflictos": null,
+    "id": "2026-12-anquilosis-atm-ame1-cirugia",
+    "fecha_publicacion": "2026-12-04",
+    "categoria": "cirugia",
+    "titulo": "Cirugía guiada en 3D para liberar la mandíbula de una niña de 2 años con AME tipo 1",
+    "titulo_original": "Unilateral Bony Ankylosis of the Temporomandibular Joint in a 2-Year-Old Child with Spinal Muscular Atrophy Type 1: Guided Gap Arthroplasty and Mandibular Nerve Block Analgesia",
+    "tipo_fuente": "reporte_caso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of Clinical Medicine",
+      "autores": "Franck K, Lievens M, Eggermont TG, … Coopman R",
+      "url": "https://doi.org/10.3390/jcm15239525",
+      "doi": "10.3390/jcm15239525",
+      "pmid": "43175476"
+    },
+    "resumen_tecnico": "Primer reporte, según los autores, de anquilosis ósea de la articulación temporomandibular (ATM) en AME tipo 1. Una niña de 2 años presentó una restricción progresiva de la apertura bucal, y la TAC confirmó una anquilosis ósea derecha completa. Se realizó una artroplastia con creación de espacio (gap arthroplasty) y coronoidectomía ipsilateral, con planificación virtual, una guía de corte impresa en 3D y osteotomía piezoeléctrica. La anestesia incluyó intubación nasotraqueal con fibroscopio y un bloqueo del nervio mandibular con catéter para analgesia posoperatoria. La apertura interincisal pasó de 10,3 mm a 35 mm y se mantuvo a los 3 meses, sin complicaciones.",
+    "puntos_clave": [
+      "La limitación progresiva para abrir la boca en AME tipo 1 puede tener una causa articular tratable.",
+      "La cirugía planificada en 3D logró una apertura de 35 mm sostenida a 3 meses.",
+      "El manejo de la vía aérea y del dolor fue clave."
+    ],
+    "limitaciones": "Caso único con seguimiento de 3 meses; falta evaluar la recurrencia y el crecimiento mandibular.",
+    "resumen_familias": "Una niña de 2 años con AME tipo 1 fue perdiendo la capacidad de abrir la boca, porque la articulación de la mandíbula se había soldado. Un equipo en Bélgica la operó con una guía impresa en 3D, y logró abrir la boca casi 3,5 cm, algo importante para alimentarse, la higiene y la atención de la vía aérea. Es un caso único, pero muestra que este problema puede tratarse.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43175476)."
+    },
+    "etiquetas": [
+      "articulación temporomandibular",
+      "cirugía maxilofacial",
+      "AME tipo 1",
+      "impresión 3D",
+      "partes blandas"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": "¿Podemos acceder a asesoramiento genético para nuestra familia?",
+    "conflictos": null,
+    "id": "2026-12-registro-kerala-india",
+    "fecha_publicacion": "2026-12-07",
+    "categoria": "estudios",
+    "titulo": "Registro de 204 niños con AME en el sur de la India: el 74 % logró acceder a terapias modificadoras",
+    "titulo_original": "A Registry-Based Cross-Sectional Study to Examine the Clinical Landscape, Mortality Rates and Medication Access for Spinal Muscular Atrophy from a Specialty Referral Clinic in Southern India",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Annals of Indian Academy of Neurology",
+      "autores": "Iype M, Anitha A, Sankar VH, … Ahamed S",
+      "url": "https://doi.org/10.4103/aian.aian_423_26",
+      "doi": "10.4103/aian.aian_423_26",
+      "pmid": "43152734"
+    },
+    "resumen_tecnico": "Estudio transversal retrospectivo basado en el registro de un centro de referencia de Kerala, con 204 niños con AME (103 varones; mediana de edad: 61 meses). La mayoría tenía AME tipo 2, y el 84,9 % tenía 3 copias de SMN2. El 13,7 % tenía un hermano afectado. La debilidad apareció más tarde en el tipo 3 y con más de 2 copias de SMN2. El tipo 1 se asoció a mayor mortalidad y el tipo 2 a más comorbilidades. Alrededor del 74 % accedió a terapias modificadoras.",
+    "puntos_clave": [
+      "Alto acceso a tratamiento (74 %) en un contexto de ingresos medios.",
+      "El 13,7 % tenía un hermano afectado: importancia del consejo genético.",
+      "Necesidad de un manejo interdisciplinario."
+    ],
+    "limitaciones": "Un solo centro, diseño transversal; el resumen no detalla las cifras de mortalidad ni las vías de acceso a los medicamentos.",
+    "resumen_familias": "Un hospital del sur de la India revisó a 204 niños con AME. Cerca de 3 de cada 4 lograron acceder a los tratamientos, algo destacable en un país de ingresos medios. También vieron que en 1 de cada 7 familias había más de un hijo con AME, lo que muestra la importancia del consejo genético para planificar la familia.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43152734)."
+    },
+    "etiquetas": [
+      "registro",
+      "India",
+      "acceso",
+      "consejo genético"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": "Todos los autores son empleados de Genentech o de F. Hoffmann-La Roche (fabricante de risdiplam).",
+    "id": "2026-12-risdiplam-costos-presintomatico",
+    "fecha_publicacion": "2026-12-04",
+    "categoria": "medicamentos",
+    "titulo": "Modelo económico de la industria: risdiplam sería el tratamiento presintomático de menor costo total en Estados Unidos",
+    "titulo_original": "Risdiplam Results in Total Cost-Savings for the Treatment of Presymptomatic Spinal Muscular Atrophy in the US",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of Health Economics and Outcomes Research",
+      "autores": "Rosettie KL, Sutherland S, Kokaliaris C, … Shapouri S",
+      "url": "https://doi.org/10.36469/001c.168424",
+      "doi": "10.36469/001c.168424",
+      "pmid": "43146167"
+    },
+    "resumen_tecnico": "Modelo de Markov desde la perspectiva de la sociedad estadounidense, con datos de RAINBOWFISH, NURTURE y SPR1NT y una comparación indirecta no ajustada que asumió trayectorias similares para las tres terapias en el tratamiento presintomático. Incluyó costos médicos directos y costos directos e indirectos de los cuidadores. Estimó un costo total por paciente a 5 años un 47 % menor con risdiplam que con nusinersen y un 57 % menor que con onasemnogén abeparvovec, impulsado en un 97–98 % por el costo de los medicamentos. A nivel poblacional, un aumento del 10 % en el uso de risdiplam ahorraría unos 227 millones de dólares en 5 años.",
+    "puntos_clave": [
+      "La diferencia se explica casi por completo por el precio de los medicamentos.",
+      "Asume una eficacia similar entre las terapias, sin comparación directa.",
+      "Estudio realizado por el fabricante de risdiplam."
+    ],
+    "limitaciones": "Comparación indirecta no ajustada; los resultados dependen de los precios de Estados Unidos y no son extrapolables a otros países. Todos los autores son empleados de Roche o Genentech.",
+    "resumen_familias": "Este estudio, hecho por la empresa que fabrica risdiplam (Evrysdi), calculó cuánto costaría en Estados Unidos tratar a bebés con AME antes de los síntomas con cada medicamento. Concluyó que risdiplam sería el más barato en 5 años, sobre todo por su precio. Hay que leerlo con cautela: lo hizo el fabricante y supone que los tres tratamientos funcionan igual. La elección del tratamiento se decide con el equipo médico según cada caso.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-14",
+      "nota": "Resumen verificado en PubMed (PMID 43146167)."
+    },
+    "etiquetas": [
+      "risdiplam",
+      "costos",
+      "economía de la salud",
+      "tratamiento presintomático"
+    ]
   }
 ]
