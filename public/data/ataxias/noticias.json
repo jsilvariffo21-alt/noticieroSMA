@@ -1,0 +1,368 @@
+[
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W44",
+    "destacado": true,
+    "pregunta_equipo": "¿Existe algún ensayo clínico para ataxia-telangiectasia en el que mi hijo o hija pueda participar?",
+    "conflictos": null,
+    "id": "2026-10-ataxia-telangiectasia-farmacos-metaanalisis",
+    "fecha_publicacion": "2026-10-31",
+    "categoria": "evidencia",
+    "titulo": "Ataxia-telangiectasia: un metaanálisis de ensayos aleatorizados encuentra beneficios modestos e inconsistentes de los fármacos",
+    "titulo_original": "Pharmacological Interventions for Neurological Manifestations of Ataxia-Telangiectasia: An Updated Systematic Review and Meta-analysis of Randomized Controlled Trials",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "The Cerebellum",
+      "autores": "Iqbal MJ, Azhar M, Hassan A, … Menotta M",
+      "url": "https://doi.org/10.1007/s12311-026-02108-w",
+      "doi": "10.1007/s12311-026-02108-w",
+      "pmid": "42965751"
+    },
+    "resumen_tecnico": "Revisión sistemática y metaanálisis actualizado (RoB 2) tras dos ensayos de fase 3 publicados en 2026. Incluyó 6 ensayos aleatorizados con betametasona oral, N-acetil-L-leucina (levacetilleucina), dexametasona encapsulada en eritrocitos (eDSP) y triheptanoína. El efecto combinado de N-acetil-L-leucina en la escala SARA no fue significativo (DM = −0,90; IC 95 %: −3,20 a 1,40; I² = 75,8 %), pese a que la FDA aprobó la levacetilleucina para la ataxia en la ataxia-telangiectasia. Los dos ensayos de eDSP en niños de 6 a 9 años favorecieron el tratamiento en la escala ICARS completa (DM = −4,03), aunque ninguno cumplió su objetivo primario preespecificado. Los eventos adversos fueron similares a placebo.",
+    "puntos_clave": [
+      "Ningún fármaco tiene todavía un beneficio neurológico robusto y consistente.",
+      "eDSP mostró una mejoría pequeña en niños de 6 a 9 años, en un análisis secundario.",
+      "Los resultados de levacetilleucina en ensayos fueron inconsistentes."
+    ],
+    "limitaciones": "Pocos ensayos, pequeños y heterogéneos; parte del efecto de eDSP proviene de desenlaces secundarios y subgrupos.",
+    "resumen_familias": "La ataxia-telangiectasia es una enfermedad genética que afecta la coordinación, las defensas y otros órganos. Esta revisión juntó todos los ensayos con medicamentos para los síntomas neurológicos. Ninguno muestra todavía un beneficio claro y consistente: uno, la dexametasona encapsulada en glóbulos rojos, mostró una pequeña mejoría en niños de 6 a 9 años, pero no cumplió los objetivos principales de los estudios. La investigación sigue.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42965751)."
+    },
+    "etiquetas": [
+      "ataxia-telangiectasia",
+      "EryDex",
+      "levacetilleucina",
+      "metaanálisis",
+      "ensayos clínicos"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-12-erydex-ataxia-telangiectasia-metaanalisis",
+    "fecha_publicacion": "2026-12-09",
+    "categoria": "medicamentos",
+    "titulo": "Dexametasona encapsulada en glóbulos rojos para la ataxia-telangiectasia: mejora pequeña y segura a corto plazo",
+    "titulo_original": "Erythrocyte-Encapsulated Dexamethasone for Ataxia-Telangiectasia: A Systematic Review and Meta-analysis",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "The Cerebellum",
+      "autores": "Ali A, Azam H, Rajani S, … Sharma MK",
+      "url": "https://doi.org/10.1007/s12311-026-02136-6",
+      "doi": "10.1007/s12311-026-02136-6",
+      "pmid": "43158996"
+    },
+    "resumen_tecnico": "Revisión sistemática y metaanálisis de la dexametasona fosfato sódica encapsulada en eritrocitos (eDSP, EryDex), diseñada para dar corticoides de forma sostenida con menos toxicidad. Se incluyeron 4 estudios; se metaanalizaron 2 ensayos de fase 3, ninguno de los cuales cumplió su objetivo primario. En 141 niños de 6 a 9 años con dosis alta, eDSP mejoró la escala ICARS frente a placebo (DM = −4,03; IC 95 %: −6,78 a −1,29; I² = 0 %). Los eventos adversos graves (RR = 0,94) y totales (RR = 1,06) no difirieron. En 68 pacientes tratados a largo plazo (39 ± 11 meses) predominaron el prurito y el déficit de hierro, sin toxicidad evidente sobre el crecimiento ni el metabolismo.",
+    "puntos_clave": [
+      "Mejoría pequeña de la ataxia a 6 meses en niños de 6 a 9 años.",
+      "Perfil de seguridad favorable, sin los efectos típicos de los corticoides orales.",
+      "La eficacia se apoya en subgrupos y desenlaces secundarios."
+    ],
+    "limitaciones": "Ninguno de los ensayos de fase 3 cumplió su objetivo primario; certeza baja.",
+    "resumen_familias": "La dexametasona es un corticoide que mejora algunos síntomas de la ataxia-telangiectasia, pero tiene muchos efectos adversos si se usa de forma prolongada. Una nueva forma la introduce dentro de los glóbulos rojos del propio paciente para liberarla poco a poco. Esta revisión encontró una pequeña mejoría en niños de 6 a 9 años, sin más efectos adversos que el placebo. Aun así, los ensayos no lograron sus objetivos principales, así que su beneficio real todavía está en discusión.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43158996)."
+    },
+    "etiquetas": [
+      "ataxia-telangiectasia",
+      "EryDex",
+      "dexametasona",
+      "corticoides"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W49",
+    "destacado": true,
+    "pregunta_equipo": "¿Mi hijo o hija es candidato a omaveloxolona y qué controles requiere?",
+    "conflictos": "Varios autores declaran financiamiento, consultorías u honorarios de Biogen (titular de la omaveloxolona) y de otras empresas.",
+    "id": "2026-12-omaveloxolona-5-anos",
+    "fecha_publicacion": "2026-12-01",
+    "categoria": "medicamentos",
+    "titulo": "Omaveloxolona en la ataxia de Friedreich: progresión más lenta que la historia natural hasta 5 años",
+    "titulo_original": "Long-Term Durability of Omaveloxolone Treatment Effect in Friedreich Ataxia: Propensity Score Matching with Natural History Patients Up to 5 Years",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Neurology and Therapy",
+      "autores": "Lynch DR, Rummey C, Zesiewicz T, … Folschweiller N",
+      "url": "https://doi.org/10.1007/s40120-026-01070-3",
+      "doi": "10.1007/s40120-026-01070-3",
+      "pmid": "43117654"
+    },
+    "resumen_tecnico": "Análisis post hoc con pareamiento por puntaje de propensión entre pacientes tratados con omaveloxolona en la extensión abierta del ensayo MOXIe y pacientes no tratados de la cohorte de historia natural FACOMS. La población principal tenía de 16 a 41 años y un mFARS de 20 a 80. A los 4 años de la extensión, los tratados progresaron menos que los controles pareados (cambio en el mFARS de 4,2 frente a 7,8; diferencia de −3,6; p nominal < 0,01). En el grupo tratado de forma continua desde la parte 2 del MOXIe (hasta unos 5 años), el cambio fue de 4,0 frente a 10,9 en los controles.",
+    "puntos_clave": [
+      "Sugiere que el efecto de la omaveloxolona se mantiene en el tiempo.",
+      "Progresión aproximadamente a la mitad de velocidad que en la historia natural.",
+      "Datos en adolescentes mayores y adultos (16 a 41 años)."
+    ],
+    "limitaciones": "Comparación con controles externos, no aleatorizada y post hoc; valores de p nominales. Varios autores tienen vínculos con Biogen, que comercializa la omaveloxolona.",
+    "resumen_familias": "La omaveloxolona (Skyclarys) es el primer medicamento aprobado para la ataxia de Friedreich. Este estudio comparó a personas que la tomaron hasta por 5 años con personas similares que no la recibieron, y encontró que la enfermedad avanzó más lento en quienes la tomaron. Es una buena señal de que el efecto se mantiene, aunque no es un ensayo con grupo placebo y los participantes tenían entre 16 y 41 años.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43117654)."
+    },
+    "etiquetas": [
+      "ataxia de Friedreich",
+      "omaveloxolona",
+      "Skyclarys",
+      "largo plazo",
+      "mFARS"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W44",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-10-omaveloxolona-vida-real-avanzada",
+    "fecha_publicacion": "2026-10-29",
+    "categoria": "medicamentos",
+    "titulo": "Omaveloxolona en la vida real: pequeña mejoría a 3–6 meses incluso en ataxia de Friedreich avanzada",
+    "titulo_original": "Efficacy and Safety of Omaveloxolone in Friedreich Ataxia: Real-World Data from an Advanced Disease Cohort",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Movement Disorders Clinical Practice",
+      "autores": "Gallo S, Artusi CA, Ledda C, … Lopiano L",
+      "url": "https://doi.org/10.1002/mdc3.70888",
+      "doi": "10.1002/mdc3.70888",
+      "pmid": "42953992"
+    },
+    "resumen_tecnico": "Estudio prospectivo (Italia) de 27 pacientes consecutivos con ataxia de Friedreich confirmada genéticamente, tratados con omaveloxolona durante 3 a 6 meses; 26 continuaron al menos 3 meses (mediana de edad: 42,5 años; duración de la enfermedad: 24,5 años). El mFARS total mejoró 1,5 puntos (p = 0,007), con cambios en la coordinación de las extremidades inferiores. El 42,3 % percibió mejoría. Las características basales no predijeron la respuesta, y no hubo diferencias entre ambulantes y no ambulantes. No hubo eventos adversos graves.",
+    "puntos_clave": [
+      "Mejoría pequeña también en enfermedad avanzada y en personas que no caminan.",
+      "Sin eventos adversos graves.",
+      "Datos de vida real que complementan el ensayo pivotal."
+    ],
+    "limitaciones": "Muestra pequeña, seguimiento corto y sin grupo control; población adulta con enfermedad avanzada.",
+    "resumen_familias": "Este estudio italiano siguió a 26 adultos con ataxia de Friedreich avanzada, incluidos algunos que no caminan, durante 3 a 6 meses de tratamiento con omaveloxolona. En promedio mejoraron un poco en las escalas, y 4 de cada 10 sintieron una mejoría, sin efectos graves. Es un estudio pequeño y corto, pero sugiere que el tratamiento podría servir también en etapas avanzadas.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42953992)."
+    },
+    "etiquetas": [
+      "ataxia de Friedreich",
+      "omaveloxolona",
+      "vida real",
+      "enfermedad avanzada"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W45",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué controles de defensas, pulmones y detección de cáncer necesita mi hijo o hija?",
+    "conflictos": null,
+    "id": "2026-11-ataxia-telangiectasia-cohorte-iran",
+    "fecha_publicacion": "2026-11-02",
+    "categoria": "estudios",
+    "titulo": "Gran cohorte de ataxia-telangiectasia: el 44 % debuta con síntomas no neurológicos, como neumonías",
+    "titulo_original": "A Large Multicenter Cohort of Ataxia-Telangiectasia: Clinical, Immunologic, Genetic, and Survival Outcomes",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "European Journal of Neurology",
+      "autores": "Fekrvand S, Firouzabadi A, Vakilipour P, … Yazdani R",
+      "url": "https://doi.org/10.1111/ene.70810",
+      "doi": "10.1111/ene.70810",
+      "pmid": "42969471"
+    },
+    "resumen_tecnico": "Cohorte retrospectiva nacional (Irán, 2002–2025) de 305 pacientes con ataxia-telangiectasia. La edad media al inicio fue de 25 meses y al diagnóstico de 72 meses. El 43,9 % se presentó primero con manifestaciones no neurológicas; la neumonía fue la segunda forma de inicio más común (13 %) y la complicación infecciosa más frecuente (30,2 %). El 84,7 % tenía alteraciones de las inmunoglobulinas, y el 45,6 % defectos del cambio de clase asociados a más morbilidad. La mediana de edad de muerte fue de 12,8 años, con una supervivencia del 81,6 % a 5 años y del 60,2 % a 10 años. Las principales causas de muerte fueron el cáncer (28,9 %) y las infecciones respiratorias (20,0 %).",
+    "puntos_clave": [
+      "Casi la mitad debuta con infecciones u otros síntomas no neurológicos: riesgo de diagnóstico tardío.",
+      "El cáncer y las infecciones respiratorias son las principales causas de muerte.",
+      "Refuerza la vigilancia inmunológica, respiratoria y oncológica."
+    ],
+    "limitaciones": "Datos retrospectivos de registro de un solo país; contexto con alta consanguinidad que puede no ser generalizable.",
+    "resumen_familias": "Este estudio en Irán reunió a 305 personas con ataxia-telangiectasia. Casi la mitad empezó con síntomas que no eran de coordinación, como neumonías repetidas, lo que puede retrasar el diagnóstico. La mayoría tenía las defensas alteradas, y el cáncer y las infecciones respiratorias fueron las principales causas de muerte. Por eso el seguimiento debe incluir controles de las defensas, los pulmones y la detección temprana de cáncer.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42969471)."
+    },
+    "etiquetas": [
+      "ataxia-telangiectasia",
+      "inmunodeficiencia",
+      "supervivencia",
+      "cáncer",
+      "infecciones"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W49",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": "Los autores tienen una solicitud de patente sobre el método de análisis de los sensores.",
+    "id": "2026-12-sensores-casa-friedreich-preprint",
+    "fecha_publicacion": "2026-11-25",
+    "categoria": "estudios",
+    "titulo": "Preprint: sensores en la muñeca y el tobillo usados en casa miden la progresión de la ataxia de Friedreich, también en niños",
+    "titulo_original": "Continuous at-home wearables and machine learning sensitively track function and progression in pediatric and adult Friedreich's ataxia",
+    "tipo_fuente": "preprint",
+    "certeza": "no_aplica",
+    "fuente": {
+      "nombre": "medRxiv (preprint, sin revisión por pares)",
+      "autores": "Arrambide K, Yang FX, Farmer J, … Gupta AS",
+      "url": "https://doi.org/10.64898/2026.11.23.26368776",
+      "doi": "10.64898/2026.11.23.26368776",
+      "pmid": "43134702"
+    },
+    "resumen_tecnico": "Estudio de 95 participantes (57 con ataxia de Friedreich y 38 controles; de 2 a 75 años) que usaron sensores GENEActiv en la muñeca y el tobillo durante una semana por evaluación; 60 completaron dos o más evaluaciones en hasta 2,2 años. Se extrajeron 85 características de movimiento y se evaluaron cinco modelos de aprendizaje automático. Las medidas del sensor de tobillo se correlacionaron fuertemente con la escala FA-FDS (|r| = 0,66 a 0,87), el mFARS total (|r| = 0,53 a 0,73) y la escala de actividades de la vida diaria (|r| = 0,58 a 0,74), con una alta fiabilidad dentro de la semana (CCI desde 0,89).",
+    "puntos_clave": [
+      "Mediciones objetivas y continuas en el entorno real, no solo en la consulta.",
+      "Incluye niños y personas que no caminan.",
+      "Podría hacer más eficientes los ensayos clínicos."
+    ],
+    "limitaciones": "Preprint sin revisión por pares; los autores tienen una solicitud de patente sobre el método.",
+    "resumen_familias": "Investigadores probaron unos sensores parecidos a relojes, que se usan en la muñeca y el tobillo durante una semana en casa, para medir cómo se mueven las personas con ataxia de Friedreich, incluidos niños. Las mediciones coincidieron muy bien con las escalas que usan los médicos y podrían detectar cambios con más precisión. Todavía es un borrador (preprint) sin revisión de otros científicos.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43134702). Es un preprint de medRxiv sin revisión por pares."
+    },
+    "etiquetas": [
+      "ataxia de Friedreich",
+      "sensores",
+      "aprendizaje automático",
+      "medidas de resultado",
+      "preprint"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-12-terapia-genica-cardiomiopatia-friedreich",
+    "fecha_publicacion": "2026-12-07",
+    "categoria": "descubrimientos",
+    "titulo": "Terapia génica ASP2016 para el corazón en la ataxia de Friedreich: estudios en animales para definir la dosis inicial en humanos",
+    "titulo_original": "Translational research to explore the therapeutic window of an AAV gene therapy for Friedreich ataxia cardiomyopathy",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "no_aplica",
+    "fuente": {
+      "nombre": "Molecular Therapy",
+      "autores": "Chang JC, Heo N, Blankenberger W, … Fonck C",
+      "url": "https://doi.org/10.1016/j.ymthe.2026.12.002",
+      "doi": "10.1016/j.ymthe.2026.12.002",
+      "pmid": "43150693"
+    },
+    "resumen_tecnico": "ASP2016 es una terapia génica en investigación con un vector AAV que expresa frataxina humana para tratar la cardiomiopatía de la ataxia de Friedreich. En ratones FXN-MCK y en primates no humanos, el número de copias del vector y la expresión de frataxina en el corazón aumentaron de forma proporcional a la dosis, con resultados comparables entre especies. En los ratones, la supervivencia y la fracción de eyección mejoraron desde 1E+12 vg/kg, y se predijo que 5,1E+12 vg/kg normalizaría la fracción de eyección y alcanzaría un 30 % de la frataxina normal, similar a la de portadores sanos. El nivel sin efectos adversos en primates fue de 6E+12 vg/kg; estos datos orientan la dosis inicial en humanos.",
+    "puntos_clave": [
+      "La afectación del corazón es una causa principal de mortalidad en la ataxia de Friedreich.",
+      "Define una ventana entre la dosis eficaz y la dosis segura.",
+      "Prepara el paso a ensayos clínicos."
+    ],
+    "limitaciones": "Datos preclínicos; la eficacia y la seguridad en humanos están por demostrarse.",
+    "resumen_familias": "En la ataxia de Friedreich, el corazón suele verse afectado y es una de las principales preocupaciones. ASP2016 es una terapia génica que busca llevar al corazón la proteína que falta (frataxina). En ratones mejoró la función del corazón y la supervivencia, y en monos se estableció una dosis segura. Estos datos sirven para decidir con qué dosis empezar los ensayos en personas. Todavía no es un tratamiento disponible.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43150693)."
+    },
+    "etiquetas": [
+      "ataxia de Friedreich",
+      "terapia génica",
+      "AAV",
+      "cardiomiopatía",
+      "frataxina"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W45",
+    "destacado": false,
+    "pregunta_equipo": "¿Podemos recibir entrenamiento para usar la silla de ruedas de forma segura e independiente?",
+    "conflictos": null,
+    "id": "2026-11-entrenamiento-silla-ruedas-arsacs",
+    "fecha_publicacion": "2026-11-08",
+    "categoria": "rehabilitacion",
+    "titulo": "Entrenamiento de habilidades en silla de ruedas en ARSACS: más capacidad y confianza en un estudio piloto",
+    "titulo_original": "Wheelchair skills training for people with autosomal recessive spastic ataxia of Charlevoix-Saguenay: exploring wheelchair skills and confidence in a multimethod pilot study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Disability and Rehabilitation: Assistive Technology",
+      "autores": "Niyomwungere E, Routhier F, Duchesne É, … Best KL",
+      "url": "https://doi.org/10.1080/17483107.2026.2758538",
+      "doi": "10.1080/17483107.2026.2758538",
+      "pmid": "43000202"
+    },
+    "resumen_tecnico": "Estudio piloto multimétodo (Canadá) con 3 hombres adultos con ataxia espástica autosómica recesiva de Charlevoix-Saguenay (ARSACS), que recibieron 5 sesiones de entrenamiento estructurado en habilidades con silla de ruedas manual. Se evaluaron el Wheelchair Skills Test (capacidad y desempeño) y la escala de confianza en el uso de la silla, con entrevistas antes y después. Los tres mejoraron su capacidad y su confianza, aunque el desempeño en la vida diaria disminuyó. Los participantes valoraron el entrenamiento y recomendaron iniciarlo de forma temprana.",
+    "puntos_clave": [
+      "El entrenamiento específico mejora la capacidad y la confianza con la silla.",
+      "Los participantes recomiendan empezar temprano.",
+      "Muestra mínima: solo genera hipótesis."
+    ],
+    "limitaciones": "Solo 3 participantes adultos, sin grupo control; no es generalizable.",
+    "resumen_familias": "Muchas personas con ataxias progresivas llegan a necesitar silla de ruedas. Este pequeño estudio en Canadá, con 3 adultos con ARSACS, mostró que unas pocas sesiones de entrenamiento para manejar mejor la silla aumentaron su habilidad y su confianza, y ellos recomiendan empezar antes. Saber usar bien la silla es una forma de ganar independencia, no de perderla.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43000202)."
+    },
+    "etiquetas": [
+      "ARSACS",
+      "silla de ruedas",
+      "ayudas técnicas",
+      "rehabilitación"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W43",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-10-escalas-equilibrio-ataxia-ninos",
+    "fecha_publicacion": "2026-10-06",
+    "categoria": "rehabilitacion",
+    "titulo": "Escalas de equilibrio y ataxia en niños sanos: la PBS y la SARA son fiables, la BARS menos",
+    "titulo_original": "How reliable are clinical balance and ataxia scales in healthy children aged 4-12 years? An inter-rater reliability and construct validity study of the PBS, SARA, and BARS",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Frontiers in Neurology",
+      "autores": "Arslan EA, Gültekin E, Umut GU, … Turanlı G",
+      "url": "https://doi.org/10.3389/fneur.2026.1935671",
+      "doi": "10.3389/fneur.2026.1935671",
+      "pmid": "42903099"
+    },
+    "resumen_tecnico": "Estudio de fiabilidad y validez (Turquía) en 34 niños sanos de 4 a 12 años, puntuados a partir de videos estandarizados por 5 evaluadores ciegos (2 fisioterapeutas y 3 neurólogos pediátricos). La fiabilidad del promedio de evaluadores fue buena para la Pediatric Balance Scale (CCI = 0,89) y la SARA (0,85) y moderada para la BARS (0,64). La fiabilidad de un solo evaluador fue moderada para la PBS (0,61) y la SARA (0,53) y pobre para la BARS (0,27), esta última limitada por efecto suelo. Las escalas se correlacionaron entre sí (PBS con SARA, ρ = −0,76).",
+    "puntos_clave": [
+      "Establece valores de referencia en niños sanos para interpretar las escalas en niños con ataxia.",
+      "La SARA y la PBS son más fiables que la BARS.",
+      "Un solo evaluador tiene una fiabilidad solo moderada: conviene estandarizar."
+    ],
+    "limitaciones": "Solo niños sanos y muestra pequeña; falta validarlas en niños con ataxia.",
+    "resumen_familias": "Para seguir la evolución de un niño con ataxia, los profesionales usan escalas de equilibrio y coordinación. Este estudio probó tres de ellas en niños sanos de 4 a 12 años para saber qué tan confiables son. Dos (PBS y SARA) funcionaron bien y una (BARS) menos. Conocer los valores de los niños sin ataxia ayuda a interpretar mejor los resultados de los niños que sí la tienen.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42903099)."
+    },
+    "etiquetas": [
+      "escalas",
+      "SARA",
+      "equilibrio",
+      "pediatría",
+      "fiabilidad"
+    ]
+  }
+]

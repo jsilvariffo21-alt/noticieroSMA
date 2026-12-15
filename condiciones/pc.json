@@ -1,0 +1,36 @@
+{
+  "id": "pc",
+  "nombre": "Parálisis cerebral",
+  "sigla": "PC",
+  "sigla_en": "CP",
+  "activa": true,
+  "descripcion": "Grupo de trastornos permanentes del movimiento y la postura causados por una lesión del cerebro en desarrollo, antes, durante o poco después del nacimiento.",
+  "busqueda": {
+    "pubmed": [
+      "\"cerebral palsy\"[Title] AND (randomized controlled trial[pt] OR systematic review[pt] OR meta-analysis[pt] OR guideline[pt] OR practice guideline[pt] OR consensus[ti] OR \"phase 3\"[tiab] OR \"phase III\"[tiab])",
+      "\"cerebral palsy\"[Title] AND (hip[ti] OR scoliosis[ti] OR spine[ti] OR spinal[ti] OR \"selective dorsal rhizotomy\"[ti] OR osteotomy[ti] OR orthopaedic[ti] OR orthopedic[ti] OR surgery[ti] OR surgical[ti] OR multilevel[ti] OR botulinum[ti] OR baclofen[ti])",
+      "\"cerebral palsy\"[Title] AND (rehabilitation[ti] OR therapy[ti] OR training[ti] OR intervention[ti] OR orthosis[ti] OR \"early intervention\"[ti] OR \"early detection\"[ti]) AND (trial[tiab] OR randomized[tiab] OR randomised[tiab])"
+    ],
+    "nota_volumen": "La parálisis cerebral tiene cientos de publicaciones al mes. Las consultas se limitan a evidencia de mayor nivel (ensayos, revisiones, guías y consensos), cirugía y rehabilitación con diseño controlado. Prioriza lo que cambia la práctica; no es necesario incluir todo.",
+    "clinicaltrials_gov": "cerebral palsy",
+    "web": [
+      "cerebral palsy guideline OR trial results",
+      "parálisis cerebral noticias evidencia"
+    ],
+    "fuentes_web_preferidas": [
+      "aacpdm.org",
+      "cerebralpalsy.org.au",
+      "clinicaltrials.gov"
+    ]
+  },
+  "terminos_clave": [
+    "GMFCS",
+    "HABIT-ILE",
+    "toxina botulínica",
+    "rizotomía dorsal selectiva",
+    "vigilancia de cadera",
+    "porcentaje de migración",
+    "cirugía multinivel",
+    "detección temprana"
+  ]
+}

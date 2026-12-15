@@ -92,6 +92,30 @@
       "descripcion": "Distrofia muscular congénita causada por la falta de laminina α2 (merosina), una proteína que sostiene las fibras musculares y los nervios.",
       "noticias": "data/lama2/noticias.json",
       "semanas": "data/lama2/semanas.json"
+    },
+    {
+      "id": "pc",
+      "nombre": "Parálisis cerebral",
+      "sigla": "PC",
+      "descripcion": "Grupo de trastornos permanentes del movimiento y la postura causados por una lesión del cerebro en desarrollo, antes, durante o poco después del nacimiento.",
+      "noticias": "data/pc/noticias.json",
+      "semanas": "data/pc/semanas.json"
+    },
+    {
+      "id": "mmc",
+      "nombre": "Mielomeningocele y espina bífida",
+      "sigla": "MMC",
+      "descripcion": "Defecto del cierre de la columna y la médula espinal durante el embarazo, que puede afectar el movimiento de las piernas, la vejiga, el intestino y causar hidrocefalia.",
+      "noticias": "data/mmc/noticias.json",
+      "semanas": "data/mmc/semanas.json"
+    },
+    {
+      "id": "ataxias",
+      "nombre": "Ataxias hereditarias",
+      "sigla": "Ataxias",
+      "descripcion": "Grupo de enfermedades genéticas que afectan la coordinación y el equilibrio, como la ataxia de Friedreich, la ataxia-telangiectasia y las ataxias espinocerebelosas.",
+      "noticias": "data/ataxias/noticias.json",
+      "semanas": "data/ataxias/semanas.json"
     }
   ]
 }

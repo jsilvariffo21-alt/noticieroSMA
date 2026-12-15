@@ -1,0 +1,91 @@
+[
+  {
+    "semana": "2026-W50",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-13",
+    "titular": "Rizotomía dorsal selectiva y el tobillo",
+    "resumen_tecnico": "Un metaanálisis de 20 estudios (1.078 niños) muestra que la rizotomía dorsal selectiva reduce la espasticidad del tobillo y mejora el índice de desviación de la marcha y el rango de dorsiflexión, sin cambios en la velocidad de marcha. Certeza baja a muy baja.",
+    "resumen_familias": "La cirugía de rizotomía disminuye la rigidez del tobillo y mejora la forma de caminar, pero no la velocidad. Es parte de un tratamiento más amplio.",
+    "destacados": [
+      "2026-12-rizotomia-dorsal-selectiva-tobillo"
+    ]
+  },
+  {
+    "semana": "2026-W49",
+    "desde": "2026-11-30",
+    "hasta": "2026-12-06",
+    "titular": "Salud respiratoria: la mirada de las familias",
+    "resumen_tecnico": "Una revisión cualitativa (16 estudios) describe la complejidad respiratoria en la parálisis cerebral, la fragmentación de los servicios y la carga parental, y pide un cuidado coordinado que reconozca el conocimiento de los padres.",
+    "resumen_familias": "Los padres conocen mejor que nadie la respiración de su hijo, pero muchas veces sienten que los servicios no están coordinados.",
+    "destacados": [
+      "2026-12-salud-respiratoria-experiencias"
+    ]
+  },
+  {
+    "semana": "2026-W48",
+    "desde": "2026-11-23",
+    "hasta": "2026-11-29",
+    "titular": "Robots para el miembro superior",
+    "resumen_tecnico": "Un metaanálisis de 7 ensayos (244 niños) encontró que la terapia asistida por robot mejora la motricidad fina, sin efecto significativo en la fuerza ni en la participación en la vida diaria.",
+    "resumen_familias": "La terapia con robots mejora la habilidad fina de la mano, pero no se vio más participación en la vida diaria.",
+    "destacados": [
+      "2026-11-robotica-miembro-superior-metaanalisis"
+    ]
+  },
+  {
+    "semana": "2026-W46",
+    "desde": "2026-11-09",
+    "hasta": "2026-11-15",
+    "titular": "HABIT-ILE: ensayo positivo en preescolares con PC bilateral",
+    "resumen_tecnico": "Un ensayo aleatorizado multicéntrico (n = 49) mostró que 50 horas de HABIT-ILE en 2 semanas mejoran el GMFM-66 (diferencia ajustada de 4,33), la función bimanual y las metas de la COPM a 3 meses, frente a la actividad habitual.",
+    "resumen_familias": "Una terapia intensiva y lúdica con manos y piernas mejoró claramente el movimiento de niños de 1 a 5 años con parálisis cerebral bilateral.",
+    "destacados": [
+      "2026-11-habit-ile-preescolares-bilateral"
+    ]
+  },
+  {
+    "semana": "2026-W45",
+    "desde": "2026-11-02",
+    "hasta": "2026-11-08",
+    "titular": "Cirugía de isquiotibiales y la experiencia de los padres",
+    "resumen_tecnico": "Una revisión sistemática del alargamiento de isquiotibiales para la marcha en flexión muestra mejoras cinemáticas que se atenúan con el crecimiento, con certeza muy baja. Una metasíntesis de 24 estudios describe las preocupaciones existenciales de los padres.",
+    "resumen_familias": "La cirugía para estirar la rodilla ayuda, pero su efecto puede perderse con el crecimiento. Otro estudio recoge lo que viven los padres, incluida su búsqueda de sentido y esperanza.",
+    "destacados": [
+      "2026-11-alargamiento-isquiotibiales-revision",
+      "2026-11-padres-preocupaciones-existenciales"
+    ]
+  },
+  {
+    "semana": "2026-W44",
+    "desde": "2026-10-26",
+    "hasta": "2026-11-01",
+    "titular": "Tenotomías y vigilancia de cadera",
+    "resumen_tecnico": "En una cohorte nacional danesa (406 caderas GMFCS IV y V con migración de 30 % a 49 %), la tenotomía se asoció a la mitad de riesgo de un desenlace grave a 10 años (sHR = 0,53), con un efecto claro en GMFCS IV.",
+    "resumen_familias": "Una cirugía pequeña de la cadera se asoció a menos luxaciones graves en niños que no caminan. Controlar la cadera con radiografías permite actuar a tiempo.",
+    "destacados": [
+      "2026-10-tenotomia-cadera-cohorte-danesa"
+    ]
+  },
+  {
+    "semana": "2026-W40",
+    "desde": "2026-09-28",
+    "hasta": "2026-10-04",
+    "titular": "La genética explica casi la mitad de las PC sin causa clara",
+    "resumen_tecnico": "Un metaanálisis en JAMA Pediatrics muestra un rendimiento diagnóstico genético del 19 % en cohortes no seleccionadas y del 44 % en la parálisis cerebral criptogénica, mayor con resonancia normal, dismorfias o anomalías congénitas.",
+    "resumen_familias": "Cuando no hay una causa clara de la parálisis cerebral, casi la mitad de las veces se encuentra una causa genética.",
+    "destacados": [
+      "2026-09-genetica-paralisis-cerebral-metaanalisis"
+    ]
+  },
+  {
+    "semana": "2026-W39",
+    "desde": "2026-09-21",
+    "hasta": "2026-09-27",
+    "titular": "Qué ejercicio y cuánto",
+    "resumen_tecnico": "Un metaanálisis en red de 29 ensayos (886 niños) sugiere que el entrenamiento de fuerza beneficia más el equilibrio y la marcha robótica las habilidades de caminar, correr y saltar, con una relación dosis-respuesta no lineal. Certeza muy baja.",
+    "resumen_familias": "Distintos ejercicios ayudan en distintos aspectos del movimiento, y habría una cantidad ideal para cada objetivo.",
+    "destacados": [
+      "2026-09-dosis-ejercicio-metaanalisis-red"
+    ]
+  }
+]

@@ -1,0 +1,366 @@
+[
+  {
+    "condicion": "mmc",
+    "semana": "2026-W42",
+    "destacado": false,
+    "pregunta_equipo": "¿Cuándo y cómo se controlará la cadera de mi hijo o hija mientras crece?",
+    "conflictos": null,
+    "id": "2026-10-displasia-cadera-tras-cirugia-fetal",
+    "fecha_publicacion": "2026-10-18",
+    "categoria": "estudios",
+    "titulo": "Tras la cirugía fetal, la displasia de cadera en recién nacidos con espina bífida es tan frecuente como en la población general",
+    "titulo_original": "Hip dysplasia in children with spina bifida after prenatal surgical closure",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Developmental Medicine & Child Neurology",
+      "autores": "Grisch D, Hof A, Vlachopoulos C, … Dreher T",
+      "url": "https://doi.org/10.1111/dmcn.70546",
+      "doi": "10.1111/dmcn.70546",
+      "pmid": "42893566"
+    },
+    "resumen_tecnico": "Análisis retrospectivo de un registro prospectivo de un centro especializado (Zúrich) con 168 niños con espina bífida operados en etapa fetal (2011–2022) y ecografía de cadera neonatal estandarizada (método de Graf). El 82 % nació prematuro. De 336 caderas, el 85 % era madura, el 9,8 % inmadura y el 5,1 % displásica, una prevalencia dentro del rango de la población general. Un peor estado de la cadera se asoció débilmente con un nivel funcional más alto (r = −0,243; p < 0,001), y no con la prematurez.",
+    "puntos_clave": [
+      "Solo el 5,1 % de las caderas era displásica al nacer.",
+      "Mayor riesgo con un nivel de lesión más alto.",
+      "Apoya un tamizaje ecográfico de cadera estandarizado tras la cirugía fetal."
+    ],
+    "limitaciones": "Un solo centro; describe el estado de la cadera al nacer, no su evolución posterior. Existe una versión corregida del artículo (PMID 42958687).",
+    "resumen_familias": "En la espina bífida, la cadera puede no formarse bien. Este estudio en Suiza revisó con ecografía las caderas de 168 bebés operados antes de nacer, y encontró problemas en solo el 5 %, una cifra parecida a la de cualquier bebé. El riesgo fue algo mayor cuando la lesión está más arriba en la columna. Es una buena noticia, pero la cadera debe seguir controlándose durante el crecimiento.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42893566)."
+    },
+    "etiquetas": [
+      "cadera",
+      "displasia",
+      "cirugía fetal",
+      "ecografía"
+    ]
+  },
+  {
+    "condicion": "mmc",
+    "semana": "2026-W47",
+    "destacado": true,
+    "pregunta_equipo": "Si se plantea una cifectomía, ¿qué técnica se usaría, qué riesgos tiene y cómo se cuidará la piel?",
+    "conflictos": null,
+    "id": "2026-11-cifectomia-revision-sistematica",
+    "fecha_publicacion": "2026-11-20",
+    "categoria": "cirugia",
+    "titulo": "Cifectomía en niños con mielomeningocele: más corrección con instrumentación larga, pero complicaciones en más de la mitad",
+    "titulo_original": "Outcomes of kyphectomy in children with myelomeningocele: a systematic review with exploratory study-level analysis and two illustrative cases",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Neurosurgical Review",
+      "autores": "Paggetti F, Prost M, Mijderwijk HJ, … Beez T",
+      "url": "https://doi.org/10.1007/s10143-026-04596-0",
+      "doi": "10.1007/s10143-026-04596-0",
+      "pmid": "43062520"
+    },
+    "resumen_tecnico": "La cifosis afecta al 10–21 % de los niños con mielomeningocele y causa problemas posturales, úlceras por presión y menor actividad bimanual. Revisión sistemática de 65 estudios (64 en el análisis, 766 pacientes) con análisis exploratorio. La instrumentación larga logró mayor corrección inicial (85° frente a 50,2°) y mantenida (79° frente a 47,6°), con mayor tiempo quirúrgico (280 frente a 155 min). La proporción de complicaciones fue similar (56,8 % frente a 53,8 %). Dentro de la instrumentación larga, los sistemas de crecimiento o deslizamiento tuvieron más complicaciones de la herida (42 % frente a 28,3 %). Solo 3 estudios usaron instrumentos estandarizados de función o calidad de vida.",
+    "puntos_clave": [
+      "Más de la mitad de los pacientes tiene alguna complicación, sea cual sea la técnica.",
+      "Las complicaciones de la herida son frecuentes.",
+      "Casi no se mide la función ni la calidad de vida después de la cirugía."
+    ],
+    "limitaciones": "Análisis exploratorio a nivel de estudios, con series pequeñas y heterogéneas; no permite recomendar una técnica.",
+    "resumen_familias": "Algunos niños con mielomeningocele desarrollan una joroba en la columna (cifosis) que dificulta sentarse y puede causar heridas en la piel. La cirugía para corregirla (cifectomía) logra enderezar la columna, pero esta revisión de 65 estudios muestra que más de la mitad de los niños tiene alguna complicación, sobre todo de la herida. Es una decisión importante que conviene tomar en un centro con experiencia y conversando claramente los riesgos.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43062520)."
+    },
+    "etiquetas": [
+      "cifosis",
+      "cifectomía",
+      "columna",
+      "cirugía",
+      "heridas"
+    ]
+  },
+  {
+    "condicion": "mmc",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": "¿Cada cuánto se controlará la columna de mi hijo o hija y qué signos de médula anclada debemos vigilar?",
+    "conflictos": null,
+    "id": "2026-12-deformidad-columna-tras-cirugia-fetal",
+    "fecha_publicacion": "2026-12-07",
+    "categoria": "cirugia",
+    "titulo": "¿La cirugía fetal previene la escoliosis en el mielomeningocele? La evidencia aún no lo demuestra",
+    "titulo_original": "Spinal deformity following fetal myelomeningocele repair: a narrative review",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Child's Nervous System",
+      "autores": "de Meldau Benites V, Mussalem MGVB, Baptista VS, … da Costa MDS",
+      "url": "https://doi.org/10.1007/s00381-026-07547-8",
+      "doi": "10.1007/s00381-026-07547-8",
+      "pmid": "43147319"
+    },
+    "resumen_tecnico": "Revisión narrativa (Brasil) sobre las deformidades de la columna tras la reparación fetal del mielomeningocele. En la cohorte no aleatorizada previa de los autores (47 con reparación prenatal y 23 posnatal), la escoliosis global fue del 48,9 % frente al 69,6 % (p = 0,128) y la escoliosis adquirida del 10,6 % frente al 34,8 % (p = 0,020). En el ensayo aleatorizado MOMS, la escoliosis y la cifosis tempranas no difirieron entre grupos. Las diferencias de elegibilidad, gravedad, participación y seguimiento limitan la interpretación causal. Los autores concluyen que la evidencia actual no demuestra que la cirugía fetal prevenga la deformidad espinal ni reduzca su progresión, y piden estudios prospectivos hasta la madurez esquelética.",
+    "puntos_clave": [
+      "Datos observacionales sugieren menos escoliosis adquirida tras la cirugía fetal, sin confirmación en el ensayo MOMS.",
+      "La médula anclada, el crecimiento y la función siguen siendo clave en la vigilancia.",
+      "Hacen falta estudios prospectivos con imágenes estandarizadas."
+    ],
+    "limitaciones": "Revisión narrativa basada en comparaciones no ajustadas y en una muestra parcial (70 de 389 elegibles).",
+    "resumen_familias": "Muchas familias se preguntan si operar al bebé antes de nacer evita que luego desarrolle escoliosis. Esta revisión explica que algunos estudios sugieren menos escoliosis, pero el principal ensayo (MOMS) no encontró diferencias, así que todavía no se puede afirmar. Con o sin cirugía fetal, la columna debe controlarse durante todo el crecimiento.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43147319)."
+    },
+    "etiquetas": [
+      "escoliosis",
+      "cirugía fetal",
+      "columna",
+      "médula anclada",
+      "MOMS"
+    ]
+  },
+  {
+    "condicion": "mmc",
+    "semana": "2026-W44",
+    "destacado": true,
+    "pregunta_equipo": "¿Cuándo debería hacerse una evaluación del desarrollo y del aprendizaje de mi hijo o hija?",
+    "conflictos": null,
+    "id": "2026-10-cognicion-cirugia-fetal-vs-posnatal",
+    "fecha_publicacion": "2026-10-31",
+    "categoria": "estudios",
+    "titulo": "Niños operados antes de nacer obtienen en promedio 12 puntos más de CI que los operados después del parto",
+    "titulo_original": "Neurocognitive outcomes in preschool and early school aged children with myelomeningocele or myeloschisis: a comparison of fetal and postnatal surgical groups",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Child's Nervous System",
+      "autores": "Bergmann J, Lenart A, Mehta SD, … Schreiber JE",
+      "url": "https://doi.org/10.1007/s00381-026-07479-3",
+      "doi": "10.1007/s00381-026-07479-3",
+      "pmid": "42963480"
+    },
+    "resumen_tecnico": "Estudio retrospectivo (Children's Hospital of Philadelphia) que comparó con la escala WPPSI-IV a niños en edad preescolar y escolar temprana operados de mielomeningocele o mielosquisis en etapa fetal o posnatal. El grupo posnatal tuvo un CI total, un índice de razonamiento fluido y un índice de comprensión verbal significativamente menores; el CI total y el razonamiento fluido siguieron siendo menores tras el ajuste. En promedio, el CI total fue 12 puntos menor en el grupo posnatal. Una mayor edad gestacional al nacer predijo un mejor CI total, velocidad de procesamiento y memoria de trabajo, y un mayor tamaño ventricular prenatal predijo una menor velocidad de procesamiento.",
+    "puntos_clave": [
+      "La cirugía fetal se asoció a mejor funcionamiento intelectual en la primera infancia.",
+      "Nacer más cerca del término también se asoció a mejores resultados cognitivos.",
+      "El tamaño de los ventrículos antes de nacer influye en la velocidad de procesamiento."
+    ],
+    "limitaciones": "Diseño retrospectivo y no aleatorizado: los candidatos a cirugía fetal se seleccionan por criterios que pueden influir en el resultado. El resumen no informa el número de niños.",
+    "resumen_familias": "Este estudio en Filadelfia comparó el desarrollo intelectual de niños con mielomeningocele operados antes de nacer con el de los operados después del parto. Los operados antes de nacer obtuvieron en promedio 12 puntos más en las pruebas de inteligencia. Como los bebés que pueden operarse antes de nacer se eligen con criterios específicos, parte de la diferencia podría deberse a eso. Seguir el desarrollo del aprendizaje es importante en todos los niños con espina bífida.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42963480)."
+    },
+    "etiquetas": [
+      "cirugía fetal",
+      "neurodesarrollo",
+      "cognición",
+      "CI"
+    ]
+  },
+  {
+    "condicion": "mmc",
+    "semana": "2026-W41",
+    "destacado": false,
+    "pregunta_equipo": "Si estamos evaluando la cirugía fetal, ¿cuál es la experiencia del centro y cuáles son sus resultados?",
+    "conflictos": null,
+    "id": "2026-10-mmc-vs-mielosquisis-200-casos",
+    "fecha_publicacion": "2026-10-10",
+    "categoria": "cirugia",
+    "titulo": "Cirugía fetal en 187 bebés: más del 75 % camina en la comunidad a los 3 años, con mielomeningocele o mielosquisis",
+    "titulo_original": "Comparison of treatment and outcome between Myelomeningocele and Myeloschisis after open fetal repair - experience after first 200 cases",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Fetal Diagnosis and Therapy",
+      "autores": "Boudewijns M, Moehrlen T, Padden B, … Moehrlen U",
+      "url": "https://doi.org/10.1159/fdt/acuag020",
+      "doi": "10.1159/fdt/acuag020",
+      "pmid": "42858275"
+    },
+    "resumen_tecnico": "Cohorte retrospectiva de un centro de alto volumen (Zúrich) con 187 reparaciones fetales abiertas de espina bífida (2010–2023): 130 mielomeningoceles y 57 mielosquisis. El cierre primario de la piel se logró con más frecuencia en el mielomeningocele (91,5 % frente a 47,4 %), y la necesidad de cirugía posnatal fue mayor en la mielosquisis (17,5 % frente a 3,1 %). El 33 % requirió derivación de LCR en el primer año. Los movimientos prenatales de las piernas fueron más frecuentes en la mielosquisis. A los 3 años, la marcha comunitaria fue similar: 75,3 % en el mielomeningocele y 78,0 % en la mielosquisis.",
+    "puntos_clave": [
+      "Más de 3 de cada 4 niños caminaban en la comunidad a los 3 años.",
+      "La mielosquisis es técnicamente más difícil de cerrar, pero tiene un pronóstico motor similar.",
+      "Un tercio necesitó una válvula u otra derivación de LCR en el primer año."
+    ],
+    "limitaciones": "Un solo centro con experiencia muy alta; no hay grupo de cirugía posnatal para comparar. Existe otra versión indexada del mismo artículo (PMID 43081868).",
+    "resumen_familias": "Un centro en Suiza revisó a 187 bebés con espina bífida operados antes de nacer. A los 3 años, más de 3 de cada 4 caminaban en su entorno, tanto en el mielomeningocele como en otra forma llamada mielosquisis, que es más difícil de cerrar en la cirugía. Un tercio necesitó después una válvula para la hidrocefalia. Son resultados alentadores en un centro con mucha experiencia.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42858275)."
+    },
+    "etiquetas": [
+      "cirugía fetal",
+      "mielosquisis",
+      "marcha",
+      "hidrocefalia",
+      "Zúrich"
+    ]
+  },
+  {
+    "condicion": "mmc",
+    "semana": "2026-W40",
+    "destacado": false,
+    "pregunta_equipo": "¿Cada cuánto debe controlarse la vejiga y los riñones de mi hijo o hija?",
+    "conflictos": null,
+    "id": "2026-09-urologia-5-anos-cirugia-fetal",
+    "fecha_publicacion": "2026-09-15",
+    "categoria": "estudios",
+    "titulo": "Función de la vejiga a los 5 años tras la cirugía fetal: normal en el 35 % con la técnica refinada",
+    "titulo_original": "Urological outcomes of 5-year-old patients after open prenatal spina bifida aperta repair",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Journal of Pediatric Urology",
+      "autores": "Mazzone L, Prouza A, Mueller T, … Horst M",
+      "url": "https://doi.org/10.1016/j.jpurol.2026.106279",
+      "doi": "10.1016/j.jpurol.2026.106279",
+      "pmid": "42816301"
+    },
+    "resumen_tecnico": "Análisis de un registro prospectivo (Zúrich) de 104 niños de 5 años o más operados de espina bífida abierta en etapa fetal. El 23 % tenía una función normal de la vía urinaria inferior con micción voluntaria y el 77 % una disfunción neurogénica; el 70 % usaba cateterismo intermitente, el 56 % anticolinérgicos y el 28 % de los que tenían disfunción requirió cirugía urológica. Tras refinar la técnica quirúrgica en 2017–2018, la función normal aumentó del 13 % al 35 % (p < 0,05), con menos quistes de inclusión espinales y menos deterioro secundario (41 % frente a 20 %). La función normal tras la reparación posnatal es de alrededor del 5 %.",
+    "puntos_clave": [
+      "Aproximadamente 1 de cada 3 niños operados con la técnica actual orina con normalidad a los 5 años.",
+      "Los quistes de inclusión espinales deterioran la vejiga; evitarlos mejora el resultado.",
+      "La mayoría sigue necesitando manejo de vejiga neurogénica."
+    ],
+    "limitaciones": "Un solo centro; la comparación con la cirugía posnatal se basa en cifras de la literatura.",
+    "resumen_familias": "La espina bífida suele afectar el control de la vejiga. En este centro suizo, a los 5 años, 1 de cada 4 niños operados antes de nacer orinaba normalmente, y la cifra subió a 1 de cada 3 cuando se mejoró la técnica quirúrgica. Después de la cirugía tradicional al nacer, esto ocurre en solo 1 de cada 20. Aun así, la mayoría sigue necesitando sondeo y control urológico.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42816301)."
+    },
+    "etiquetas": [
+      "vejiga neurogénica",
+      "urología",
+      "cirugía fetal",
+      "cateterismo"
+    ]
+  },
+  {
+    "condicion": "mmc",
+    "semana": "2026-W45",
+    "destacado": false,
+    "pregunta_equipo": "¿Tenemos un plan claro de manejo de la vejiga y sabemos cómo hacer el sondeo en casa?",
+    "conflictos": null,
+    "id": "2026-11-rehabilitacion-vejiga-mejor-evidencia",
+    "fecha_publicacion": "2026-11-03",
+    "categoria": "rehabilitacion",
+    "titulo": "32 recomendaciones basadas en evidencia para el manejo de la vejiga en niños con espina bífida",
+    "titulo_original": "Rehabilitation nursing strategies for bladder dysfunction in children with spina bifida: A systematic review of best evidence",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "The Journal of Spinal Cord Medicine",
+      "autores": "Tang H, Zhu C, Xu S, … Zhou P",
+      "url": "https://doi.org/10.1080/10790268.2026.2737484",
+      "doi": "10.1080/10790268.2026.2737484",
+      "pmid": "42975200"
+    },
+    "resumen_tecnico": "Resumen sistemático de la mejor evidencia (bases internacionales y chinas hasta enero de 2025) sobre estrategias de enfermería de rehabilitación para la disfunción vesical en niños con espina bífida. Se incluyeron 16 publicaciones de alta calidad: 6 guías clínicas, 2 consensos de expertos y 8 revisiones sistemáticas. Se identificaron 32 recomendaciones agrupadas en cuatro dominios: evaluación y tamizaje, tratamiento de rehabilitación, educación en salud y seguimiento.",
+    "puntos_clave": [
+      "Ordena la evidencia en evaluación, tratamiento, educación y seguimiento.",
+      "Útil como marco para protocolos locales de manejo vesical.",
+      "Enfatiza la educación de la familia y el seguimiento a largo plazo."
+    ],
+    "limitaciones": "El resumen no detalla las recomendaciones específicas ni su nivel de evidencia.",
+    "resumen_familias": "Esta revisión reunió guías y estudios de buena calidad sobre cómo cuidar la vejiga de los niños con espina bífida, y los resumió en 32 recomendaciones sobre evaluación, tratamiento, educación de la familia y seguimiento. Un manejo ordenado de la vejiga protege los riñones y mejora la calidad de vida.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42975200)."
+    },
+    "etiquetas": [
+      "vejiga neurogénica",
+      "enfermería",
+      "rehabilitación",
+      "educación familiar"
+    ]
+  },
+  {
+    "condicion": "mmc",
+    "semana": "2026-W49",
+    "destacado": false,
+    "pregunta_equipo": "¿Deberíamos controlar la densidad ósea y la vitamina D de mi hijo o hija?",
+    "conflictos": null,
+    "id": "2026-12-ampliacion-vesical-fracturas",
+    "fecha_publicacion": "2026-11-20",
+    "categoria": "cirugia",
+    "titulo": "Ampliación vesical antes de los 10 años y fracturas: una posible asociación que invita a cuidar la salud ósea",
+    "titulo_original": "Association between bladder augmentation surgery performed under age 10 Years and bone fractures in individuals with spina bifida: A study of the national spina bifida patient registry",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of Pediatric Urology",
+      "autores": "Hopson B, Vejandla S, Joseph D, … Carmen Tong CM",
+      "url": "https://doi.org/10.1016/j.jpurol.2026.106379",
+      "doi": "10.1016/j.jpurol.2026.106379",
+      "pmid": "43138962"
+    },
+    "resumen_tecnico": "Estudio del registro nacional de espina bífida de Estados Unidos (2009–2024) con 1.261 personas sometidas a ampliación vesical con intestino: 684 antes de los 10 años y 577 a los 10 o más. En el análisis no ajustado, la cirugía más temprana se asoció a mayor probabilidad de fracturas (OR = 1,94). En el análisis multivariable la asociación se mantuvo en la misma dirección, pero sin significación (OR ajustado = 1,57; IC 95 %: 0,89 a 2,76). En el análisis de sensibilidad limitado a mielomeningocele sin derivación urinaria, el OR ajustado fue 1,89 (p = 0,049). Los autores no recomiendan cambiar el momento de la cirugía, pero sí vigilar la salud ósea.",
+    "puntos_clave": [
+      "Asociación posible, que se atenúa al ajustar por otros factores.",
+      "No justifica cambiar la edad de la cirugía.",
+      "Apoya vigilar la salud ósea antes y después de la ampliación vesical."
+    ],
+    "limitaciones": "Estudio de registro retrospectivo; el grupo más joven tuvo un seguimiento más largo, lo que puede aumentar las fracturas registradas.",
+    "resumen_familias": "La ampliación vesical es una cirugía que agranda la vejiga usando un trozo de intestino. Este estudio con más de 1.200 personas con espina bífida vio una posible relación entre operarse antes de los 10 años y tener más fracturas después, aunque la relación se debilita al considerar otros factores. No significa que haya que esperar para operar, sino que conviene cuidar y controlar la salud de los huesos.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43138962)."
+    },
+    "etiquetas": [
+      "ampliación vesical",
+      "fracturas",
+      "salud ósea",
+      "urología"
+    ]
+  },
+  {
+    "condicion": "mmc",
+    "semana": "2026-W50",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué signos de hidrocefalia o de falla de la válvula debemos vigilar en casa?",
+    "conflictos": null,
+    "id": "2026-12-derivacion-lcr-4-anos-cirugia-fetal",
+    "fecha_publicacion": "2026-12-12",
+    "categoria": "estudios",
+    "titulo": "Hidrocefalia tras la cirugía fetal: el 35 % necesitó derivación en el primer año; el tamaño de los ventrículos antes de nacer predice el riesgo",
+    "titulo_original": "Ventricle Width and Cerebrospinal Fluid Diversion Rate after Open Fetal Spina Bifida Repair: A 4-Year Follow-Up",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Fetal Diagnosis and Therapy",
+      "autores": "Wawrla-Zepf J, Rüegg L, Meuli M, … Spina Bifida Study Group Zurich",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179576/",
+      "doi": "10.1159/000552456",
+      "pmid": "43179576"
+    },
+    "resumen_tecnico": "Seguimiento a 4 años de 185 niños operados de espina bífida abierta en etapa fetal (Zúrich). El 35 % (64 niños) necesitó una derivación de LCR en el primer año, y el riesgo adicional disminuyó en los años 2 a 4. Quienes la necesitaron tenían mayor perímetro cefálico y ventrículos más grandes en el cribado y antes del parto. En la regresión múltiple, solo el ancho ventricular en el cribado, antes del parto y su cambio entre ambos fueron factores de riesgo independientes. Ventrículos más grandes se asociaron a una derivación más temprana.",
+    "puntos_clave": [
+      "Alrededor de 1 de cada 3 niños necesitó una derivación de LCR en el primer año.",
+      "El ancho de los ventrículos antes de nacer es el principal predictor.",
+      "El riesgo de necesitar una derivación disminuye después del primer año."
+    ],
+    "limitaciones": "Un solo centro; no compara con la cirugía posnatal.",
+    "resumen_familias": "Muchos niños con espina bífida desarrollan hidrocefalia, es decir, acumulación de líquido en el cerebro, que a veces requiere una válvula. En este centro suizo, 1 de cada 3 bebés operados antes de nacer necesitó una válvula u otra derivación en su primer año, y después el riesgo fue bajando. El tamaño de los ventrículos del cerebro en las ecografías del embarazo ayuda a anticipar quiénes la necesitarán.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43179576)."
+    },
+    "etiquetas": [
+      "hidrocefalia",
+      "derivación de LCR",
+      "válvula",
+      "cirugía fetal",
+      "ventrículos"
+    ]
+  }
+]

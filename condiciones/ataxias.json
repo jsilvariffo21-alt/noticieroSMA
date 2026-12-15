@@ -1,0 +1,38 @@
+{
+  "id": "ataxias",
+  "nombre": "Ataxias hereditarias",
+  "sigla": "Ataxias",
+  "sigla_en": "Hereditary ataxias",
+  "activa": true,
+  "descripcion": "Grupo de enfermedades genéticas que afectan la coordinación y el equilibrio, como la ataxia de Friedreich, la ataxia-telangiectasia y las ataxias espinocerebelosas.",
+  "busqueda": {
+    "pubmed": [
+      "(ataxia[ti]) AND (Friedreich[tiab] OR spinocerebellar[tiab] OR telangiectasia[tiab] OR hereditary[tiab] OR ARSACS[tiab] OR ataxias[tiab]) AND (randomized controlled trial[pt] OR systematic review[pt] OR meta-analysis[pt] OR guideline[pt] OR practice guideline[pt] OR consensus[ti] OR \"phase 3\"[tiab] OR \"phase III\"[tiab])",
+      "(\"Friedreich\"[ti] OR \"ataxia telangiectasia\"[ti] OR \"ataxia-telangiectasia\"[ti] OR ARSACS[ti]) AND (omaveloxolone OR vatiquinone OR nomlabofusp OR levacetylleucine OR \"gene therapy\" OR trial OR therapy OR treatment OR scoliosis OR rehabilitation OR exercise OR children OR pediatric OR paediatric OR cohort OR \"natural history\")",
+      "(ataxia[ti]) AND (rehabilitation[ti] OR exercise[ti] OR physiotherapy[ti] OR \"physical therapy\"[ti] OR training[ti] OR balance[ti] OR gait[ti] OR wheelchair[ti])"
+    ],
+    "excluir": "Descarta la ataxia adquirida (tóxica, por fármacos, ictus, esclerosis múltiple) y los estudios de cáncer que solo mencionan el gen ATM o la quinasa ATR.",
+    "clinicaltrials_gov": "Friedreich ataxia OR ataxia telangiectasia OR spinocerebellar ataxia",
+    "web": [
+      "Friedreich ataxia FDA OR EMA approval",
+      "ataxia telangiectasia trial news"
+    ],
+    "fuentes_web_preferidas": [
+      "curefa.org",
+      "atcp.org",
+      "ataxia.org",
+      "clinicaltrials.gov"
+    ]
+  },
+  "terminos_clave": [
+    "ataxia de Friedreich",
+    "omaveloxolona",
+    "Skyclarys",
+    "ataxia-telangiectasia",
+    "ATM",
+    "ataxias espinocerebelosas",
+    "ARSACS",
+    "SARA",
+    "mFARS"
+  ]
+}

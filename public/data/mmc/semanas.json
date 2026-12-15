@@ -1,0 +1,91 @@
+[
+  {
+    "semana": "2026-W50",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-13",
+    "titular": "Hidrocefalia tras la cirugía fetal y la columna",
+    "resumen_tecnico": "En 185 niños operados en etapa fetal, el 35 % requirió derivación de LCR en el primer año, con el ancho ventricular prenatal como principal predictor. Una revisión narrativa concluye que la evidencia no demuestra que la cirugía fetal prevenga la escoliosis.",
+    "resumen_familias": "1 de cada 3 bebés operados antes de nacer necesitó una válvula en su primer año. Además, todavía no está claro si la cirugía fetal previene la escoliosis.",
+    "destacados": [
+      "2026-12-deformidad-columna-tras-cirugia-fetal",
+      "2026-12-derivacion-lcr-4-anos-cirugia-fetal"
+    ]
+  },
+  {
+    "semana": "2026-W49",
+    "desde": "2026-11-30",
+    "hasta": "2026-12-06",
+    "titular": "Ampliación vesical y salud ósea",
+    "resumen_tecnico": "En el registro nacional de Estados Unidos (n = 1.261), la ampliación vesical antes de los 10 años se asoció a más fracturas en el análisis no ajustado; tras el ajuste, la asociación se atenuó. Se recomienda vigilar la salud ósea sin cambiar el momento de la cirugía.",
+    "resumen_familias": "Operar la vejiga antes de los 10 años podría asociarse a más fracturas. Conviene cuidar los huesos, sin cambiar el momento de la cirugía.",
+    "destacados": [
+      "2026-12-ampliacion-vesical-fracturas"
+    ]
+  },
+  {
+    "semana": "2026-W47",
+    "desde": "2026-11-16",
+    "hasta": "2026-11-22",
+    "titular": "Cifectomía: corrección y complicaciones",
+    "resumen_tecnico": "Una revisión sistemática de 65 estudios (766 pacientes) muestra mayor corrección con instrumentación larga y complicaciones en más de la mitad de los casos con cualquier técnica, sobre todo de la herida.",
+    "resumen_familias": "La cirugía de la joroba en la columna corrige la deformidad, pero más de la mitad de los niños tiene alguna complicación.",
+    "destacados": [
+      "2026-11-cifectomia-revision-sistematica"
+    ]
+  },
+  {
+    "semana": "2026-W45",
+    "desde": "2026-11-02",
+    "hasta": "2026-11-08",
+    "titular": "Manejo de la vejiga basado en evidencia",
+    "resumen_tecnico": "Un resumen de 16 guías, consensos y revisiones sistemáticas identifica 32 recomendaciones de enfermería de rehabilitación para la vejiga neurogénica en niños con espina bífida.",
+    "resumen_familias": "Se reunieron 32 recomendaciones para cuidar la vejiga de los niños con espina bífida.",
+    "destacados": [
+      "2026-11-rehabilitacion-vejiga-mejor-evidencia"
+    ]
+  },
+  {
+    "semana": "2026-W44",
+    "desde": "2026-10-26",
+    "hasta": "2026-11-01",
+    "titular": "Cirugía fetal y desarrollo intelectual",
+    "resumen_tecnico": "En un estudio retrospectivo, los niños operados en etapa fetal tuvieron en promedio un CI total 12 puntos mayor que los operados después del parto; la edad gestacional al nacer también predijo mejores resultados.",
+    "resumen_familias": "Los niños operados antes de nacer obtuvieron mejores puntajes en pruebas de inteligencia, aunque parte de la diferencia puede deberse a cómo se eligen.",
+    "destacados": [
+      "2026-10-cognicion-cirugia-fetal-vs-posnatal"
+    ]
+  },
+  {
+    "semana": "2026-W42",
+    "desde": "2026-10-12",
+    "hasta": "2026-10-18",
+    "titular": "Caderas tras la cirugía fetal",
+    "resumen_tecnico": "Solo el 5,1 % de 336 caderas de recién nacidos operados en etapa fetal fue displásica, una cifra comparable a la de la población general.",
+    "resumen_familias": "Los problemas de cadera al nacer fueron poco frecuentes en bebés operados antes de nacer.",
+    "destacados": [
+      "2026-10-displasia-cadera-tras-cirugia-fetal"
+    ]
+  },
+  {
+    "semana": "2026-W41",
+    "desde": "2026-10-05",
+    "hasta": "2026-10-11",
+    "titular": "Mielomeningocele y mielosquisis: 187 cirugías fetales",
+    "resumen_tecnico": "En el centro de Zúrich, más del 75 % de los niños caminaba en la comunidad a los 3 años en ambos tipos; la mielosquisis fue más difícil de cerrar y el 33 % requirió derivación de LCR.",
+    "resumen_familias": "Más de 3 de cada 4 niños operados antes de nacer caminaban a los 3 años.",
+    "destacados": [
+      "2026-10-mmc-vs-mielosquisis-200-casos"
+    ]
+  },
+  {
+    "semana": "2026-W40",
+    "desde": "2026-09-28",
+    "hasta": "2026-10-04",
+    "titular": "La vejiga a los 5 años tras la cirugía fetal",
+    "resumen_tecnico": "En 104 niños operados en etapa fetal, el 23 % tenía función vesical normal a los 5 años, y el 35 % con la técnica refinada desde 2018, frente a alrededor del 5 % tras la reparación posnatal.",
+    "resumen_familias": "Con la técnica actual, 1 de cada 3 niños operados antes de nacer orina normalmente a los 5 años.",
+    "destacados": [
+      "2026-09-urologia-5-anos-cirugia-fetal"
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "semana": "2026-W50",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-13",
+    "titular": "Terapia génica para el corazón y EryDex",
+    "resumen_tecnico": "Estudios en ratones y primates definieron la ventana terapéutica de ASP2016, una terapia génica para la cardiomiopatía de la ataxia de Friedreich. Un metaanálisis de EryDex en ataxia-telangiectasia muestra una mejoría pequeña en ICARS en niños de 6 a 9 años, sin más eventos adversos.",
+    "resumen_familias": "Avanza una terapia génica para el corazón en la ataxia de Friedreich, y un tratamiento con dexametasona dentro de los glóbulos rojos mostró una pequeña mejoría en niños con ataxia-telangiectasia.",
+    "destacados": [
+      "2026-12-erydex-ataxia-telangiectasia-metaanalisis",
+      "2026-12-terapia-genica-cardiomiopatia-friedreich"
+    ]
+  },
+  {
+    "semana": "2026-W49",
+    "desde": "2026-11-30",
+    "hasta": "2026-12-06",
+    "titular": "Omaveloxolona a largo plazo y sensores en casa",
+    "resumen_tecnico": "Un análisis pareado con historia natural sugiere que la omaveloxolona reduce la progresión del mFARS hasta 5 años (4,0 frente a 10,9). Un preprint muestra que sensores usados en casa siguen con precisión la función en niños y adultos con ataxia de Friedreich.",
+    "resumen_familias": "El efecto de la omaveloxolona parece mantenerse en el tiempo, y unos sensores tipo reloj podrían medir mejor la evolución en casa.",
+    "destacados": [
+      "2026-12-omaveloxolona-5-anos",
+      "2026-12-sensores-casa-friedreich-preprint"
+    ]
+  },
+  {
+    "semana": "2026-W45",
+    "desde": "2026-11-02",
+    "hasta": "2026-11-08",
+    "titular": "Ataxia-telangiectasia: una gran cohorte y la silla de ruedas en ARSACS",
+    "resumen_tecnico": "Una cohorte iraní de 305 pacientes con ataxia-telangiectasia mostró inicio no neurológico en el 43,9 %, alteraciones inmunológicas en el 84,7 % y una mediana de edad de muerte de 12,8 años. Un piloto con 3 adultos con ARSACS mostró más capacidad y confianza tras el entrenamiento en silla de ruedas.",
+    "resumen_familias": "Casi la mitad de los niños con ataxia-telangiectasia empezó con infecciones u otros síntomas no neurológicos. Además, entrenar el uso de la silla de ruedas da más independencia.",
+    "destacados": [
+      "2026-11-ataxia-telangiectasia-cohorte-iran",
+      "2026-11-entrenamiento-silla-ruedas-arsacs"
+    ]
+  },
+  {
+    "semana": "2026-W44",
+    "desde": "2026-10-26",
+    "hasta": "2026-11-01",
+    "titular": "Fármacos en ataxia-telangiectasia y omaveloxolona en la vida real",
+    "resumen_tecnico": "Un metaanálisis de ensayos aleatorizados en ataxia-telangiectasia no encontró un efecto consistente de la N-acetil-L-leucina, y sí un beneficio pequeño de EryDex en análisis secundarios. Una cohorte italiana (n = 26) con ataxia de Friedreich avanzada mostró una mejoría de 1,5 puntos en el mFARS con omaveloxolona.",
+    "resumen_familias": "Todavía no hay un medicamento con beneficio claro para la ataxia-telangiectasia. La omaveloxolona mostró una pequeña mejoría en adultos con ataxia de Friedreich avanzada.",
+    "destacados": [
+      "2026-10-ataxia-telangiectasia-farmacos-metaanalisis",
+      "2026-10-omaveloxolona-vida-real-avanzada"
+    ]
+  },
+  {
+    "semana": "2026-W43",
+    "desde": "2026-10-19",
+    "hasta": "2026-10-25",
+    "titular": "Escalas de equilibrio y ataxia en niños",
+    "resumen_tecnico": "La PBS y la SARA mostraron buena fiabilidad entre evaluadores en niños sanos de 4 a 12 años, y la BARS una fiabilidad menor por efecto suelo.",
+    "resumen_familias": "Se probaron escalas de equilibrio en niños sanos para interpretar mejor las de los niños con ataxia.",
+    "destacados": [
+      "2026-10-escalas-equilibrio-ataxia-ninos"
+    ]
+  }
+]

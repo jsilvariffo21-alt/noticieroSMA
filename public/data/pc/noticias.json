@@ -1,0 +1,366 @@
+[
+  {
+    "condicion": "pc",
+    "semana": "2026-W46",
+    "destacado": true,
+    "pregunta_equipo": "¿Podría mi hijo o hija participar en un programa intensivo tipo HABIT-ILE, y cómo se adaptaría a su nivel?",
+    "conflictos": null,
+    "id": "2026-11-habit-ile-preescolares-bilateral",
+    "fecha_publicacion": "2026-11-02",
+    "categoria": "rehabilitacion",
+    "titulo": "Ensayo aleatorizado: HABIT-ILE intensivo mejora la motricidad gruesa en preescolares con parálisis cerebral bilateral",
+    "titulo_original": "Hand-Arm Bimanual Intensive Therapy Including Lower Extremities in Preschoolers With Bilateral Cerebral Palsy: A Randomized Clinical Trial",
+    "tipo_fuente": "ensayo_aleatorizado",
+    "certeza": "moderada",
+    "fuente": {
+      "nombre": "JAMA Network Open",
+      "autores": "Araneda R, Ebner-Karestinos D, Paradis J, … Bleyenheuft Y",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.43492",
+      "doi": "10.1001/jamanetworkopen.2026.43492",
+      "pmid": "43018972"
+    },
+    "resumen_tecnico": "Ensayo clínico aleatorizado multicéntrico (Bélgica, Francia e Italia) con 49 niños de 12 a 59 meses con parálisis cerebral bilateral espástica o discinética (GMFCS I a V). Recibieron 2 semanas (50 horas) de HABIT-ILE, una terapia intensiva bimanual que incluye las extremidades inferiores, o 2 semanas de actividad motora habitual. A los 3 meses, el cambio en el GMFM-66 fue de 5,01 frente a 0,70 (diferencia ajustada de 4,33; IC 95 %: 3,03 a 5,62; p < 0,001). También mejoraron la función bimanual (BoHA: diferencia de 5,15), la movilidad en el PEDI-CAT (2,27) y el desempeño y la satisfacción en la COPM (3,55 y 3,11).",
+    "puntos_clave": [
+      "Gran mejoría de la motricidad gruesa a los 3 meses con 50 horas de terapia intensiva.",
+      "Beneficio también en el uso de ambas manos y en las metas definidas por las familias.",
+      "Incluyó a niños de todos los niveles GMFCS."
+    ],
+    "limitaciones": "Muestra pequeña y seguimiento de 3 meses; el grupo control no recibió una dosis equivalente de terapia, por lo que parte del efecto puede deberse a la intensidad. Las familias y los terapeutas no podían estar ciegos a la intervención.",
+    "resumen_familias": "HABIT-ILE es una terapia intensiva en la que el niño practica, jugando, actividades con ambas manos y con las piernas durante muchas horas en pocas semanas. En este estudio europeo con 49 niños de 1 a 5 años con parálisis cerebral bilateral, quienes hicieron 50 horas de HABIT-ILE en 2 semanas mejoraron claramente su movimiento, el uso de las manos y las metas que eligieron sus familias, comparados con quienes siguieron con su rutina habitual.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43018972)."
+    },
+    "etiquetas": [
+      "HABIT-ILE",
+      "terapia intensiva",
+      "preescolares",
+      "GMFM",
+      "bilateral"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W39",
+    "destacado": false,
+    "pregunta_equipo": "¿Qué tipo de ejercicio y cuánta cantidad serían mejores para los objetivos de mi hijo o hija?",
+    "conflictos": null,
+    "id": "2026-09-dosis-ejercicio-metaanalisis-red",
+    "fecha_publicacion": "2026-09-21",
+    "categoria": "rehabilitacion",
+    "titulo": "Metaanálisis en red: cada tipo de ejercicio beneficia un aspecto distinto de la motricidad gruesa en la parálisis cerebral",
+    "titulo_original": "Optimal exercise dose and training modalities for improving gross motor function in children with cerebral palsy: a systematic review and Bayesian network meta-analysis of RCTs",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "European Journal of Pediatrics",
+      "autores": "Ma J, Li S, Aili A, … Ren C",
+      "url": "https://doi.org/10.1007/s00431-026-07416-1",
+      "doi": "10.1007/s00431-026-07416-1",
+      "pmid": "42768127"
+    },
+    "resumen_tecnico": "Revisión sistemática y metaanálisis en red bayesiano de 29 ensayos aleatorizados con 886 niños con parálisis cerebral, que comparó seis modalidades de ejercicio y modeló la relación dosis-respuesta. El entrenamiento de la marcha asistido por robot mejoró la dimensión E del GMFM-88 (caminar, correr y saltar; DME = 0,48; IC 95 %: 0,02 a 0,93). El entrenamiento de fuerza tuvo el mayor efecto sobre el equilibrio (DME = 0,95; IC 95 %: 0,38 a 1,51). La relación entre dosis y mejoría fue no lineal, con rangos óptimos distintos según el dominio motor: tanto una dosis insuficiente como una excesiva podrían atenuar el efecto. La certeza de la evidencia fue muy baja.",
+    "puntos_clave": [
+      "El entrenamiento de fuerza destacó para el equilibrio.",
+      "La marcha robótica destacó para caminar, correr y saltar.",
+      "Más no siempre es mejor: habría una dosis óptima por objetivo."
+    ],
+    "limitaciones": "Certeza muy baja; ensayos pequeños y heterogéneos. Los rangos de dosis son exploratorios y no deben trasladarse aún a recomendaciones.",
+    "resumen_familias": "Este estudio reunió 29 ensayos con casi 900 niños con parálisis cerebral para ver qué tipo de ejercicio ayuda más y en qué cantidad. Los ejercicios de fuerza ayudaron más al equilibrio, y la marcha con robot a caminar y correr. También sugiere que hay una cantidad ideal: muy poco o demasiado podría servir menos. La evidencia todavía es débil, así que el plan debe ajustarse a cada niño con su equipo.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42768127)."
+    },
+    "etiquetas": [
+      "ejercicio",
+      "fuerza",
+      "marcha robótica",
+      "dosis",
+      "metaanálisis en red"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W40",
+    "destacado": true,
+    "pregunta_equipo": "Si no está clara la causa de la parálisis cerebral de mi hijo o hija, ¿le corresponde un estudio genético?",
+    "conflictos": null,
+    "id": "2026-09-genetica-paralisis-cerebral-metaanalisis",
+    "fecha_publicacion": "2026-09-28",
+    "categoria": "evidencia",
+    "titulo": "El estudio genético encuentra una causa en el 44 % de las parálisis cerebrales sin explicación clara",
+    "titulo_original": "Diagnostic Yield of Genetic Testing in Cerebral Palsy: A Systematic Review and Meta-Analysis",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "JAMA Pediatrics",
+      "autores": "Joo SY, Ko EJ, Kim BR, … Jang DH",
+      "url": "https://doi.org/10.1001/jamapediatrics.2026.4471",
+      "doi": "10.1001/jamapediatrics.2026.4471",
+      "pmid": "42804221"
+    },
+    "resumen_tecnico": "Revisión sistemática y metaanálisis (31 estudios, 20 en el análisis cuantitativo) sobre el rendimiento diagnóstico del estudio genético en la parálisis cerebral. En cohortes no seleccionadas fue del 19 % (IC 95 %: 11 % a 32 %); en la parálisis cerebral criptogénica (sin factor de riesgo que la explique) fue del 44 % (37 % a 50 %), frente al 13 % en los casos con causa conocida. Fue mayor con resonancia normal (25 % a 80 %), dismorfia facial (66 % a 71 %), anomalías congénitas (85 %) y rasgos neurológicos atípicos (50 %). Combinar secuenciación de nueva generación con microarreglo cromosómico dio el mayor rendimiento en los casos criptogénicos (53 %). Los autores proponen integrar el estudio genómico, guiado por la clínica, en la evaluación diagnóstica.",
+    "puntos_clave": [
+      "Casi la mitad de las parálisis cerebrales sin causa clara tiene un diagnóstico genético.",
+      "Resonancia normal, dismorfias o rasgos atípicos aumentan la probabilidad.",
+      "Un diagnóstico genético puede cambiar el pronóstico, el consejo familiar y a veces el tratamiento."
+    ],
+    "limitaciones": "Alta heterogeneidad entre estudios (I² de 72 % a 95 %); estudios observacionales con criterios de selección variables.",
+    "resumen_familias": "Antes se pensaba que casi toda la parálisis cerebral se debía a problemas en el embarazo o el parto. Esta revisión de 31 estudios muestra que, cuando no hay una causa clara, en casi la mitad de los niños se encuentra una causa genética. Saberlo puede cambiar el pronóstico, orientar a la familia sobre futuros embarazos y, en algunos casos, abrir opciones de tratamiento específicas.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42804221)."
+    },
+    "etiquetas": [
+      "genética",
+      "diagnóstico",
+      "exoma",
+      "parálisis cerebral criptogénica"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W50",
+    "destacado": false,
+    "pregunta_equipo": "¿Mi hijo o hija es candidato a rizotomía dorsal selectiva, y cómo sería la rehabilitación posterior?",
+    "conflictos": null,
+    "id": "2026-12-rizotomia-dorsal-selectiva-tobillo",
+    "fecha_publicacion": "2026-11-23",
+    "categoria": "cirugia",
+    "titulo": "Rizotomía dorsal selectiva: reduce la espasticidad del tobillo y mejora la calidad de la marcha, pero no la velocidad",
+    "titulo_original": "Effects of selective dorsal rhizotomy on ankle joint function in children with spastic cerebral palsy: a systematic review and meta-analysis based on spasticity and gait outcomes",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Frontiers in Neurology",
+      "autores": "Ruan Y, Kuerban G, Bieshanbieke Y, … Luan X",
+      "url": "https://doi.org/10.3389/fneur.2026.2009571",
+      "doi": "10.3389/fneur.2026.2009571",
+      "pmid": "43150994"
+    },
+    "resumen_tecnico": "Revisión sistemática y metaanálisis (registrada en PROSPERO; ROBINS-I y GRADE) de 20 estudios con 1.078 niños con parálisis cerebral espástica operados de rizotomía dorsal selectiva (17 en el metaanálisis). La cirugía redujo la espasticidad de los flexores plantares (DM = −1,38; IC 95 %: −1,59 a −1,18), mejoró el índice de desviación de la marcha (DM = 7,20) y el rango de dorsiflexión pasiva (DM = 10,27°). Mejoraron la cinemática del tobillo en el apoyo medio y la oscilación media, y la longitud del paso, pero no la velocidad de marcha (DME = 0,04; p = 0,32). La certeza fue de baja a muy baja, por el predominio de estudios retrospectivos de un solo grupo.",
+    "puntos_clave": [
+      "Reducción consistente de la espasticidad del tobillo.",
+      "Mejor calidad de la marcha, pero sin cambio en la velocidad.",
+      "La cirugía es parte de un manejo que incluye rehabilitación y, a veces, ortopedia."
+    ],
+    "limitaciones": "Estudios mayoritariamente retrospectivos y sin grupo control; certeza baja a muy baja.",
+    "resumen_familias": "La rizotomía dorsal selectiva es una cirugía de la columna que corta algunas raíces nerviosas para disminuir la rigidez (espasticidad) de las piernas. Esta revisión de 20 estudios con más de 1.000 niños encontró que reduce la rigidez del tobillo y mejora la forma de caminar, pero no hace que los niños caminen más rápido. Por eso se considera parte de un tratamiento más amplio, con mucha rehabilitación después.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43150994)."
+    },
+    "etiquetas": [
+      "rizotomía dorsal selectiva",
+      "espasticidad",
+      "tobillo",
+      "marcha",
+      "neurocirugía"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W44",
+    "destacado": true,
+    "pregunta_equipo": "¿Cuál es el porcentaje de migración de la cadera de mi hijo o hija y cada cuánto debemos controlarlo?",
+    "conflictos": "Algunos autores declaran financiamiento institucional de la ELSASS Foundation y vínculos con Zimmer Biomet.",
+    "id": "2026-10-tenotomia-cadera-cohorte-danesa",
+    "fecha_publicacion": "2026-11-01",
+    "categoria": "cirugia",
+    "titulo": "Tenotomías de cadera: se asocian a la mitad de riesgo de luxación grave en niños con parálisis cerebral no ambulantes",
+    "titulo_original": "Hip-related tenotomy and progression to severe displacement of the hip in nonambulant children with cerebral palsy: a nationwide cohort study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "The Bone & Joint Journal",
+      "autores": "Bakhtiyar M, Iljazi A, Wong C, … Balslev-Clausen A",
+      "url": "https://doi.org/10.1302/0301-620X.108B11.BJJ-2026-0395.R1",
+      "doi": "10.1302/0301-620X.108B11.BJJ-2026-0395.R1",
+      "pmid": "42966363"
+    },
+    "resumen_tecnico": "Cohorte nacional del registro danés de seguimiento de la parálisis cerebral (CPOP, 2008–2023) con 259 niños GMFCS IV o V y 406 caderas con un porcentaje de migración inicial de 30 % a 49 %; 110 caderas recibieron tenotomía. A 10 años, la incidencia acumulada de un desenlace grave (migración de 50 % o más u osteotomía) fue del 34,7 % sin tenotomía y del 20,4 % con ella. En el análisis ajustado de riesgos competitivos, la tenotomía se asoció a menor riesgo (sHR = 0,53; IC 95 %: 0,34 a 0,84). La asociación fue significativa en GMFCS IV (sHR = 0,35) pero no en GMFCS V (sHR = 0,68).",
+    "puntos_clave": [
+      "En caderas con migración de 30 % a 49 %, la tenotomía se asoció a menos progresión grave.",
+      "El beneficio fue claro en GMFCS IV y no significativo en GMFCS V.",
+      "Refuerza la vigilancia de cadera con radiografías periódicas."
+    ],
+    "limitaciones": "Estudio observacional: la decisión de operar no fue aleatoria y puede haber factores no medidos. Algunos autores declaran vínculos con empresas de implantes ortopédicos.",
+    "resumen_familias": "En niños con parálisis cerebral que no caminan, la cadera puede ir saliéndose de su lugar. Este estudio danés, con datos de todo el país, siguió por hasta 10 años a niños con caderas en riesgo. Una cirugía pequeña, que alarga o libera músculos de la cadera (tenotomía), se asoció a casi la mitad de riesgo de que la cadera se saliera gravemente, sobre todo en el nivel GMFCS IV. Controlar la cadera con radiografías periódicas permite actuar a tiempo.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42966363)."
+    },
+    "etiquetas": [
+      "cadera",
+      "tenotomía",
+      "vigilancia de cadera",
+      "porcentaje de migración",
+      "GMFCS IV-V"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W45",
+    "destacado": false,
+    "pregunta_equipo": "¿Se ha hecho un análisis de la marcha de mi hijo o hija antes de decidir una cirugía de rodilla?",
+    "conflictos": null,
+    "id": "2026-11-alargamiento-isquiotibiales-revision",
+    "fecha_publicacion": "2026-11-09",
+    "categoria": "cirugia",
+    "titulo": "Alargamiento de isquiotibiales para la marcha en flexión: mejora la extensión de la rodilla, pero el efecto puede perderse con el crecimiento",
+    "titulo_original": "Hamstring lengthening for crouch gait in ambulatory cerebral palsy: a systematic review of surgical extent, technique, durability and harms",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of Pediatric Orthopaedics B",
+      "autores": "Khatri JP, Shibu MK, Parmar RS, … Gogia T",
+      "url": "https://doi.org/10.1097/BPB.0000000000001413",
+      "doi": "10.1097/BPB.0000000000001413",
+      "pmid": "42993683"
+    },
+    "resumen_tecnico": "Revisión sistemática (72 reportes en 53 grupos de análisis; síntesis sin metaanálisis por heterogeneidad) sobre el alargamiento de isquiotibiales para la marcha en flexión (crouch gait) en niños con parálisis cerebral que caminan. La evidencia fue predominantemente retrospectiva y el único ensayo aleatorizado tenía alto riesgo de sesgo. El ángulo poplíteo mejoró entre 6,7° y 32,8°, la flexión de rodilla al contacto inicial entre 5° y 25° y la flexión en el apoyo entre 5° y 23°. Las ganancias funcionales fueron inconsistentes y la corrección a menudo se atenuó con el crecimiento. Las reintervenciones lograron menos mejoría que la primera cirugía. Los costos incluyeron aumento de la anteversión pélvica, menor flexión de rodilla en la oscilación, recurrencia, sobrecorrección y lesión nerviosa. La certeza fue muy baja en todos los desenlaces.",
+    "puntos_clave": [
+      "Mejora la extensión de la rodilla al caminar.",
+      "El beneficio funcional es inconsistente y puede disminuir con el crecimiento.",
+      "Debe ser selectivo y ajustado a cada niño, idealmente con análisis de la marcha."
+    ],
+    "limitaciones": "Certeza muy baja; estudios retrospectivos y heterogéneos.",
+    "resumen_familias": "Algunos niños con parálisis cerebral caminan con las rodillas muy dobladas (marcha agachada). Una cirugía que alarga los músculos de atrás del muslo (isquiotibiales) ayuda a estirar la rodilla, según esta revisión de muchos estudios. Pero la mejora en la función no siempre es clara, puede perderse con el crecimiento y tiene riesgos. Por eso la decisión debe tomarse con cuidado y con un estudio de la marcha.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 42993683)."
+    },
+    "etiquetas": [
+      "isquiotibiales",
+      "marcha agachada",
+      "cirugía ortopédica",
+      "rodilla"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W45",
+    "destacado": false,
+    "pregunta_equipo": "¿Qué apoyo emocional o grupos de familias existen cerca de nosotros?",
+    "conflictos": null,
+    "id": "2026-11-padres-preocupaciones-existenciales",
+    "fecha_publicacion": "2026-08-01",
+    "categoria": "estudios",
+    "titulo": "Lo que viven los padres de niños con parálisis cerebral: duelo, nueva identidad, búsqueda de sentido y esperanza",
+    "titulo_original": "Existential concerns among parents raising children with or at high risk of cerebral palsy: a qualitative meta-synthesis",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "BMC Pediatrics",
+      "autores": "Fafolahan AO, Oladipupo H, Akinkunmi E",
+      "url": "https://doi.org/10.1186/s12887-026-07460-8",
+      "doi": "10.1186/s12887-026-07460-8",
+      "pmid": "43000291"
+    },
+    "resumen_tecnico": "Metasíntesis cualitativa (PRISMA y ENTREQ; calidad evaluada con JBI) de 24 estudios sobre las preocupaciones existenciales de padres de niños con parálisis cerebral o con alto riesgo de tenerla. Surgieron seis temas: trayectoria de vida interrumpida (shock, pérdida del futuro imaginado y tristeza crónica); cuidado encarnado y sufrimiento físico compartido; reconstrucción de la identidad, con transición al rol de cuidador y surgimiento del rol de defensor; aislamiento social y estigma; búsqueda de sentido y resiliencia espiritual con esperanza adaptativa; y conciencia de la mortalidad y responsabilidad de por vida.",
+    "puntos_clave": [
+      "El impacto en los padres va más allá de lo físico y lo psicológico.",
+      "La búsqueda de sentido y la esperanza adaptativa son recursos importantes.",
+      "Apoya incluir el apoyo existencial y psicosocial en la atención."
+    ],
+    "limitaciones": "Síntesis de estudios cualitativos de contextos diversos; no mide intervenciones.",
+    "resumen_familias": "Esta revisión reunió 24 estudios en los que padres y madres de niños con parálisis cerebral contaron su experiencia. Muchos describen el golpe inicial y la tristeza por el futuro que habían imaginado, el cansancio físico, el cambio de identidad al convertirse en cuidadores y defensores de sus hijos, la soledad y el estigma, pero también la búsqueda de sentido, la fe y la esperanza. Si usted se reconoce en esto, no está solo, y pedir apoyo también es cuidar.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43000291). Publicado en línea en agosto e indexado en PubMed en noviembre de 2026."
+    },
+    "etiquetas": [
+      "familias",
+      "cuidadores",
+      "salud mental",
+      "experiencia de padres"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W49",
+    "destacado": false,
+    "pregunta_equipo": "¿Tenemos un plan escrito para cuidar la salud respiratoria de mi hijo o hija y un profesional que lo coordine?",
+    "conflictos": null,
+    "id": "2026-12-salud-respiratoria-experiencias",
+    "fecha_publicacion": "2026-12-03",
+    "categoria": "estudios",
+    "titulo": "Salud respiratoria en niños con parálisis cerebral: familias que sienten que «caen entre las grietas» del sistema",
+    "titulo_original": "Experiences of chest health, associated illness and outcomes for children with cerebral palsy: a qualitative systematic review",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "European Journal of Pediatrics",
+      "autores": "Knight Lozano R, Latour JM, Goddard S, … Shannon H",
+      "url": "https://doi.org/10.1007/s00431-026-07646-3",
+      "doi": "10.1007/s00431-026-07646-3",
+      "pmid": "43130786"
+    },
+    "resumen_tecnico": "Revisión sistemática cualitativa (método JBI, metaagregación) de 16 estudios sobre la experiencia de la salud respiratoria en niños con parálisis cerebral, sus padres y los profesionales. Las enfermedades respiratorias son una causa principal de hospitalizaciones no planificadas y de mortalidad temprana. Se identificaron cuatro temas: bases individuales y complejidad respiratoria fluctuante, que requieren un cuidado a medida basado en el conocimiento de los padres; «caer entre las grietas», por servicios fragmentados y sin liderazgo; padres que hacen malabares entre múltiples roles y situaciones que amenazan la vida; y abrazar la vida, la participación y el sentido.",
+    "puntos_clave": [
+      "Las enfermedades respiratorias son una de las principales causas de hospitalización y muerte en la PC grave.",
+      "Los padres conocen mejor que nadie la «normalidad» respiratoria de su hijo.",
+      "Se necesitan servicios coordinados y con un responsable claro."
+    ],
+    "limitaciones": "Síntesis cualitativa; no evalúa la efectividad de intervenciones respiratorias.",
+    "resumen_familias": "Los problemas respiratorios son una de las principales causas de hospitalización en niños con parálisis cerebral grave. Esta revisión escuchó a familias y profesionales: los padres conocen mejor que nadie cómo respira normalmente su hijo, pero muchas veces sienten que los servicios están desconectados y que nadie coordina el cuidado. Pedir un plan respiratorio claro y un profesional responsable puede marcar la diferencia.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43130786)."
+    },
+    "etiquetas": [
+      "salud respiratoria",
+      "familias",
+      "coordinación de cuidados",
+      "GMFCS IV-V"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W48",
+    "destacado": false,
+    "pregunta_equipo": "¿Cómo trabajamos el uso de la mano en actividades reales del día a día de mi hijo o hija?",
+    "conflictos": null,
+    "id": "2026-11-robotica-miembro-superior-metaanalisis",
+    "fecha_publicacion": "2026-08-29",
+    "categoria": "rehabilitacion",
+    "titulo": "Terapia con robots para el brazo y la mano en parálisis cerebral: mejora la motricidad fina, no la participación diaria",
+    "titulo_original": "The efficacy of robot-assisted therapy on upper limb motor function in children with cerebral palsy: a systematic review and meta-analysis",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "BMC Neurology",
+      "autores": "Fu B, Zhou X, Fan Q, … Du Q",
+      "url": "https://doi.org/10.1186/s12883-026-05314-5",
+      "doi": "10.1186/s12883-026-05314-5",
+      "pmid": "43073853"
+    },
+    "resumen_tecnico": "Revisión sistemática y metaanálisis de 7 ensayos aleatorizados con 244 niños con parálisis cerebral (riesgo de sesgo con RoB 2). La terapia asistida por robot mejoró la motricidad fina (DME = 1,02; IC 95 %: 0,56 a 1,48) y mostró una tendencia positiva en las actividades de la vida diaria (DME = 0,65), sensible a la exclusión de estudios. La motricidad gruesa no se combinó por la heterogeneidad extrema (I² = 96 %). No hubo mejoría significativa en la fuerza muscular (DME = 0,34) ni en la participación en la vida real (DME = 0,22).",
+    "puntos_clave": [
+      "Mejora la motricidad fina del brazo y la mano.",
+      "No se tradujo en más participación en la vida diaria.",
+      "Complemento, no reemplazo, de la terapia ocupacional."
+    ],
+    "limitaciones": "Pocos ensayos, pequeños y con dispositivos distintos; heterogeneidad alta.",
+    "resumen_familias": "Algunos centros usan robots para que los niños con parálisis cerebral practiquen movimientos del brazo y la mano muchas veces. Esta revisión de 7 ensayos encontró que mejoran la habilidad fina, pero no se vio que esto se tradujera en más participación en la vida diaria. Puede ser un buen complemento, pero no reemplaza la terapia ocupacional centrada en actividades reales.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-15",
+      "nota": "Resumen verificado en PubMed (PMID 43073853). Publicado en línea en agosto e indexado en PubMed en noviembre de 2026."
+    },
+    "etiquetas": [
+      "robótica",
+      "miembro superior",
+      "motricidad fina",
+      "terapia ocupacional"
+    ]
+  }
+]

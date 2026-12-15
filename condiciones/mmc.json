@@ -1,0 +1,34 @@
+{
+  "id": "mmc",
+  "nombre": "Mielomeningocele y espina bífida",
+  "sigla": "MMC",
+  "sigla_en": "MMC / SB",
+  "activa": true,
+  "descripcion": "Defecto del cierre de la columna y la médula espinal durante el embarazo, que puede afectar el movimiento de las piernas, la vejiga, el intestino y causar hidrocefalia.",
+  "busqueda": {
+    "pubmed": [
+      "(myelomeningocele[tiab] OR \"spina bifida\"[tiab]) AND (randomized controlled trial[pt] OR systematic review[pt] OR meta-analysis[pt] OR guideline[pt] OR practice guideline[pt] OR consensus[ti] OR \"phase 3\"[tiab] OR \"phase III\"[tiab])",
+      "(myelomeningocele[ti] OR \"spina bifida\"[ti] OR myeloschisis[ti]) AND (fetal[ti] OR prenatal[ti] OR fetoscopic[ti] OR hip[ti] OR scoliosis[ti] OR kyphosis[ti] OR kyphectomy[ti] OR orthopaedic[ti] OR orthopedic[ti] OR foot[ti] OR tethered[ti] OR walking[ti] OR ambulation[ti] OR rehabilitation[ti] OR mobility[ti] OR wheelchair[ti] OR bladder[ti] OR bowel[ti] OR hydrocephalus[ti] OR shunt[ti])"
+    ],
+    "clinicaltrials_gov": "myelomeningocele OR spina bifida",
+    "web": [
+      "spina bifida fetal surgery news",
+      "mielomeningocele cirugía fetal noticias"
+    ],
+    "fuentes_web_preferidas": [
+      "spinabifidaassociation.org",
+      "clinicaltrials.gov"
+    ]
+  },
+  "terminos_clave": [
+    "cirugía fetal",
+    "fetoscopia",
+    "hidrocefalia",
+    "derivación de LCR",
+    "médula anclada",
+    "vejiga neurogénica",
+    "cateterismo intermitente",
+    "cifosis",
+    "cadera"
+  ]
+}

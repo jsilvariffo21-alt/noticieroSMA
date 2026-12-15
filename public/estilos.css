@@ -73,12 +73,14 @@ a { color: var(--enlace); }
 
 /* Pestañas de condición */
 .pestanas { background: var(--superficie); border-bottom: 1px solid var(--borde); }
-.pestanas-interior { display: flex; align-items: center; gap: 10px; min-height: 52px; }
+.pestanas-interior { display: flex; align-items: flex-start; gap: 10px; padding-top: 4px; padding-bottom: 4px; }
+.pestanas-etiqueta { padding-top: 12px; }
 .pestanas-etiqueta { font-size: .8rem; color: var(--texto-suave); flex: none; }
-.pestanas-lista { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+@media (max-width: 600px) { .pestanas-etiqueta { display: none; } }
+.pestanas-lista { display: flex; flex-wrap: wrap; column-gap: 4px; row-gap: 0; }
 .pestana {
   flex: none; border: 0; border-bottom: 3px solid transparent; background: transparent; color: var(--texto-suave);
-  font: inherit; font-size: .92rem; font-weight: 600; padding: 14px 10px 11px; cursor: pointer; white-space: nowrap;
+  font: inherit; font-size: .92rem; font-weight: 600; padding: 10px 10px 8px; cursor: pointer; white-space: nowrap;
 }
 .pestana:hover { color: var(--texto); }
 .pestana[aria-selected="true"] { color: var(--texto); border-bottom-color: var(--naranja); }
