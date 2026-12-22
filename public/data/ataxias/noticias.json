@@ -364,5 +364,164 @@
       "pediatría",
       "fiabilidad"
     ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué exámenes de control necesita mientras toma omaveloxolona?",
+    "conflictos": "Varios autores declaran vínculos con la industria farmacéutica, entre ellos con Reata Pharmaceuticals, desarrolladora de la omaveloxolona.",
+    "id": "2026-12-omaveloxolona-seguridad-largo-plazo",
+    "fecha_publicacion": "2026-12-18",
+    "categoria": "medicamentos",
+    "titulo": "Omaveloxolona en la ataxia de Friedreich: casi 7 años de seguimiento confirman su perfil de seguridad",
+    "titulo_original": "Omaveloxolone in Friedreich Ataxia: Long-Term Safety and Tolerability Throughout the MOXIe Open-Label Extension",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Neurology and Therapy",
+      "autores": "Zesiewicz T, Perlman S, Delatycki MB, … Lynch DR",
+      "url": "https://doi.org/10.1007/s40120-026-01103-x",
+      "doi": "10.1007/s40120-026-01103-x",
+      "pmid": "43212380",
+      "nct": "NCT02255435"
+    },
+    "resumen_tecnico": "Análisis final de la extensión abierta del estudio MOXIe, en la que todos los participantes recibieron omaveloxolona (activador de Nrf2, aprobado desde los 16 años) hasta la semana 360 (6,9 años). De 149 participantes, el 98,0 % tuvo al menos un evento adverso y el 16,8 % al menos un evento adverso grave. Los más frecuentes (≥ 10 %) fueron infecciones, lesiones, trastornos gastrointestinales y musculoesqueléticos, aumento de la ALT, cefalea, fatiga, depresión y urgencia miccional. El aumento de las transaminasas fue precoz y transitorio, sin aumento de la bilirrubina. El HDL tendió a bajar y el LDL a subir. La mFARS aumentó 6,1 puntos en 5,6 años (+1,1 puntos por año) en quienes continuaban desde la parte 2 y 5,1 puntos en 4,6 años (+1,1 por año) en quienes iniciaron en la extensión, una progresión que pareció menor que la de los datos publicados de historia natural.",
+    "puntos_clave": [
+      "Perfil de seguridad consistente con los estudios previos y la ficha técnica.",
+      "Vigilar transaminasas al inicio y el perfil lipídico.",
+      "Progresión de la mFARS de 1,1 puntos por año, sin grupo control."
+    ],
+    "limitaciones": "Extensión abierta sin grupo control; la comparación con la historia natural es indirecta y más de la mitad de los participantes abandonó después de la semana 240.",
+    "resumen_familias": "La omaveloxolona es el primer medicamento aprobado para la ataxia de Friedreich, desde los 16 años. Este estudio siguió a 149 personas que la tomaron hasta por casi 7 años. Los efectos adversos fueron los ya conocidos, como alteraciones pasajeras de exámenes del hígado y cambios en el colesterol. La enfermedad siguió avanzando, pero aparentemente más lento que lo esperado sin tratamiento. Como no hubo un grupo sin medicamento para comparar, esto último no es seguro.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43212380)."
+    },
+    "etiquetas": [
+      "ataxia de Friedreich",
+      "omaveloxolona",
+      "seguridad"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Sería útil incluir una ecocardiografía en su seguimiento?",
+    "conflictos": null,
+    "id": "2026-12-ataxia-telangiectasia-corazon-ninos",
+    "fecha_publicacion": "2026-12-18",
+    "categoria": "estudios",
+    "titulo": "Ataxia-telangiectasia: la ecocardiografía detecta posibles alteraciones tempranas del corazón en niños",
+    "titulo_original": "Novel cardiac findings in pediatric patients with ataxia-telangiectasia: A prospective, observational, single-center case-control study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Medicine (Baltimore)",
+      "autores": "Ozyilmaz I, Turan I, Tanidir IC, … Celiksoy MH",
+      "url": "https://doi.org/10.1097/MD.0000000000052055",
+      "doi": "10.1097/MD.0000000000052055",
+      "pmid": "43210631"
+    },
+    "resumen_tecnico": "Estudio prospectivo de casos y controles de un centro turco con 19 niños con ataxia-telangiectasia y 19 controles sanos pareados por edad, sexo, talla, peso y superficie corporal, evaluados con ecocardiografía convencional, Doppler tisular y speckle tracking. Los niños con ataxia-telangiectasia tuvieron diámetros del ventrículo izquierdo menores (diástole 32 frente a 37 mm; p = 0,001; sístole 20 frente a 22 mm; p < 0,001), menor MAPSE (9 frente a 13 mm; p < 0,001) e índices de desempeño miocárdico más altos (tricuspídeo 0,57 frente a 0,50; septal 0,53 frente a 0,42). El strain longitudinal global del ventrículo izquierdo fue menos negativo (−17,0 % frente a −19,7 %; p = 0,005). Los autores plantean un posible compromiso miocárdico temprano o subclínico y piden estudios multicéntricos.",
+    "puntos_clave": [
+      "Posibles alteraciones subclínicas de la función cardíaca.",
+      "Estudio pequeño de un solo centro.",
+      "No cambia todavía las recomendaciones de seguimiento."
+    ],
+    "limitaciones": "Muestra pequeña, de un solo centro y con múltiples comparaciones; no se informan consecuencias clínicas.",
+    "resumen_familias": "La ataxia-telangiectasia es una enfermedad genética que afecta la coordinación, las defensas y otros órganos. En este estudio, una ecografía detallada del corazón en 19 niños mostró pequeñas diferencias en su funcionamiento frente a niños sanos, sin síntomas. Es posible que el corazón se afecte de forma temprana y silenciosa, pero el estudio es pequeño y hay que confirmarlo antes de cambiar los controles habituales.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43210631)."
+    },
+    "etiquetas": [
+      "ataxia-telangiectasia",
+      "corazón",
+      "ecocardiografía"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué tipo de andador o ayuda técnica sería más seguro en este caso?",
+    "conflictos": null,
+    "id": "2026-12-andadores-equilibrio-ataxia-cerebelosa",
+    "fecha_publicacion": "2026-12-16",
+    "categoria": "rehabilitacion",
+    "titulo": "Ataxia cerebelosa: los andadores más estables mejoran el equilibrio al caminar más que el andador común",
+    "titulo_original": "Influence of assistive devices on dynamic balance performance during gait in cerebellar ataxia",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Disability and Rehabilitation: Assistive Technology",
+      "autores": "Mowry H, Perez E, Tran D, … Shearin S",
+      "url": "https://doi.org/10.1080/17483107.2026.2756111",
+      "doi": "10.1080/17483107.2026.2756111",
+      "pmid": "43196217"
+    },
+    "resumen_tecnico": "Estudio observacional transversal con 20 adultos con ataxia cerebelosa evaluados en una sola sesión con el Dynamic Gait Index de 4 ítems (DGI-4) y el Modified Dynamic Gait Index (mDGI) en cuatro condiciones: sin ayuda técnica, andador estándar de dos ruedas, andador de plataforma con ruedas y andador posterior. El andador de plataforma y el posterior dieron puntajes significativamente más altos que caminar sin ayuda (todos p ≤ 0,0005) y que el andador estándar (todos p ≤ 0,0003), sin diferencias entre ellos. El andador estándar no se diferenció de caminar sin ayuda. Una mayor gravedad de la ataxia se asoció a peor equilibrio (ρ = −0,70).",
+    "puntos_clave": [
+      "Los andadores de plataforma y posterior superaron al andador estándar.",
+      "El andador estándar no mejoró el equilibrio frente a no usar ayuda.",
+      "Evaluación de una sola sesión."
+    ],
+    "limitaciones": "Muestra pequeña de adultos, una sola sesión y sin evaluación de caídas a largo plazo; el resumen no informa la causa de la ataxia, por lo que no se sabe cuántos tenían una forma hereditaria.",
+    "resumen_familias": "Las personas con ataxia tienen mucho riesgo de caer, y elegir bien la ayuda para caminar puede marcar la diferencia. En este estudio con 20 adultos, los andadores más estables (con apoyo para los antebrazos o los que van detrás de la persona) mejoraron el equilibrio al caminar, mientras que el andador común no mostró ventajas frente a caminar sin ayuda. Es un estudio pequeño, de una sola prueba, pero útil para conversar con el equipo de rehabilitación.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43196217). El resumen no informa la causa de la ataxia de los participantes."
+    },
+    "etiquetas": [
+      "ayudas técnicas",
+      "andador",
+      "equilibrio",
+      "caídas"
+    ]
+  },
+  {
+    "condicion": "ataxias",
+    "semana": "2026-W51",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-12-terapia-electroconvulsiva-psicosis-sca3",
+    "fecha_publicacion": "2026-12-14",
+    "categoria": "estudios",
+    "titulo": "Ataxia espinocerebelosa tipo 3: la terapia electroconvulsiva resolvió una psicosis resistente sin empeorar la ataxia",
+    "titulo_original": "Electroconvulsive Therapy for Psychiatric Symptoms in Patients with Cerebellar Ataxia: A Case Report with Systematic Review",
+    "tipo_fuente": "reporte_caso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "The Cerebellum",
+      "autores": "Ino H, Soma Y, Hayashi K",
+      "url": "https://doi.org/10.1007/s12311-026-02139-3",
+      "doi": "10.1007/s12311-026-02139-3",
+      "pmid": "43187933"
+    },
+    "resumen_tecnico": "Reporte de caso con revisión sistemática (PROSPERO CRD420261529051). Un hombre de 48 años con ataxia espinocerebelosa tipo 3 confirmada genéticamente y un electrocardiograma con patrón de Brugada logró la remisión de una psicosis secundaria resistente al tratamiento tras 10 sesiones de terapia electroconvulsiva bitemporal, sin complicaciones cardíacas ni empeoramiento de la ataxia. La revisión de 579 registros identificó 11 reportes con 10 pacientes; incluido este caso, de 11 pacientes con ataxia cerebelosa, los síntomas psiquiátricos remitieron en 6, mejoraron en 4 y empeoraron en 1. Salvo un paciente al que luego se le diagnosticó un hemangioblastoma cerebeloso, no se informó empeoramiento de la ataxia, ni tampoco mejoría. Los autores recalcan descartar lesiones intracraneales ocupantes de espacio antes de indicarla.",
+    "puntos_clave": [
+      "La terapia electroconvulsiva no empeoró la ataxia en la mayoría de los casos.",
+      "Los síntomas psiquiátricos mejoraron en 10 de 11 pacientes publicados.",
+      "Antes de indicarla hay que descartar lesiones en el cerebelo."
+    ],
+    "limitaciones": "Evidencia de reportes de casos, con sesgo de publicación probable y causas de ataxia heterogéneas.",
+    "resumen_familias": "Algunas personas con ataxias hereditarias pueden tener síntomas psiquiátricos graves. Este artículo describe a un adulto con ataxia espinocerebelosa tipo 3 cuya psicosis, que no respondía a los medicamentos, mejoró con terapia electroconvulsiva, y reúne otros 10 casos publicados. En la mayoría la terapia ayudó a los síntomas psiquiátricos y no empeoró la ataxia. Son pocos casos y se trata de una decisión muy especializada.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43187933)."
+    },
+    "etiquetas": [
+      "ataxia espinocerebelosa",
+      "SCA3",
+      "salud mental",
+      "adultos"
+    ]
   }
 ]

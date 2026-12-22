@@ -1974,5 +1974,200 @@
       "economía de la salud",
       "tratamiento presintomático"
     ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Cómo vamos a medir si el tratamiento está funcionando en los brazos y en la vida diaria?",
+    "conflictos": null,
+    "id": "2026-12-risdiplam-adolescentes-adultos-china",
+    "fecha_publicacion": "2026-12-14",
+    "categoria": "medicamentos",
+    "titulo": "Risdiplam en adolescentes y adultos con AME en China: mejoría leve de los brazos y buena tolerancia en la práctica real",
+    "titulo_original": "Effectiveness and safety of risdiplam in Chinese adolescents and adults with spinal muscular atrophy: a prospective real-world study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "BMC Neurology",
+      "autores": "Su H, Wang B, Tian C, … Zhao Y",
+      "url": "https://doi.org/10.1186/s12883-026-05398-z",
+      "doi": "10.1186/s12883-026-05398-z",
+      "pmid": "43188042"
+    },
+    "resumen_tecnico": "Estudio observacional prospectivo de un centro chino (enero de 2023 a diciembre de 2024) con 15 adolescentes y adultos con AME 5q confirmada genéticamente, tratados con risdiplam en monoterapia (5 mg al día). Con una mediana de seguimiento de 1,38 años, la mediana del RULM mejoró de 18 a 21 puntos (p = 0,043). La HFMSE no cambió de forma significativa (mediana de 9 a 9; p = 0,159), la prueba de marcha de 6 minutos se mantuvo estable (mejoró en 2 pacientes) y la ALSFRS-R también se mantuvo (33 frente a 32; p = 0,936). No se informaron eventos adversos. Los autores lo describen como un estudio exploratorio que respalda la posible efectividad y seguridad de risdiplam en esta población, y piden estudios más largos y grandes.",
+    "puntos_clave": [
+      "El RULM (función de los brazos) mejoró 3 puntos en mediana.",
+      "La HFMSE y la marcha se mantuvieron estables.",
+      "No se informaron eventos adversos en 15 pacientes."
+    ],
+    "limitaciones": "Muestra muy pequeña, de un solo centro y sin grupo de comparación; la estabilidad de la HFMSE no puede atribuirse con certeza al tratamiento.",
+    "resumen_familias": "En China, 15 adolescentes y adultos con AME tomaron risdiplam por más de un año. En promedio, la fuerza y el uso de los brazos mejoraron un poco, y la movilidad general se mantuvo sin empeorar, algo valioso en una enfermedad que tiende a progresar. No se informaron efectos adversos. Como el grupo es muy pequeño y no hubo comparación con personas sin tratamiento, estos resultados son solo una señal que deberá confirmarse.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43188042)."
+    },
+    "etiquetas": [
+      "risdiplam",
+      "adultos",
+      "vida real"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-12-consenso-china-terapia-genica",
+    "fecha_publicacion": "2026-12-16",
+    "categoria": "evidencia",
+    "titulo": "China publica su primer consenso de expertos sobre terapia génica para la AME",
+    "titulo_original": "[Expert consensus statement on gene therapy for spinal muscular atrophy (2026 edition)]",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Zhonghua Yi Xue Za Zhi (National Medical Journal of China)",
+      "autores": "Grupo de Neurología de la Sociedad de Pediatría de la Asociación Médica China y otras sociedades",
+      "url": "https://doi.org/10.3760/cma.j.cn112137-20260529-01413",
+      "doi": "10.3760/cma.j.cn112137-20260529-01413",
+      "pmid": "43199235"
+    },
+    "resumen_tecnico": "Consenso de expertos impulsado por seis sociedades y centros chinos (neurología pediátrica, cuidados críticos pediátricos, enfermedades raras y el Centro Nacional de Salud Infantil). Un panel multidisciplinario (neurología, cuidados críticos, enfermedades raras, rehabilitación, farmacia clínica, genética y medicina basada en la evidencia) usó los niveles de evidencia y grados de recomendación del Oxford Centre for Evidence-Based Medicine y el método Delphi. Formuló 23 recomendaciones para 10 preguntas clínicas: momento óptimo del tratamiento, selección de pacientes, evaluación previa, estrategias terapéuticas, monitoreo de seguridad, seguimiento a largo plazo y evaluación de la eficacia. El documento señala que en China todavía no hay terapia génica para la AME con autorización de comercialización, aunque existe experiencia en ensayos clínicos.",
+    "puntos_clave": [
+      "23 recomendaciones para 10 preguntas clínicas.",
+      "Incluye monitoreo de seguridad y seguimiento a largo plazo.",
+      "En China aún no hay terapia génica autorizada para la AME."
+    ],
+    "limitaciones": "Artículo en chino; solo se revisó el resumen en inglés, que no detalla las recomendaciones. Las recomendaciones de consenso se basan en evidencia de certeza variable.",
+    "resumen_familias": "Expertos de China se pusieron de acuerdo en 23 recomendaciones sobre cómo usar la terapia génica en la AME: a quién indicarla, qué exámenes hacer antes, cómo vigilar su seguridad y cómo seguir a cada paciente durante años. Es una guía para equipos de salud de ese país, donde la terapia génica aún no está aprobada para uso comercial. Las recomendaciones concretas no se conocen todavía fuera del texto completo en chino.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43199235). El texto completo está en chino; se verificó el resumen en inglés."
+    },
+    "etiquetas": [
+      "terapia génica",
+      "consenso",
+      "China"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Cómo podemos evaluar y tratar el dolor en el seguimiento habitual?",
+    "conflictos": null,
+    "id": "2026-12-dolor-cronico-ame-metabolomica",
+    "fecha_publicacion": "2026-12-18",
+    "categoria": "descubrimientos",
+    "titulo": "Dolor crónico en la AME: un estudio busca sus primeras huellas en la sangre, la orina y el líquido cefalorraquídeo",
+    "titulo_original": "Multi-fluid Metabolomics Profiling of Pain in Patients with Spinal Muscular Atrophy",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "The Journal of Pain",
+      "autores": "Chiu AP, Zhu W, Nagana Gowda GA, … Curatolo M",
+      "url": "https://doi.org/10.1016/j.jpain.2026.107029",
+      "doi": "10.1016/j.jpain.2026.107029",
+      "pmid": "43211753"
+    },
+    "resumen_tecnico": "Estudio exploratorio de metabolómica por resonancia magnética nuclear (¹H-NMR) en sangre y orina de personas con AME y controles sin dolor pareados por edad y sexo, además de líquido cefalorraquídeo (LCR) de los pacientes. El análisis PLS-DA identificó 24 metabolitos candidatos, entre ellos algunos del metabolismo del glutatión (piroglutamato y glutamato) y del metabolismo de un carbono (glicina, metionina y ácido fórmico). No está claro si estas diferencias se deben al dolor o a la AME en sí. En el LCR, la histidina y la betaína se asociaron con la molestia por dolor y con los umbrales de dolor a la presión (p < 0,05 sin ajustar), pero las asociaciones no resistieron la corrección por comparaciones múltiples. El dolor crónico es frecuente en la AME y no existen biomarcadores para él.",
+    "puntos_clave": [
+      "El dolor crónico es frecuente en la AME y no tiene biomarcadores.",
+      "Se identificaron 24 metabolitos candidatos en la sangre.",
+      "Las asociaciones con el dolor no resistieron la corrección estadística."
+    ],
+    "limitaciones": "Muestra pequeña (el resumen no informa el número de participantes); resultados exploratorios que no fueron significativos tras la corrección por comparaciones múltiples.",
+    "resumen_familias": "Muchas personas con AME viven con dolor crónico, pero todavía no sabemos bien por qué ocurre ni cómo medirlo de forma objetiva. Este estudio analizó sangre, orina y líquido de la columna buscando sustancias relacionadas con el dolor. Encontró algunas pistas, pero el grupo era pequeño y los resultados no son concluyentes. Es un primer paso para entender el dolor en la AME y no cambia el tratamiento actual. Si hay dolor, vale la pena contarlo al equipo.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43211753)."
+    },
+    "etiquetas": [
+      "dolor",
+      "biomarcadores",
+      "metabolómica"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W51",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": null,
+    "id": "2026-12-ame-3b-diagnosticada-como-polio",
+    "fecha_publicacion": "2026-12-18",
+    "categoria": "estudios",
+    "titulo": "Una mujer con diagnóstico de polio durante décadas tenía en realidad AME tipo 3B",
+    "titulo_original": "Spinal muscular atrophy type 3B previously misdiagnosed as poliomyelitis until adulthood: A case report",
+    "tipo_fuente": "reporte_caso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Medicine (Baltimore)",
+      "autores": "Lee TK, Chung C, Shin KH, … Cho SR",
+      "url": "https://doi.org/10.1097/MD.0000000000051773",
+      "doi": "10.1097/MD.0000000000051773",
+      "pmid": "43210614"
+    },
+    "resumen_tecnico": "Reporte de caso coreano. Una mujer de alrededor de 50 años, con dificultad progresiva para caminar desde la primera infancia, fue tratada durante décadas con el diagnóstico de poliomielitis y pasó a usar silla de ruedas a los 29 años. A fines de sus 40 años, la electromiografía mostró cambios neurogénicos crónicos no específicos. La secuenciación de nueva generación detectó una deleción homocigota de SMN1 con 3 copias de SMN2, lo que confirmó una AME 5q, reclasificada como tipo 3B. Se consideró una terapia modificadora de la enfermedad, pero no se indicó por el estadio avanzado, y se mantuvo un manejo sintomático conservador. Los autores destacan la necesidad de revisar diagnósticos neuromusculares antiguos hechos solo por la clínica.",
+    "puntos_clave": [
+      "Diagnóstico erróneo de poliomielitis por décadas.",
+      "La prueba genética confirmó AME 5q con 3 copias de SMN2.",
+      "Conviene revisar diagnósticos antiguos hechos solo por la clínica."
+    ],
+    "limitaciones": "Un solo caso; no permite estimar con qué frecuencia ocurren estos errores de diagnóstico.",
+    "resumen_familias": "Una mujer que creció con debilidad progresiva recibió durante décadas el diagnóstico de secuela de polio. Recién en la adultez, un examen genético mostró que en realidad tenía AME. El caso recuerda que las personas diagnosticadas antes de que existieran las pruebas genéticas pueden beneficiarse de revisar su diagnóstico, porque hoy existen tratamientos, rehabilitación y cuidados específicos para la AME.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43210614)."
+    },
+    "etiquetas": [
+      "diagnóstico",
+      "adultos",
+      "SMN2"
+    ]
+  },
+  {
+    "condicion": "ame",
+    "semana": "2026-W51",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": "Un autor declara asesorías para Roche.",
+    "id": "2026-12-farmacos-metabolicos-ratones-ame",
+    "fecha_publicacion": "2026-12-15",
+    "categoria": "descubrimientos",
+    "titulo": "Melatonina, pioglitazona e insulina mejoran a ratones con AME: el metabolismo como nuevo blanco",
+    "titulo_original": "Treating Smn2B/- spinal muscular atrophy (SMA) mice with commercially approved metabolism-targeting interventions leads to improved disease phenotypes",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "no_aplica",
+    "fuente": {
+      "nombre": "Cellular and Molecular Life Sciences",
+      "autores": "Çetin Ö, McCallion E, Hoolachan JM, … Bowerman M",
+      "url": "https://doi.org/10.1007/s00018-026-06461-1",
+      "doi": "10.1007/s00018-026-06461-1",
+      "pmid": "43193726"
+    },
+    "resumen_tecnico": "Estudio preclínico de reposicionamiento de fármacos. A partir de un análisis bioinformático previo, los autores probaron tres compuestos ya aprobados que actúan sobre el metabolismo (pioglitazona, melatonina e insulina) en ratones Smn2B/- y en el gusano C. elegans. Los tres mejoraron, en distinto grado, fenotipos como la supervivencia, el peso, la función motora, el tamaño muscular, la salud de la médula espinal y la acumulación de grasa en el hígado. La melatonina tuvo el mayor efecto sobre la supervivencia y actuó en varios tejidos, con efectos sobre el ritmo circadiano, el metabolismo de la glucosa, la biogénesis mitocondrial y el pardeamiento del tejido adiposo blanco. Los autores proponen explorar terapias metabólicas que complementen los tratamientos modificadores actuales.",
+    "puntos_clave": [
+      "Estudio en ratones y gusanos, no en personas.",
+      "La melatonina fue la que más prolongó la supervivencia.",
+      "Refuerza la idea de la AME como enfermedad multisistémica."
+    ],
+    "limitaciones": "Modelos animales; no se sabe si los efectos se repiten en personas ni con qué dosis.",
+    "resumen_familias": "Este estudio se hizo en ratones y gusanos, no en personas. Investigadores probaron tres medicamentos que ya existen para otras enfermedades (melatonina, pioglitazona e insulina) y vieron que mejoraban a los animales con AME, sobre todo la melatonina. Es una pista interesante sobre el papel del metabolismo en la AME, pero falta mucho para saber si sirve en personas. No se recomienda dar estos medicamentos por cuenta propia.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43193726)."
+    },
+    "etiquetas": [
+      "metabolismo",
+      "melatonina",
+      "preclínico"
+    ]
   }
 ]

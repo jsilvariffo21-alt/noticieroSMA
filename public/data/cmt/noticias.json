@@ -892,5 +892,83 @@
       "govorestat",
       "revisión"
     ]
+  },
+  {
+    "condicion": "cmt",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué seguimiento de rehabilitación necesitaría una persona con CMT antes, durante y después de un embarazo?",
+    "conflictos": null,
+    "id": "2026-12-cmt1a-dos-embarazos-rehabilitacion",
+    "fecha_publicacion": "2026-12-18",
+    "categoria": "rehabilitacion",
+    "titulo": "CMT1A y embarazo: dos partos con recuperaciones muy distintas, con y sin seguimiento de rehabilitación",
+    "titulo_original": "Divergent functional trajectories across two pregnancies in Charcot-Marie-Tooth disease",
+    "tipo_fuente": "reporte_caso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "BMJ Case Reports",
+      "autores": "Sakai W, Kurihara M, Takahata H",
+      "url": "https://doi.org/10.1136/bcr-2026-276996",
+      "doi": "10.1136/bcr-2026-276996",
+      "pmid": "43212050"
+    },
+    "resumen_tecnico": "Reporte de caso japonés de una mujer de unos 30 años con CMT1A de inicio infantil y dos embarazos. El primero ocurrió poco después de su transición de la neurología pediátrica a la de adultos, sin seguimiento estructurado ni rehabilitación: después del parto no podía levantarse del suelo ni subir escaleras sin apoyo de los brazos, y la rehabilitación comenzó 7 meses después. Antes y durante el segundo embarazo se mantuvo en seguimiento de rehabilitación; tras el parto volvió a tener debilidad de las piernas, pero cuidó casi sola a su bebé y a su hijo mayor sin debilidad por sobreesfuerzo. Los autores advierten que la paridad, la edad, la experiencia previa y el cuidado de otro hijo diferían, por lo que el caso no demuestra que la rehabilitación explique la diferencia. Plantean la hipótesis de que la rehabilitación perinatal anticipada merece estudio sistemático.",
+    "puntos_clave": [
+      "Riesgo de quedar sin seguimiento en la transición a la atención de adultos.",
+      "La rehabilitación anticipada en el embarazo es una hipótesis por estudiar.",
+      "Un solo caso: no demuestra causa y efecto."
+    ],
+    "limitaciones": "Un solo caso con varios factores distintos entre embarazos; no permite atribuir la diferencia a la rehabilitación.",
+    "resumen_familias": "Una mujer con CMT tuvo dos embarazos. En el primero no tenía seguimiento de rehabilitación y después del parto quedó con mucha debilidad. En el segundo sí tuvo seguimiento y, aunque también se debilitó, pudo cuidar a sus hijos casi sola. No se puede asegurar que la rehabilitación haya hecho la diferencia, pero el caso muestra lo importante que es no perder el seguimiento cuando una persona joven pasa de la atención pediátrica a la de adultos.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43212050)."
+    },
+    "etiquetas": [
+      "embarazo",
+      "rehabilitación",
+      "transición a la adultez"
+    ]
+  },
+  {
+    "condicion": "cmt",
+    "semana": "2026-W51",
+    "destacado": false,
+    "pregunta_equipo": null,
+    "conflictos": "Un autor trabajaba en una empresa de biotecnología (Biotech Campus LLC).",
+    "id": "2026-12-drp2-variante-neuropatia-motora",
+    "fecha_publicacion": "2026-12-19",
+    "categoria": "descubrimientos",
+    "titulo": "Una nueva variante en el gen DRP2 se asocia a una neuropatía motora hereditaria",
+    "titulo_original": "A novel DRP2 first-intron splice site variant associated with hereditary distal motor neuropathy",
+    "tipo_fuente": "reporte_caso",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Frontiers in Genetics",
+      "autores": "Klimova E, Subbotin D, Murtazina A, … Filatova A",
+      "url": "https://doi.org/10.3389/fgene.2026.2026699",
+      "doi": "10.3389/fgene.2026.2026699",
+      "pmid": "43213903"
+    },
+    "resumen_tecnico": "Reporte de caso con estudios funcionales de un paciente con neuropatía de predominio motor y compromiso bulbar. La secuenciación del genoma completo en trío identificó una variante hemicigota nueva en DRP2 (gen del cromosoma X), NM_001939.2:c.-167+1G>T, que afecta el sitio donador de empalme del intrón 1. El análisis de ARN en fibroblastos del paciente mostró un empalme anómalo, con una extensión de 84 nucleótidos del primer exón no codificante, y un ensayo con luciferasa confirmó el defecto y una reducción importante del ARNm y de la proteína. Los autores también compararon a todos los pacientes con variantes en DRP2 publicados. DRP2 aún no tiene un fenotipo definido en OMIM, aunque se ha asociado a neuropatía motora hereditaria y a CMT intermedia.",
+    "puntos_clave": [
+      "DRP2 es un gen candidato para neuropatía hereditaria ligada al X.",
+      "La variante reduce la expresión del gen.",
+      "Aporta evidencia funcional, pero en un solo paciente."
+    ],
+    "limitaciones": "Un solo paciente; la relación de DRP2 con la enfermedad sigue sin estar establecida de forma definitiva.",
+    "resumen_familias": "Investigadores encontraron un cambio nuevo en un gen llamado DRP2 en una persona con una neuropatía hereditaria parecida a la CMT, y demostraron en el laboratorio que ese cambio reduce el funcionamiento del gen. Es un hallazgo que ayuda a encontrar la causa en familias sin diagnóstico genético, aunque se basa en un solo caso. No cambia el tratamiento actual.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43213903)."
+    },
+    "etiquetas": [
+      "genética",
+      "DRP2",
+      "diagnóstico"
+    ]
   }
 ]

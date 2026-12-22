@@ -362,5 +362,202 @@
       "motricidad fina",
       "terapia ocupacional"
     ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Podríamos incluir ejercicios de control pélvico en su plan de fisioterapia?",
+    "conflictos": null,
+    "id": "2026-12-ejercicios-control-pelvico-marcha",
+    "fecha_publicacion": "2026-12-17",
+    "categoria": "rehabilitacion",
+    "titulo": "Ejercicios de control pélvico sumados a la fisioterapia mejoran la marcha en niños con diplejía espástica",
+    "titulo_original": "Effect of pelvic control exercises on lower limb gait kinematics in children with spastic cerebral palsy: A single-blind randomised controlled trial",
+    "tipo_fuente": "ensayo_aleatorizado",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Journal of Bodywork and Movement Therapies",
+      "autores": "Gupta A, Vats VK, Sen S, … Prakash C",
+      "url": "https://doi.org/10.1016/j.jbmt.2026.08.046",
+      "doi": "10.1016/j.jbmt.2026.08.046",
+      "pmid": "43200316"
+    },
+    "resumen_tecnico": "Ensayo aleatorizado simple ciego con 22 niños con PC diplejía espástica: 11 recibieron ejercicios de control pélvico además de la fisioterapia estándar y 11 solo fisioterapia estándar, tres veces por semana durante ocho semanas. La cinemática de cadera, rodilla y tobillo se midió con un sistema de estimación de postura sin marcadores (MediaPipe). Frente al grupo convencional, el grupo de control pélvico mostró mejoras significativas (p < 0,05): 44,45 % más flexión de cadera en el contacto inicial, 55,74 % más extensión de cadera en el apoyo terminal, 29,65 % a 31,38 % más flexión de rodilla en la fase de balanceo y 40,37 % a 43,01 % más flexión plantar del tobillo en el prebalanceo y el balanceo inicial. Los autores lo proponen como un complemento de la rehabilitación de la marcha.",
+    "puntos_clave": [
+      "Ensayo pequeño (22 niños) de 8 semanas.",
+      "Mejoras en ángulos de cadera, rodilla y tobillo durante la marcha.",
+      "Medición con video sin marcadores, no con laboratorio de marcha."
+    ],
+    "limitaciones": "Muestra muy pequeña, seguimiento corto, sin desenlaces funcionales informados en el resumen y medición con un sistema sin marcadores menos validado que el análisis instrumentado de la marcha.",
+    "resumen_familias": "En este estudio, 22 niños con parálisis cerebral que afecta sobre todo las piernas se dividieron al azar en dos grupos: unos hicieron fisioterapia habitual y otros sumaron ejercicios para controlar la pelvis, durante ocho semanas. El segundo grupo mejoró más el movimiento de caderas, rodillas y tobillos al caminar. Es un resultado alentador, pero el grupo fue pequeño y no se midió si eso cambió su vida diaria.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43200316)."
+    },
+    "etiquetas": [
+      "marcha",
+      "fisioterapia",
+      "diplejía"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Qué técnica sería la más adecuada para su pie y qué resultado podemos esperar?",
+    "conflictos": null,
+    "id": "2026-12-pie-plano-valgo-tres-tecnicas",
+    "fecha_publicacion": "2026-12-18",
+    "categoria": "cirugia",
+    "titulo": "Pie plano valgo en PC: tres técnicas quirúrgicas dan resultados parecidos, pero solo la mitad de los pies queda bien alineada",
+    "titulo_original": "Comparative Outcomes of Pes Planovalgus Surgical Correction in Ambulatory Children With Cerebral Palsy",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Journal of Pediatric Orthopaedics",
+      "autores": "Malagon F, Church C, Salazar-Torres JJ, … Trionfo A",
+      "url": "https://doi.org/10.1097/BPO.0000000000003576",
+      "doi": "10.1097/BPO.0000000000003576",
+      "pmid": "43207596"
+    },
+    "resumen_tecnico": "Cohorte retrospectiva de 141 niños ambulatorios con PC (GMFCS I a III) y 222 pies operados de pie plano valgo entre 2002 y 2022, con análisis de la marcha antes y después. Se compararon el alargamiento de la columna lateral (60 %), la artrodesis subastragalina (19 %) y las artrodesis múltiples (21 %). La edad media en la cirugía fue de 12,5 años y el seguimiento medio de 6,8 años. Los tres grupos mejoraron la distribución de la presión plantar y la abducción del antepié (p < 0,001); solo el alargamiento de la columna lateral y las artrodesis múltiples mejoraron el valgo del retropié. A mediano plazo, solo entre el 45 % y el 54 % de los pies quedó con alineación coronal neutra, sin diferencias entre técnicas (p = 0,46); el resto quedó subcorregido o sobrecorregido. Las complicaciones precoces (3,2 %) y las revisiones fueron bajas y no difirieron entre grupos.",
+    "puntos_clave": [
+      "Las tres técnicas mejoran la carga plantar y la alineación del antepié.",
+      "Solo cerca de la mitad de los pies queda con alineación neutra.",
+      "Complicaciones y revisiones bajas en todas las técnicas."
+    ],
+    "limitaciones": "Estudio retrospectivo de un centro; los grupos no eran comparables al inicio (las artrodesis múltiples se usaron en pies más graves).",
+    "resumen_familias": "El pie plano es frecuente en niños con parálisis cerebral que caminan y puede corregirse con cirugía. Este estudio comparó tres técnicas en 141 niños seguidos por casi 7 años. Todas mejoraron la forma de apoyar el pie y tuvieron pocas complicaciones, pero solo cerca de la mitad de los pies quedó con una alineación ideal. Por eso la técnica se elige caso a caso y el seguimiento después de la cirugía es importante.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43207596)."
+    },
+    "etiquetas": [
+      "pie plano valgo",
+      "cirugía de pie",
+      "análisis de la marcha"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W51",
+    "destacado": false,
+    "pregunta_equipo": "¿Es candidato a este tipo de cirugía y qué riesgos tendría?",
+    "conflictos": null,
+    "id": "2026-12-osteotomia-femoral-marcha-agachada",
+    "fecha_publicacion": "2026-12-17",
+    "categoria": "cirugia",
+    "titulo": "Marcha agachada en PC: la osteotomía femoral con avance del tendón rotuliano mejora la extensión de la rodilla y la calidad de vida",
+    "titulo_original": "Functional and gait outcomes after distal femoral extension/shortening osteotomy with patellar tendon advancement in cerebral palsy: Coronal knee alignment in a tertiary center study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Journal of Bodywork and Movement Therapies",
+      "autores": "Soleymani M, Safaei H, Valadkhani C, … Nabian MH",
+      "url": "https://doi.org/10.1016/j.jbmt.2026.05.040",
+      "doi": "10.1016/j.jbmt.2026.05.040",
+      "pmid": "43200508"
+    },
+    "resumen_tecnico": "Estudio prospectivo de un centro terciario con 15 pacientes (30 extremidades; 29 analizadas) con PC diplejía espástica y marcha agachada (GMFCS II y III), operados con osteotomía femoral distal de extensión o acortamiento más avance del tendón rotuliano. El déficit de extensión de la rodilla mejoró de 25,7° a 1,5° (p < 0,001), la Functional Mobility Scale mejoró en todas las distancias (p ≤ 0,002) y el puntaje de calidad de vida CPQOL subió de 50 ± 11 a 66 ± 10 (p < 0,001). La alineación coronal posoperatoria no se asoció a los resultados funcionales, aunque las extremidades con alineación casi normal (5° a 7° de valgo) tuvieron menos dorsiflexión del tobillo en el apoyo. Las complicaciones fueron lesión del nervio peroneo (6,9 %) y fractura de la tuberosidad tibial (3,4 %).",
+    "puntos_clave": [
+      "La extensión de la rodilla mejoró de forma marcada.",
+      "Mejoraron la movilidad funcional y la calidad de vida.",
+      "Complicaciones: lesión del nervio peroneo en el 6,9 %."
+    ],
+    "limitaciones": "Serie pequeña de un centro, sin grupo de comparación; el resumen no informa la duración del seguimiento.",
+    "resumen_familias": "Algunos niños y jóvenes con parálisis cerebral caminan con las rodillas dobladas (marcha agachada). En 15 pacientes operados con una cirugía que endereza el fémur y reubica el tendón de la rodilla, las rodillas quedaron mucho más extendidas y mejoraron la movilidad y la calidad de vida. Hubo algunas complicaciones, como lesión de un nervio de la pierna. Es un grupo pequeño, así que los resultados deben confirmarse.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43200508)."
+    },
+    "etiquetas": [
+      "marcha agachada",
+      "osteotomía",
+      "rodilla"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W51",
+    "destacado": true,
+    "pregunta_equipo": "¿Cómo vigilamos el crecimiento muscular si recibe toxina botulínica de forma repetida?",
+    "conflictos": null,
+    "id": "2026-12-toxina-botulinica-masa-magra",
+    "fecha_publicacion": "2026-12-19",
+    "categoria": "estudios",
+    "titulo": "La toxina botulínica en las piernas no frenó la ganancia de masa magra en tres meses en niños con PC",
+    "titulo_original": "Lean-mass gain after lower-limb botulinum neurotoxin A in children with spastic cerebral palsy: a matched-control serial densitometry study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "muy_baja",
+    "fuente": {
+      "nombre": "Toxicon",
+      "autores": "Yang S, Jang DH, Kim J",
+      "url": "https://doi.org/10.1016/j.toxicon.2026.109403",
+      "doi": "10.1016/j.toxicon.2026.109403",
+      "pmid": "43216720"
+    },
+    "resumen_tecnico": "Estudio con controles pareados: 12 niños con PC espástica que recibieron toxina botulínica tipo A en las piernas (mediana de 125 U; 6,8 U/kg) se compararon con 12 niños con PC espástica del mismo sexo y edad no inyectados. Se midió la masa magra con densitometría de cuerpo entero al inicio, al mes y a los 3 meses. La masa magra aumentó en todas las regiones en ambos grupos; en 3 meses, las piernas ganaron 189 g (5,4 %) en los tratados y 198 g (5,1 %) en los controles. Al mes, la diferencia entre grupos en las piernas fue de −86 g (IC 95 %: −293 a +121; p = 0,40), sin diferencias en la masa apendicular ni en los brazos. Con 12 pares, los intervalos de confianza siguen siendo compatibles con déficits de hasta 5,9 % a 8,1 %. Solo evalúa la cantidad de masa magra tras un episodio de inyección.",
+    "puntos_clave": [
+      "No hubo diferencias en la ganancia de masa magra en 3 meses.",
+      "Estudio pequeño, con intervalos de confianza amplios.",
+      "No evalúa calidad muscular ni inyecciones repetidas."
+    ],
+    "limitaciones": "Muestra muy pequeña, sin aleatorización y con pérdidas en la medición a 3 meses en los niños que menos ganaron masa al mes.",
+    "resumen_familias": "La toxina botulínica se usa a menudo para disminuir la rigidez muscular en niños con parálisis cerebral, y existe la duda de si podría afectar el crecimiento del músculo. En este pequeño estudio, los niños que recibieron inyecciones en las piernas ganaron masa muscular de forma parecida a los que no las recibieron durante tres meses. Es un dato tranquilizador, pero el estudio fue pequeño, breve y no analizó inyecciones repetidas.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43216720)."
+    },
+    "etiquetas": [
+      "toxina botulínica",
+      "espasticidad",
+      "masa muscular"
+    ]
+  },
+  {
+    "condicion": "pc",
+    "semana": "2026-W51",
+    "destacado": false,
+    "pregunta_equipo": "¿Podemos definir juntos metas concretas para medir si un tratamiento le está sirviendo?",
+    "conflictos": null,
+    "id": "2026-12-ondas-choque-metas-individuales",
+    "fecha_publicacion": "2026-12-15",
+    "categoria": "rehabilitacion",
+    "titulo": "Ondas de choque en la espasticidad: las metas personales se cumplen más tarde que lo que muestran las escalas",
+    "titulo_original": "Temporal evolution of individualized rehabilitation goals after radial extracorporeal shock wave therapy in people with cerebral palsy: a secondary analysis of a randomized controlled trial",
+    "tipo_fuente": "ensayo_aleatorizado",
+    "certeza": "baja",
+    "fuente": {
+      "nombre": "Frontiers in Rehabilitation Sciences",
+      "autores": "Tur Segura M, Morral A, Gimeno Esteve F, … Milà Villarroel R",
+      "url": "https://doi.org/10.3389/fresc.2026.1998578",
+      "doi": "10.3389/fresc.2026.1998578",
+      "pmid": "43189573",
+      "nct": "NCT05702606"
+    },
+    "resumen_tecnico": "Análisis secundario de un ensayo aleatorizado con 71 personas con PC espástica que recibieron tres sesiones de ondas de choque extracorpóreas radiales con intervalos de 1, 2 o 4 semanas. Antes del tratamiento se acordaron dos metas individuales con cada participante (142 metas), evaluadas con la Goal Attainment Scaling (GAS) en las semanas 3, 5, 9, 12 y 24. La probabilidad estimada más alta de lograr GAS ≥ +1 se alcanzó en cada grupo al completar las tres sesiones: semana 5 con intervalo de 1 semana (63,4 %), semana 9 con 2 semanas (78,3 %) y semana 12 con 4 semanas (84,0 %). Las metas de dolor y tono respondieron antes y las de participación más tarde. Las metas más frecuentes fueron de marcha y movilidad (33,8 %) y de participación (23,9 %). Las trayectorias difirieron de las observadas con medidas estandarizadas en el ensayo original.",
+    "puntos_clave": [
+      "Las metas personales con GAS complementan las escalas clínicas.",
+      "Las metas de participación tardan más en lograrse.",
+      "Compara intervalos entre sesiones, no ondas de choque frente a placebo."
+    ],
+    "limitaciones": "Análisis secundario sin grupo sin tratamiento; el logro de metas puede estar influido por expectativas. El resumen no informa las edades de los participantes.",
+    "resumen_familias": "Las ondas de choque son un tratamiento que se aplica sobre los músculos rígidos. En este estudio, cada participante con parálisis cerebral definió con su equipo dos metas personales, como caminar mejor o participar en alguna actividad. Las metas de dolor y rigidez se lograron antes y las de participación en la vida diaria tardaron más. Esto recuerda que los cambios del cuerpo pueden tardar en notarse en el día a día. El estudio no comparó con un grupo sin tratamiento.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-22",
+      "nota": "Resumen verificado en PubMed (PMID 43189573)."
+    },
+    "etiquetas": [
+      "ondas de choque",
+      "GAS",
+      "metas",
+      "espasticidad"
+    ]
   }
 ]
