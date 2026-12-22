@@ -523,5 +523,89 @@
       "salud mental",
       "adultos"
     ]
+  },
+  {
+    "id": "2026-12-ataxias-tratables-revision-grade",
+    "condicion": "ataxias",
+    "semana": "2026-W51",
+    "fecha_publicacion": "2026-12-16",
+    "categoria": "evidencia",
+    "titulo": "Qué ataxias genéticas se pueden tratar: una revisión identifica 40 y solo dos con evidencia moderada",
+    "titulo_original": "Treatable Genetically Determined Ataxias: A Systematic Review with GRADE Assessment",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "moderada",
+    "destacado": false,
+    "fuente": {
+      "nombre": "The Cerebellum",
+      "autores": "Guimarães et al.",
+      "url": "https://doi.org/10.1007/s12311-026-02138-4",
+      "doi": "10.1007/s12311-026-02138-4",
+      "pmid": "43197348"
+    },
+    "resumen_tecnico": "Revisión sistemática en PubMed, Embase y Scopus que buscó ataxias genéticas potencialmente tratables y evaluó con GRADE la certeza de la evidencia de cada intervención. De 58 condiciones candidatas, se confirmaron 40, en su mayoría enfermedades neurometabólicas. Solo dos cuentan con al menos una intervención con evidencia de certeza moderada: la ataxia de Friedreich (omaveloxolona y estimulación transcraneal con corriente directa del cerebelo) y la enfermedad de Niemann-Pick tipo C (N-acetil-L-leucina). La SCA3 (troriluzol) y la ataxia episódica tipo 2 (4-aminopiridina, acetazolamida y fampridina) se clasificaron como «posiblemente tratables», con certeza baja. En las demás, como la ataxia por déficit de vitamina E, el déficit de GLUT1 y el déficit primario de coenzima Q10, la certeza es muy baja, aunque los resultados son consistentemente positivos. Los autores recomiendan buscar de forma sistemática las causas tratables durante el diagnóstico.",
+    "puntos_clave": [
+      "40 ataxias genéticas con algún tratamiento descrito; la mayoría son metabólicas.",
+      "Evidencia moderada solo en la ataxia de Friedreich y en Niemann-Pick tipo C.",
+      "Certeza muy baja no significa ineficaz: en las enfermedades muy raras hay pocos ensayos."
+    ],
+    "limitaciones": "La certeza moderada se aplica solo a dos enfermedades; en la mayoría es muy baja, con pocos pacientes y sin ensayos aleatorizados. «Tratable» no significa curable.",
+    "resumen_familias": "No todas las ataxias hereditarias son iguales, y algunas tienen un tratamiento específico. Esta revisión encontró 40 tipos en los que se ha descrito alguna terapia, por ejemplo vitaminas o dietas especiales en ciertas enfermedades del metabolismo. Las pruebas más sólidas son para la ataxia de Friedreich y la enfermedad de Niemann-Pick tipo C. En las demás, la información es limitada. Tratable no quiere decir curable, pero encontrar la causa pronto puede evitar daños. Por eso el estudio genético y metabólico es tan importante.",
+    "pregunta_equipo": "¿Ya se descartaron las ataxias que tienen un tratamiento específico, como el déficit de vitamina E?",
+    "conflictos": "Los autores declaran no tener conflictos de interés.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-21",
+      "nota": "Resumen verificado en PubMed (PMID 43197348)."
+    },
+    "etiquetas": [
+      "GRADE",
+      "revisión sistemática",
+      "diagnóstico",
+      "ataxias metabólicas",
+      "omaveloxolona"
+    ]
+  },
+  {
+    "id": "2026-12-signos-no-ataxicos-sca",
+    "condicion": "ataxias",
+    "semana": "2026-W51",
+    "fecha_publicacion": "2026-12-16",
+    "categoria": "estudios",
+    "titulo": "Más allá del equilibrio: qué otros signos aparecen en las ataxias espinocerebelosas, incluso antes de la ataxia",
+    "titulo_original": "Prevalence and Progression of Nonataxic Signs and Symptoms in Patients With Polyglutamine Spinocerebellar Ataxias",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "moderada",
+    "destacado": false,
+    "fuente": {
+      "nombre": "Neurology",
+      "autores": "Petit et al.",
+      "url": "https://doi.org/10.1212/WNL.0000000000218902",
+      "doi": "10.1212/WNL.0000000000218902",
+      "pmid": "43198007"
+    },
+    "resumen_tecnico": "Análisis conjunto de seis estudios de historia natural con 1.101 portadores de expansiones CAG (244 con SCA1, 260 con SCA2, 381 con SCA3, 128 con SCA6 y 88 con SCA7), 269 de ellos sin ataxia todavía, y 3.573 visitas. El seguimiento medio fue de 4,0 años (n = 884). Antes de la ataxia, el signo más frecuente fue la disminución de la sensibilidad vibratoria en los tobillos (64 % en SCA7, 33 % en SCA6 y 31 % en SCA1). En la SCA2, el enlentecimiento de los movimientos oculares pasó de menos del 10 % al 80 % en torno al inicio de los síntomas. En todas progresaron la disfagia, los problemas urinarios y la pérdida de sensibilidad vibratoria, más rápido en la SCA1. En la SCA3, las expansiones más largas se asociaron a marcha espástica (OR > 2,8) e hiperreflexia (OR > 2,1).",
+    "puntos_clave": [
+      "Cada subtipo de SCA tiene un patrón propio de signos no atáxicos.",
+      "Algunos signos aparecen años antes de la ataxia y podrían servir en ensayos preventivos.",
+      "La disfagia y los problemas urinarios progresan en todos los subtipos: conviene buscarlos."
+    ],
+    "limitaciones": "La combinación de varias cohortes puede sesgar las frecuencias. La edad media fue de 46 años, por lo que los datos no representan a las formas infantiles.",
+    "resumen_familias": "Las ataxias espinocerebelosas no solo afectan el equilibrio. Este gran estudio con 1.101 personas mostró que también pueden cambiar los movimientos de los ojos, la sensibilidad de los pies, la forma de tragar y el control de la orina. Algunos de estos signos aparecen años antes de los problemas de equilibrio. Conocerlos ayuda a detectarlos y tratarlos a tiempo, sobre todo las dificultades para tragar. La mayoría de los participantes eran adultos y cada tipo de ataxia evoluciona de manera diferente.",
+    "pregunta_equipo": "¿Debemos revisar la deglución y la vejiga aunque todavía no haya molestias?",
+    "conflictos": null,
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-21",
+      "nota": "Resumen verificado en PubMed (PMID 43198007)."
+    },
+    "etiquetas": [
+      "SCA1",
+      "SCA2",
+      "SCA3",
+      "SCA6",
+      "SCA7",
+      "historia natural",
+      "disfagia"
+    ]
   }
 ]

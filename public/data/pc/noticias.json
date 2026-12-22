@@ -559,5 +559,126 @@
       "metas",
       "espasticidad"
     ]
+  },
+  {
+    "id": "2026-12-babyoscar-video-1-minuto",
+    "condicion": "pc",
+    "semana": "2026-W51",
+    "fecha_publicacion": "2026-12-14",
+    "categoria": "estudios",
+    "titulo": "Un video de 1 minuto del bebé ayuda a detectar la parálisis cerebral y a anticipar su gravedad",
+    "titulo_original": "BabyOSCAR: Early identification and prognosis of cerebral palsy from a 1-minute infant video",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "destacado": false,
+    "fuente": {
+      "nombre": "Developmental Medicine & Child Neurology",
+      "autores": "Peyton et al.",
+      "url": "https://doi.org/10.1111/dmcn.70636",
+      "doi": "10.1111/dmcn.70636",
+      "pmid": "43188755"
+    },
+    "resumen_tecnico": "Estudio multicéntrico retrospectivo de exactitud diagnóstica y pronóstica en 302 bebés de cohortes de Australia y Estados Unidos (151 con parálisis cerebral), grabados entre las 10 y las 20 semanas de edad corregida. Las grabaciones se puntuaron con BabyOSCAR, que mide el control motor selectivo, y con dos herramientas ya establecidas: la MOS-R y la evaluación de los movimientos generales (GMA). Los desenlaces se registraron a los 2 años o más. BabyOSCAR distinguió a los bebés con parálisis cerebral con un área bajo la curva (AUC) de 0,98 (IC 95 %: 0,97 a 1,00), frente a 0,94 de la MOS-R y 0,86 de la GMA. Entre quienes tenían parálisis cerebral, separó los niveles I-II de la GMFCS de los niveles III-V (AUC 0,89; IC 95 %: 0,84 a 0,95). La asimetría identificó la forma unilateral (AUC 0,90; IC 95 %: 0,85 a 0,95).",
+    "puntos_clave": [
+      "Muy buena discriminación diagnóstica (AUC 0,98), incluso en niños con GMFCS I.",
+      "Aporta información sobre el nivel funcional futuro y sobre si afecta un solo lado.",
+      "Complementa a la GMA y a la MOS-R; no las reemplaza."
+    ],
+    "limitaciones": "Diseño retrospectivo con una mitad de casos y otra de controles seleccionados, lo que suele sobrestimar la exactitud. Falta validarlo de forma prospectiva y en la población general.",
+    "resumen_familias": "Mirar con atención cómo se mueve un bebé puede dar pistas muy tempranas. En este estudio, profesionales entrenados evaluaron videos de 1 minuto de bebés de unos 2 a 5 meses y lograron distinguir muy bien a los que después tuvieron parálisis cerebral. También pudieron estimar cuánto se afectaría el movimiento. Detectarla antes permite empezar antes la terapia. No es una prueba para hacer en casa y aún debe confirmarse en más bebés, pero es un avance prometedor.",
+    "pregunta_equipo": "Si mi bebé tiene factores de riesgo, ¿se le puede hacer una evaluación de movimientos antes de los 5 meses?",
+    "conflictos": null,
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-21",
+      "nota": "Resumen verificado en PubMed (PMID 43188755)."
+    },
+    "etiquetas": [
+      "detección temprana",
+      "BabyOSCAR",
+      "movimientos generales",
+      "pronóstico"
+    ]
+  },
+  {
+    "id": "2026-12-equino-variacion-suecia",
+    "condicion": "pc",
+    "semana": "2026-W51",
+    "fecha_publicacion": "2026-12-16",
+    "categoria": "estudios",
+    "titulo": "En Suecia, el tratamiento del pie equino cambia mucho según la región donde vive el niño",
+    "titulo_original": "Regional Variation in the Management of Equinus Deformity in Swedish Children With Cerebral Palsy: A Population-Based Register Study",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "destacado": false,
+    "fuente": {
+      "nombre": "Acta Paediatrica",
+      "autores": "Lindén et al.",
+      "url": "https://doi.org/10.1111/apa.70866",
+      "doi": "10.1111/apa.70866",
+      "pmid": "43196706"
+    },
+    "resumen_tecnico": "Estudio poblacional de registro con 4.542 niños con parálisis cerebral nacidos desde el año 2000 y seguidos en el programa sueco de vigilancia y registro nacional entre 2013 y 2023. Se analizó el uso de cuatro tratamientos para el pie equino con regresión logística ajustada por sexo, año de nacimiento, nivel de la GMFCS y subtipo. Hubo diferencias regionales significativas en los cuatro (p < 0,001). El alargamiento del gastrosóleo varió entre el 10 % y el 18 % según la región; los yesos seriados, entre el 2,5 % y el 18 %; la toxina botulínica, entre el 20 % y el 39 %; y las órtesis tobillo-pie, entre el 56 % y el 70 %. Las diferencias persistieron tras el ajuste, lo que sugiere que reflejan la práctica local y no las características de los niños.",
+    "puntos_clave": [
+      "La variación regional afectó a la cirugía, los yesos, la toxina y las órtesis.",
+      "El uso de yesos seriados varió unas siete veces entre regiones.",
+      "Las diferencias no se explican por la gravedad ni por el subtipo."
+    ],
+    "limitaciones": "El estudio describe el uso de los tratamientos, pero no evalúa qué enfoque logra mejores resultados. Puede haber factores no registrados.",
+    "resumen_familias": "El pie equino, cuando el niño camina en puntas, se puede tratar con férulas, yesos, toxina botulínica o cirugía. En Suecia, un estudio con más de 4.500 niños mostró que el tratamiento que reciben depende bastante de la región donde viven, y no solo de sus necesidades. Esto no significa que un lugar lo haga mal. Indica que aún falta acuerdo sobre lo mejor en cada caso, y que es razonable preguntar por todas las opciones.",
+    "pregunta_equipo": "¿Qué opciones hay para el pie de mi hijo o hija y por qué recomiendan esta en particular?",
+    "conflictos": null,
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-21",
+      "nota": "Resumen verificado en PubMed (PMID 43196706)."
+    },
+    "etiquetas": [
+      "pie equino",
+      "órtesis",
+      "toxina botulínica",
+      "yesos seriados",
+      "registro poblacional"
+    ]
+  },
+  {
+    "id": "2026-12-terapia-manual-espasticidad-metaanalisis",
+    "condicion": "pc",
+    "semana": "2026-W51",
+    "fecha_publicacion": "2026-12-03",
+    "categoria": "rehabilitacion",
+    "titulo": "Masaje y terapia manual: reducen la rigidez medida en la escala de Ashworth, pero no se sabe si mejoran la función",
+    "titulo_original": "Manual Touch-based Interventions for Reducing Spasticity in Children with Cerebral Palsy: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "destacado": false,
+    "fuente": {
+      "nombre": "International Journal of Therapeutic Massage & Bodywork",
+      "autores": "Arsovski et al.",
+      "url": "https://doi.org/10.3822/ijtmb.v19i4.1525",
+      "doi": "10.3822/ijtmb.v19i4.1525",
+      "pmid": "43190017"
+    },
+    "resumen_tecnico": "Revisión sistemática con metaanálisis, según PRISMA 2020, de seis ensayos aleatorizados sobre intervenciones manuales en niños con parálisis cerebral: masaje tradicional, masaje pediátrico, masaje basado en meridianos, reflexología y fricción profunda. En conjunto se asociaron a una reducción de la escala de Ashworth modificada frente a los controles (g de Hedges = -0,88; IC 95 %: -1,11 a -0,64; I² = 0 %), resultado que se mantuvo en los análisis de sensibilidad. Los análisis por subgrupos favorecieron la intervención en los miembros superiores e inferiores, pero con pocos estudios. Los autores subrayan que la relevancia clínica es incierta: no se sintetizaron desenlaces funcionales, diferencias mínimas clínicamente importantes ni resultados centrados en el paciente. La escala de Ashworth es, además, una medida ordinal y subjetiva del tono muscular.",
+    "puntos_clave": [
+      "Seis ensayos aleatorizados muestran menos rigidez con la terapia manual.",
+      "No se demostró mejoría de la función ni de la vida diaria.",
+      "Puede ser un complemento, no un reemplazo de la terapia activa."
+    ],
+    "limitaciones": "Pocos ensayos y técnicas muy distintas entre sí. Es difícil ocultar el tratamiento en este tipo de intervención, y la medida principal es subjetiva.",
+    "resumen_familias": "Este trabajo reunió seis estudios sobre masajes y otras terapias con las manos en niños con parálisis cerebral. En general, los músculos se sintieron menos rígidos después. Lo que todavía no se sabe es si eso ayuda a moverse mejor, a jugar o a participar más en el día a día. El masaje puede ser agradable y aliviar, pero no reemplaza las terapias en las que el niño se mueve y practica actividades. Conviene coordinarlo con el equipo.",
+    "pregunta_equipo": "¿El masaje puede ser un complemento útil para mi hijo o hija, y podemos aprender a hacerlo en casa?",
+    "conflictos": "Los autores declaran no tener conflictos de interés.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-21",
+      "nota": "Resumen verificado en PubMed (PMID 43190017). Artículo indexado en PubMed durante la semana 2026-W51; la fecha indicada es la de publicación en la revista."
+    },
+    "etiquetas": [
+      "espasticidad",
+      "masaje",
+      "terapia manual",
+      "metaanálisis"
+    ]
   }
 ]

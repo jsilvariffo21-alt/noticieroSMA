@@ -3,10 +3,13 @@
     "semana": "2026-W51",
     "desde": "2026-12-14",
     "hasta": "2026-12-20",
-    "titular": "Semana sin novedades relevantes",
-    "resumen_tecnico": "Las búsquedas en PubMed no arrojaron publicaciones nuevas sobre mielomeningocele o espina bífida en esta semana, y no se encontraron noticias regulatorias ni de prensa relevantes.",
-    "resumen_familias": "Esta semana no hubo novedades sobre mielomeningocele y espina bífida.",
-    "destacados": []
+    "titular": "Cuidar la vejiga: menos antibióticos innecesarios y control temprano",
+    "resumen_tecnico": "En 244 niños sometidos a videourodinamia (70,5 % con espina bífida), el 42,2 % tenía bacteriuria, pero solo el 3,3 % desarrolló una infección urinaria sintomática; la mayoría de los antibióticos se indicó a niños sin síntomas. Una revisión narrativa refuerza la evaluación temprana de la vejiga neurogénica con ecografía, creatinina y urodinamia, y el inicio precoz del cateterismo intermitente en los casos de riesgo.",
+    "resumen_familias": "Tener bacterias en la orina es común en los niños que usan sonda y no siempre necesita antibióticos. Además, los especialistas recuerdan que controlar la vejiga desde muy temprano ayuda a proteger los riñones.",
+    "destacados": [
+      "2026-12-bacterias-orina-urodinamia",
+      "2026-12-vejiga-neurogenica-intervencion-temprana"
+    ]
   },
   {
     "semana": "2026-W50",

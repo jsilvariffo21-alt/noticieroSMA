@@ -362,5 +362,86 @@
       "cirugía fetal",
       "ventrículos"
     ]
+  },
+  {
+    "id": "2026-12-bacterias-orina-urodinamia",
+    "condicion": "mmc",
+    "semana": "2026-W51",
+    "fecha_publicacion": "2026-12-18",
+    "categoria": "estudios",
+    "titulo": "Bacterias en la orina antes de la urodinamia: son frecuentes, pero pocas veces causan infección",
+    "titulo_original": "Baseline Bacteriuria, Development of Symptomatic Urinary Tract Infection, and Antibiotic Use Following Video Urodynamics in a Large Pediatric Cohort",
+    "tipo_fuente": "revisado_por_pares",
+    "certeza": "baja",
+    "destacado": true,
+    "fuente": {
+      "nombre": "Urology",
+      "autores": "Broadwell et al.",
+      "url": "https://doi.org/10.1016/j.urology.2026.12.004",
+      "doi": "10.1016/j.urology.2026.12.004",
+      "pmid": "43211740"
+    },
+    "resumen_tecnico": "Revisión retrospectiva de 244 pacientes pediátricos (mediana de 6 años) sometidos a videourodinamia en un centro terciario entre 2017 y 2022. El 70,5 % tenía espina bífida y el 44,7 % usaba cateterismo intermitente limpio. El 42,2 % (103 de 244) presentaba bacteriuria al momento del examen, pero solo 8 de esos 103 (7,8 %; 3,3 % de la cohorte) desarrollaron una infección urinaria sintomática en los 14 días siguientes. Se indicaron antibióticos al 26,2 % de quienes tenían cultivo positivo, y el 74,1 % de los tratados no tenía síntomas. El cateterismo intermitente se asoció a un cultivo positivo (OR 2,36; p = 0,011); la espina bífida, por sí sola, no (OR 1,29; p = 0,529). Los autores concluyen que un cultivo positivo aislado no justifica antibióticos de rutina.",
+    "puntos_clave": [
+      "El 42,2 % tenía bacterias en la orina, pero solo el 3,3 % de la cohorte tuvo una infección con síntomas.",
+      "Casi 3 de cada 4 niños tratados con antibióticos no tenían síntomas.",
+      "El cateterismo intermitente se asocia a cultivos positivos sin que eso signifique infección."
+    ],
+    "limitaciones": "Estudio retrospectivo de un solo centro, con pocos casos de infección. No demuestra que sea seguro omitir el cultivo de orina: eso requiere estudios prospectivos.",
+    "resumen_familias": "La urodinamia es un examen que muestra cómo funciona la vejiga. En este estudio, la mayoría de los niños tenía espina bífida y muchos usaban sonda. A 4 de cada 10 se les encontraron bacterias en la orina, pero muy pocos tuvieron después una infección con síntomas. En los niños que usan sonda es común que haya bacterias, y eso no siempre requiere antibióticos. Si aparecen fiebre, dolor u orina con cambios importantes, consulte a su equipo. No suspenda ni inicie antibióticos por su cuenta.",
+    "pregunta_equipo": "Si el cultivo de orina de mi hijo o hija sale positivo sin síntomas, ¿cuándo es necesario tratarlo?",
+    "conflictos": "Los autores declaran no tener conflictos de interés.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-21",
+      "nota": "Resumen verificado en PubMed (PMID 43211740)."
+    },
+    "etiquetas": [
+      "vejiga neurogénica",
+      "urodinamia",
+      "infección urinaria",
+      "cateterismo intermitente",
+      "antibióticos"
+    ]
+  },
+  {
+    "id": "2026-12-vejiga-neurogenica-intervencion-temprana",
+    "condicion": "mmc",
+    "semana": "2026-W51",
+    "fecha_publicacion": "2026-12-15",
+    "categoria": "evidencia",
+    "titulo": "Vejiga neurogénica: evaluar y tratar temprano para proteger los riñones",
+    "titulo_original": "Early Intervention in Pediatric Neurogenic Bladder: Evidence and Protocols",
+    "tipo_fuente": "revision_consenso",
+    "certeza": "baja",
+    "destacado": false,
+    "fuente": {
+      "nombre": "Research and Reports in Urology",
+      "autores": "Mosiello et al.",
+      "url": "https://doi.org/10.2147/RRU.S562088",
+      "doi": "10.2147/RRU.S562088",
+      "pmid": "43217488"
+    },
+    "resumen_tecnico": "Revisión narrativa de la evidencia y de las guías internacionales sobre el diagnóstico y el manejo tempranos de la vejiga neurogénica pediátrica, cuya causa más frecuente es el disrafismo espinal congénito. Los autores describen un cambio desde el tratamiento reactivo de las complicaciones hacia un manejo proactivo. La evaluación inicial incluye ecografía renal y vesical, creatinina sérica y urodinamia, para identificar patrones de alto riesgo (presión elevada del detrusor y baja distensibilidad). Ante esos hallazgos se recomienda iniciar pronto el cateterismo intermitente limpio y el tratamiento médico. Los casos refractarios pueden requerir procedimientos mínimamente invasivos o cirugía. La revisión señala un amplio consenso en las guías sobre la detección temprana de la vejiga hostil y el seguimiento estructurado durante la infancia, y analiza las dificultades para aplicarlo en distintos contextos.",
+    "puntos_clave": [
+      "Ecografía, creatinina y urodinamia son la base de la evaluación temprana.",
+      "El cateterismo intermitente temprano busca proteger los riñones y la vejiga.",
+      "El seguimiento debe ser regular, según el riesgo, y multidisciplinario."
+    ],
+    "limitaciones": "Es una revisión narrativa, sin búsqueda sistemática descrita en el resumen ni metaanálisis. No aporta datos nuevos.",
+    "resumen_familias": "Muchos niños con espina bífida tienen una vejiga que no se llena ni se vacía bien. Si no se controla, la presión puede dañar los riñones, a veces sin dar síntomas. Esta revisión recuerda que lo mejor es evaluar desde muy temprano, con ecografías, exámenes de sangre y un estudio de la vejiga llamado urodinamia. Si hay riesgo, empezar pronto con la sonda intermitente y los medicamentos ayuda a proteger los riñones. Con controles regulares se pueden prevenir muchos problemas.",
+    "pregunta_equipo": "¿Cuándo le toca a mi hijo o hija su próxima ecografía y urodinamia, y qué riesgo tienen hoy sus riñones?",
+    "conflictos": "Un autor declara un cargo en la red europea ERN eUROGEN, ajeno a este trabajo. Sin otros conflictos.",
+    "verificacion": {
+      "estado": "verificado",
+      "fecha": "2026-12-21",
+      "nota": "Resumen verificado en PubMed (PMID 43217488)."
+    },
+    "etiquetas": [
+      "vejiga neurogénica",
+      "cateterismo intermitente",
+      "riñón",
+      "urodinamia"
+    ]
   }
 ]
